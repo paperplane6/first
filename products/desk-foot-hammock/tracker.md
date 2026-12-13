@@ -8,7 +8,7 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 - How it's used: clip each strap onto the desk edge/frame (left and right) → adjust strap length → rest both feet inside while seated; it swings slightly.
 - Supplier photos: waiting for the supplier link
 - Price point / margin: TBD
-- Brand name / logo / box: user's own logo + brand name (waiting on files). Box style: matte black + neon RGB edge (user, 2026-12-13). Must not resemble the competitor's.
+- Brand name / logo / box: **idle mode** (user's logo in `brand/idle-mode-logo.png`). Box style: matte black + neon RGB edge (user, 2026-12-13). Must not resemble the competitor's.
 
 ## Competitor teardown
 | Ref video | Why it went viral | Usage breakdown | Our better version |
@@ -18,6 +18,7 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 ## Uploaded files (Higgsfield media IDs)
 | File | Media ID | Description |
 |---|---|---|
+| brand/idle-mode-logo.png | 8afcabaf-9d1a-441f-b1b1-f56453257d5a | User's logo: power-button ring + crescent moon, "idle mode" (idle = near-black #0B0C10, mode + moon = blue), on light grey |
 
 ## Approved frames / clips
 | Concept | Shot | Job ID | Notes |
