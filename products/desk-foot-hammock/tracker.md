@@ -25,10 +25,16 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 | File | Media ID | Description |
 |---|---|---|
 | reference/hammock_ref_side.jpg | 48991de5-70a0-4c9b-b181-5c7a9b5352b7 | Product reference cropped from the competitor reel at 5.0s (side close-up, no text/logos); user chose a competitor frame for the box art |
+| frames/avatar_guy_ref.jpg | 8debe122-9677-4b33-98fd-baa0627657e1 | Gamer guy avatar ref, from approved H3 at 0.5s |
+| frames/store_shelf_ref.jpg | 3e1fe424-c77c-4136-acf4-2bb78f334845 | Store shelf of idle mode boxes, from approved H3 at 4.5s |
 | brand/idle-mode-logo.png | 8afcabaf-9d1a-441f-b1b1-f56453257d5a | User's logo: power-button ring + crescent moon, "idle mode" (idle = near-black #0B0C10, mode + moon = blue), on light grey |
 
 ## Approved frames / clips
 | Concept | Shot | Job ID | Notes |
 |---|---|---|---|
 | Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **APPROVED + LOCKED by user 2026-12-13.** Use this job ID as the box reference in every clip; no changes to the box from now on |
-| H3 shock store (guy) | 5s, Wan 3.0 720p, 7.5 cr, refs: box v1. Avatar created in this clip (no separate still, user's call) | 7e73628e-23be-448d-8ffc-a0c94445c3d1 | `clips/H3_shock_store_guy_v1.mp4`. **Awaiting your review** |
+| H3 shock store (guy) | 5s, Wan 3.0 720p, 7.5 cr, refs: box v1. Avatar created in this clip (no separate still, user's call) | 7e73628e-23be-448d-8ffc-a0c94445c3d1 | `clips/H3_shock_store_guy_v1.mp4`. **APPROVED by user 2026-12-13.** This guy = avatar reference from now on |
+| H2 store grab (guy) | 4s Wan 3.0, 6 cr. Refs: shelf frame, avatar frame, box v1 | 24b78383-7bb6-44f5-aaf2-43c3f178d369 | Generating |
+| H1 3-2-1 cloth (guy, gaming room) | 5s Wan 3.0, 7.5 cr. Refs: avatar, box v1 | 43842b2a-79fd-462d-bd19-b5e0f89d3a80 | Generating |
+| H4 tap to pay (guy) | 4s Wan 3.0, 6 cr. Refs: avatar, box v1, store frame | 6ebf1d08-cbd4-4601-99b3-6f0c528bbe6e | Generating |
+| H5 warehouse pallet (guy) | 4s Wan 3.0, 6 cr. Refs: avatar, box v1 | e0d20de2-15ab-4081-8b77-2aec027865e9 | Generating |
