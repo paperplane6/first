@@ -18,8 +18,10 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 ## Uploaded files (Higgsfield media IDs)
 | File | Media ID | Description |
 |---|---|---|
+| reference/hammock_ref_side.jpg | 48991de5-70a0-4c9b-b181-5c7a9b5352b7 | Product reference cropped from the competitor reel at 5.0s (side close-up, no text/logos); user chose a competitor frame for the box art |
 | brand/idle-mode-logo.png | 8afcabaf-9d1a-441f-b1b1-f56453257d5a | User's logo: power-button ring + crescent moon, "idle mode" (idle = near-black #0B0C10, mode + moon = blue), on light grey |
 
 ## Approved frames / clips
 | Concept | Shot | Job ID | Notes |
 |---|---|---|---|
+| Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **Awaiting your review** |
