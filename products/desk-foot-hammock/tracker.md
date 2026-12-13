@@ -8,7 +8,7 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 - How it's used: clip each strap onto the desk edge/frame (left and right) → adjust strap length → rest both feet inside while seated; it swings slightly.
 - Supplier photos: waiting for the supplier link
 - Price point / margin: TBD
-- Brand name / logo / box: **idle mode** (user's logo in `brand/idle-mode-logo.png`). Box style: matte black + neon RGB edge (user, 2026-12-13). Must not resemble the competitor's.
+- Brand name / logo / box: **idle mode** (user's logo in `brand/idle-mode-logo.png`). Box style: matte black + neon RGB edge (user, 2026-12-13). **Box LOCKED: box v1, job 5ca01164-f6ec-4ba6-a1b5-e920f43a150c.** Must not resemble the competitor's.
 
 ## Competitor teardown
 | Ref video | Why it went viral | Usage breakdown | Our better version |
@@ -24,4 +24,4 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 ## Approved frames / clips
 | Concept | Shot | Job ID | Notes |
 |---|---|---|---|
-| Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **Awaiting your review** |
+| Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **APPROVED + LOCKED by user 2026-12-13.** Use this job ID as the box reference in every clip; no changes to the box from now on |
