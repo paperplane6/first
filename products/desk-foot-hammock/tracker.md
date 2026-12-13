@@ -50,3 +50,13 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 | B4 feet in hammock while gaming (2nd angle) | Wan 3.0 4s 720p, 6 cr. Refs: B3 v2 end frame (10d2f896), hammock ref. Low side view at foot height | 079a903a-d5c5-4d13-aabe-f9e78dbd4952 | `clips/B4_feet_gaming_guy_v1.mp4`. User wants a new angle: start close on the feet, then pull back or tilt to show him gaming; toe wiggle |
 | B4 v2 | Feet close-up, toe wiggle, pull back to reveal him gaming | Wan 3.0 720p 5s, 7.5 cr | b3f9c9ba-5a91-4ea6-a9fe-6ed1c0f82229 | `clips/B4_feet_gaming_guy_v2.mp4`. Move and toe wiggle good; tweaks: webcam on the monitor, headphones on his head |
 | B4 v3 | v2 move + webcam on top of the monitor + black headphones ON his head with blue LED glow | Wan 3.0 720p 5s, 7.5 cr | 84ce19db-4d8d-45f2-aa37-40490cde6d97 | `clips/B4_feet_gaming_guy_v3.mp4`. **APPROVED** |
+
+## Finished videos (guy), stitched 2026-12-13, awaiting your review
+Each = hook + B1 v1 → B2 v2 → B3 v2 → B4 v3. In `final/`, with `_phone` copies.
+| Video | Length |
+|---|---|
+| H1_321_cloth_FULL_guy.mp4 | 25.5s |
+| H2_store_grab_FULL_guy.mp4 | 24.5s |
+| H3_shock_store_FULL_guy.mp4 | 25.5s |
+| H4_tap_to_pay_FULL_guy.mp4 | 24.5s |
+| H5_warehouse_pallet_FULL_guy.mp4 | 24.5s |
