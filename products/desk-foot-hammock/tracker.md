@@ -34,7 +34,7 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 |---|---|---|---|
 | Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **APPROVED + LOCKED by user 2026-12-13.** Use this job ID as the box reference in every clip; no changes to the box from now on |
 | H3 shock store (guy) | 5s, Wan 3.0 720p, 7.5 cr, refs: box v1. Avatar created in this clip (no separate still, user's call) | 7e73628e-23be-448d-8ffc-a0c94445c3d1 | `clips/H3_shock_store_guy_v1.mp4`. **APPROVED by user 2026-12-13.** This guy = avatar reference from now on |
-| H2 store grab (guy) | 4s Wan 3.0, 6 cr. Refs: shelf frame, avatar frame, box v1 | 24b78383-7bb6-44f5-aaf2-43c3f178d369 | Generating |
+| H2 store grab (guy) | 4s Wan 3.0, 6 cr. Refs: shelf frame, avatar frame, box v1 | 24b78383-7bb6-44f5-aaf2-43c3f178d369 | `clips/H2_store_grab_guy_v1.mp4`. **Awaiting your review** |
 | H1 3-2-1 cloth (guy, gaming room) | 5s Wan 3.0, 7.5 cr. Refs: avatar, box v1 | 43842b2a-79fd-462d-bd19-b5e0f89d3a80 | Generating |
 | H4 tap to pay (guy) | 4s Wan 3.0, 6 cr. Refs: avatar, box v1, store frame | 6ebf1d08-cbd4-4601-99b3-6f0c528bbe6e | `clips/H4_tap_to_pay_guy_v1.mp4`. **Awaiting your review** |
 | H5 warehouse pallet (guy) | 4s Wan 3.0, 6 cr. Refs: avatar, box v1 | e0d20de2-15ab-4081-8b77-2aec027865e9 | `clips/H5_warehouse_pallet_guy_v1.mp4`. **Awaiting your review** |
