@@ -1,0 +1,74 @@
+<header class="site-header{% if section.settings.sticky %} site-header--sticky{% endif %}">
+  <div class="page-width site-header__inner">
+    <a href="{{ routes.root_url }}" class="site-header__logo" aria-label="{{ shop.name | escape }}">
+      {%- if settings.logo != blank -%}
+        {{ settings.logo | image_url: width: 600 | image_tag: loading: 'eager', class: 'logo-img', style: 'max-width: var(--logo-w)', alt: shop.name }}
+      {%- elsif settings.logo_asset != blank -%}
+        <img class="logo-img" src="{{ settings.logo_asset | asset_url }}" alt="{{ shop.name | escape }}" width="{{ settings.logo_width }}" height="{{ settings.logo_width | divided_by: 3 }}" style="max-width: var(--logo-w)">
+      {%- else -%}
+        <span class="wordmark">{{ section.settings.wordmark | default: shop.name }}</span>
+      {%- endif -%}
+    </a>
+    {%- if section.settings.show_menu -%}
+    <nav class="site-header__nav" aria-label="Main">
+      {%- for link in section.settings.menu.links -%}
+        <a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {%- endfor -%}
+    </nav>
+    {%- endif -%}
+    <div class="site-header__actions">
+      {%- if section.settings.cta_label != blank -%}
+        <a class="btn btn--accent btn--sm site-header__cta" href="{{ section.settings.cta_link | default: '#buy' }}">{{ section.settings.cta_label }}</a>
+      {%- endif -%}
+      <a href="{{ routes.cart_url }}" class="site-header__cart" aria-label="Cart, {{ cart.item_count }} items">
+        {% render 'icon', name: 'cart' %}
+        {%- if cart.item_count > 0 -%}<span class="cart-count">{{ cart.item_count }}</span>{%- endif -%}
+      </a>
+    </div>
+  </div>
+</header>
+<style>:root { --logo-w: {{ settings.logo_width }}px; }</style>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Text logo (shown when no logo image is set)",
+      "default": "STORE"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_menu",
+      "label": "Show menu links",
+      "default": true,
+      "info": "Turn off for a one-page store"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Header button text",
+      "default": "Shop now"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Header button link"
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky",
+      "label": "Sticky header",
+      "default": true
+    }
+  ]
+}
+{% endschema %}

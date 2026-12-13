@@ -1,0 +1,98 @@
+{%- liquid
+  assign has_clip = false
+  for block in section.blocks
+    if block.settings.video != blank
+      assign has_clip = true
+    endif
+  endfor
+-%}
+{%- if has_clip or request.design_mode -%}
+<section class="section" style="background: {{ section.settings.bg }}; color: {{ section.settings.fg }}" id="clips">
+  <div class="page-width">
+    {% render 'section-heading', s: section.settings %}
+    <div class="clips{% if section.blocks.size == 1 %} clips--single{% endif %}">
+      {%- for block in section.blocks -%}
+        <figure class="clip" {{ block.shopify_attributes }}>
+          {%- if block.settings.video != blank -%}
+            {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'clip__video' }}
+          {%- else -%}
+            <div class="clip__video clip__empty">Upload a vertical video in this block</div>
+          {%- endif -%}
+          {%- if block.settings.caption != blank -%}<figcaption>{{ block.settings.caption }}</figcaption>{%- endif -%}
+        </figure>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Video clips",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Small text above heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Seen on your feed"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Background",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "fg",
+      "label": "Text color",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "clip",
+      "name": "Clip",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Vertical video (9:16)"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "Caption"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "Video clips",
+      "blocks": [
+        {
+          "type": "clip"
+        },
+        {
+          "type": "clip"
+        },
+        {
+          "type": "clip"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

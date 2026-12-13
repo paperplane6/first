@@ -1,0 +1,736 @@
+{
+  "theme_name": "Legit Sit",
+  "slug": "legit-sit",
+  "images": {
+    "hero.jpg": "products/legit-sit/store/images/legit-sit-on-body.png",
+    "product-main.jpg": "products/legit-sit/store/images/legit-sit-hero-white.png",
+    "legit-sit-logo-horizontal.png": "products/legit-sit/brand/legit-sit-logo-horizontal.png",
+    "legit-sit-logo-horizontal-light.png": "products/legit-sit/brand/legit-sit-logo-horizontal-light.png",
+    "legit-sit-favicon.png": "products/legit-sit/brand/legit-sit-favicon.png"
+  },
+  "settings": {
+    "color_primary": "#0e0e0e",
+    "color_accent": "#ea1c26",
+    "color_accent_text": "#ffffff",
+    "color_background": "#ffffff",
+    "color_background_alt": "#f4f4f3",
+    "color_text": "#111111",
+    "color_muted": "#5f5f5f",
+    "color_border": "#e4e4e4",
+    "heading_font": "Montserrat",
+    "body_font": "Inter",
+    "button_radius": 8,
+    "card_radius": 16,
+    "page_width": 1200,
+    "logo_asset": "legit-sit-logo-horizontal.png",
+    "logo_width": 170,
+    "favicon_asset": "legit-sit-favicon.png"
+  },
+  "static_sections": {
+    "announcement-bar": {
+      "settings": {
+        "show": true,
+        "bg": "#ea1c26",
+        "fg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "message",
+          "settings": {
+            "text": "FREE SHIPPING ON EVERY ORDER"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "30-DAY MONEY-BACK GUARANTEE"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "SIT ANYWHERE. STAND UP INSTANTLY."
+          }
+        }
+      ]
+    },
+    "header": {
+      "settings": {
+        "wordmark": "LEGIT SIT",
+        "cta_label": "Get yours",
+        "sticky": true
+      }
+    },
+    "footer": {
+      "settings": {
+        "wordmark": "LEGIT SIT",
+        "text": "<p>The chair you wear. Built for long days on your feet.</p>",
+        "email": "",
+        "logo_asset": "legit-sit-logo-horizontal-light.png",
+        "logo_width": 200
+      }
+    }
+  },
+  "home": [
+    {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "The chair you wear",
+        "heading": "Sit anywhere. Literally.",
+        "text": "<p>Legit Sit straps to your legs and turns into a chair the second you bend your knees. Lines, job sites, ice holes, concerts. Stand up and walk like it's not even there.</p>",
+        "button_label": "Get your Legit Sit",
+        "button2_label": "See how it works",
+        "trust": "Free shipping + 30-day money-back guarantee",
+        "fallback_asset": "hero.jpg",
+        "badge": "No stool. No bench. No problem.",
+        "bg": "#f4f4f3",
+        "fg": "#111111"
+      }
+    },
+    {
+      "type": "featured-product",
+      "settings": {
+        "eyebrow": "Limited stock",
+        "atc_label": "Add to cart",
+        "save_label": "Save",
+        "sale_badge_text": "Sale",
+        "fallback_asset": "product-main.jpg",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Sit anywhere: locks in at chair height"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Walk normally with it on"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjusts to your leg length"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Hands-free, nothing to carry"
+          }
+        },
+        {
+          "type": "urgency",
+          "settings": {
+            "text": "In stock: ships in 1-3 business days"
+          }
+        },
+        {
+          "type": "trust",
+          "settings": {
+            "t1": "Free shipping",
+            "t2": "30-day returns",
+            "t3": "Secure checkout"
+          }
+        },
+        {
+          "type": "guarantee",
+          "settings": {
+            "title": "Try it for 30 days",
+            "text": "Don't love it? Send it back for a full refund. No hassle."
+          }
+        },
+        {
+          "type": "payment_icons"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "settings": {
+        "eyebrow": "Why Legit Sit",
+        "heading": "Your legs will thank you",
+        "subheading": "For anyone who's on their feet way longer than they want to be.",
+        "columns": "3",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "seat",
+            "title": "Sit in seconds",
+            "text": "Bend your knees and it locks in at chair height, wherever you're standing."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "walk",
+            "title": "Walk like normal",
+            "text": "It moves with your legs, so you can walk around with it on between sits."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "adjust",
+            "title": "Fits your legs",
+            "text": "Red latches let you set the struts to your leg length."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "feather",
+            "title": "Nothing to carry",
+            "text": "No folding stool under your arm. Your hands stay free."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "clock",
+            "title": "Made for long days",
+            "text": "Warehouse shifts, barbers, retail, lines, events and travel."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "map",
+            "title": "Goes everywhere",
+            "text": "Ice fishing, festivals, theme parks, job sites. If you can stand there, you can sit there."
+          }
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "settings": {
+        "eyebrow": "Under a minute",
+        "heading": "How it works",
+        "button_label": "Get your Legit Sit",
+        "bg": "#f4f4f3"
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Strap it on",
+            "text": "Buckle the waist belt, wrap the thigh straps and hook the heel straps over your shoes."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Set your height",
+            "text": "Click the red latches to match your leg length so the seat lands at chair height."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Sit anywhere",
+            "text": "Bend your knees and sit. Stand up and keep moving whenever you're ready."
+          }
+        }
+      ]
+    },
+    {
+      "type": "video-clips",
+      "settings": {
+        "eyebrow": "As seen on your feed",
+        "heading": "People can't believe it",
+        "subheading": "Real moments, real reactions.",
+        "bg": "#0e0e0e",
+        "fg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "Ice fishing, sitting on nothing"
+          }
+        },
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "Barber shift, off his feet"
+          }
+        },
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "The sit bounce"
+          }
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "settings": {
+        "eyebrow": "No contest",
+        "heading": "Legit Sit vs. the alternatives",
+        "col_us": "Legit Sit",
+        "col_a": "Folding stool",
+        "col_b": "Just standing",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Sit instantly, anywhere",
+            "us": "yes",
+            "a": "no",
+            "b": "no"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Hands-free, nothing to carry",
+            "us": "yes",
+            "a": "no",
+            "b": "yes"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Walk around while wearing it",
+            "us": "yes",
+            "a": "no",
+            "b": "yes"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Takes the load off your legs",
+            "us": "yes",
+            "a": "yes",
+            "b": "no"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Works in tight spaces and lines",
+            "us": "yes",
+            "a": "no",
+            "b": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "settings": {
+        "eyebrow": "The details",
+        "heading": "Specs",
+        "fallback_asset": "product-main.jpg",
+        "note": "",
+        "bg": "#f4f4f3"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 3 lb (1.4 kg)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Max load",
+            "value": "Up to 265 lb (120 kg)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Fits height",
+            "value": "Approx. 4'11\" - 6'3\" (150 - 190 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Seat height",
+            "value": "Adjustable with red quick-release latches"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Materials",
+            "value": "Reinforced struts, molded seat, nylon straps"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Put-on time",
+            "value": "Under 1 minute"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Color",
+            "value": "Black with red latches"
+          }
+        }
+      ]
+    },
+    {
+      "type": "reviews",
+      "settings": {
+        "eyebrow": "Reviews",
+        "heading": "Real people. Real sitting.",
+        "bg": "#ffffff"
+      }
+    },
+    {
+      "type": "faq",
+      "settings": {
+        "heading": "Questions? Answered.",
+        "open_first": true,
+        "bg": "#f4f4f3"
+      },
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "How does it work?",
+            "answer": "<p>Legit Sit straps to the back of your legs. When you bend your knees, the seat and struts lock in at chair height so you can sit anywhere. Stand up and it straightens with your legs so you can walk.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Will it fit me?",
+            "answer": "<p>The struts adjust to your leg length with the red latches, and the waist, thigh and heel straps adjust to your size. See the Specs section for the height range.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I walk with it on?",
+            "answer": "<p>Yes. It moves with your legs, so you can walk between sits. Most people wear it for a shift, a line or an event and take it off after.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "How much weight does it hold?",
+            "answer": "<p>See the Specs section for the maximum load.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "When will my order ship?",
+            "answer": "<p>Orders are processed in 1-3 business days. You'll get a tracking link by email as soon as it ships.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What if I don't like it?",
+            "answer": "<p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it for a full refund.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta-banner",
+      "settings": {
+        "heading": "Stop standing around.",
+        "text": "Sit anywhere, anytime. Your legs will thank you.",
+        "button_label": "Get your Legit Sit",
+        "small": "Free shipping + 30-day money-back guarantee",
+        "bg": "#0e0e0e",
+        "fg": "#ffffff"
+      }
+    }
+  ],
+  "product_page": [
+    {
+      "type": "main-product",
+      "settings": {
+        "eyebrow": "The chair you wear",
+        "atc_label": "Add to cart",
+        "save_label": "Save",
+        "sale_badge_text": "Sale",
+        "fallback_asset": "product-main.jpg"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Sit anywhere: locks in at chair height"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Walk normally with it on"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjusts to your leg length"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Hands-free, nothing to carry"
+          }
+        },
+        {
+          "type": "urgency",
+          "settings": {
+            "text": "In stock: ships in 1-3 business days"
+          }
+        },
+        {
+          "type": "trust",
+          "settings": {
+            "t1": "Free shipping",
+            "t2": "30-day returns",
+            "t3": "Secure checkout"
+          }
+        },
+        {
+          "type": "guarantee",
+          "settings": {
+            "title": "Try it for 30 days",
+            "text": "Don't love it? Send it back for a full refund. No hassle."
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "How to put it on",
+            "content": "<p>1. Buckle the waist belt. 2. Wrap each thigh strap. 3. Hook the heel straps over your shoes. 4. Set the red latches to your leg length.</p>"
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Shipping & returns",
+            "content": "<p>Free shipping on every order. Orders are processed in 1-3 business days with tracking. 30-day money-back guarantee.</p>"
+          }
+        },
+        {
+          "type": "payment_icons"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "settings": {
+        "eyebrow": "Why Legit Sit",
+        "heading": "Your legs will thank you",
+        "columns": "3",
+        "bg": "#f4f4f3"
+      },
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "seat",
+            "title": "Sit in seconds",
+            "text": "Bend your knees and it locks in at chair height."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "walk",
+            "title": "Walk like normal",
+            "text": "It moves with your legs between sits."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "feather",
+            "title": "Nothing to carry",
+            "text": "No stool under your arm. Hands free."
+          }
+        }
+      ]
+    },
+    {
+      "type": "how-it-works",
+      "settings": {
+        "heading": "How it works",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Strap it on",
+            "text": "Waist belt, thigh straps, heel straps."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Set your height",
+            "text": "Click the red latches to your leg length."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Sit anywhere",
+            "text": "Bend your knees and sit. Stand up and go."
+          }
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "settings": {
+        "heading": "Legit Sit vs. the alternatives",
+        "col_us": "Legit Sit",
+        "col_a": "Folding stool",
+        "col_b": "Just standing",
+        "bg": "#f4f4f3"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Sit instantly, anywhere",
+            "us": "yes",
+            "a": "no",
+            "b": "no"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Hands-free, nothing to carry",
+            "us": "yes",
+            "a": "no",
+            "b": "yes"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Walk around while wearing it",
+            "us": "yes",
+            "a": "no",
+            "b": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "settings": {
+        "heading": "Specs",
+        "note": "",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 3 lb (1.4 kg)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Max load",
+            "value": "Up to 265 lb (120 kg)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Fits height",
+            "value": "Approx. 4'11\" - 6'3\" (150 - 190 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Seat height",
+            "value": "Adjustable with red quick-release latches"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Put-on time",
+            "value": "Under 1 minute"
+          }
+        }
+      ]
+    },
+    {
+      "type": "reviews",
+      "settings": {
+        "heading": "Real people. Real sitting.",
+        "bg": "#f4f4f3"
+      }
+    },
+    {
+      "type": "faq",
+      "settings": {
+        "heading": "FAQ",
+        "bg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "Will it fit me?",
+            "answer": "<p>The struts adjust to your leg length and every strap is adjustable. See Specs for the height range.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I walk with it on?",
+            "answer": "<p>Yes. It moves with your legs so you can walk between sits.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What if I don't like it?",
+            "answer": "<p>30-day money-back guarantee. Contact us and we'll help you return it.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta-banner",
+      "settings": {
+        "heading": "Stop standing around.",
+        "button_label": "Add to cart",
+        "small": "Free shipping + 30-day money-back guarantee",
+        "bg": "#0e0e0e",
+        "fg": "#ffffff"
+      }
+    }
+  ]
+}

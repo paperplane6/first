@@ -1,0 +1,30 @@
+{%- comment -%}
+  Upsell add-ons (block type "addon"): a tick-box per add-on product, inside the product form.
+  Ticked add-ons are added to the cart together with the main product (assets/theme.js).
+  The add-on products must be published to the Online Store and tagged "upsell" (keeps them off the auto-redirect).
+{%- endcomment -%}
+{%- assign addon_blocks = section.blocks | where: 'type', 'addon' -%}
+{%- if addon_blocks.size > 0 -%}
+  <div class="addons addons--strip">
+    {%- for block in addon_blocks -%}
+      {%- assign ap = all_products[block.settings.product] -%}
+      {%- if ap != blank and ap.available -%}
+        {%- assign av = ap.selected_or_first_available_variant -%}
+        <label class="addon" {{ block.shopify_attributes }}>
+          <input type="checkbox" class="addon__check js-addon" value="{{ av.id }}">
+          <span class="addon__icon">
+            {%- if block.settings.icon != blank -%}{{ block.settings.icon | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}
+            {%- elsif ap.featured_image -%}{{ ap.featured_image | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}
+            {%- elsif block.settings.fallback_asset != blank -%}<img src="{{ block.settings.fallback_asset | asset_url }}" alt="" width="80" height="80" loading="lazy">{%- endif -%}
+          </span>
+          <span class="addon__main">
+            <span class="addon__title">{{ block.settings.title | default: ap.title }}</span>
+            {%- if block.settings.note != blank -%}<span class="addon__note">{{ block.settings.note }}</span>{%- endif -%}
+          </span>
+          {%- if block.settings.badge != blank -%}<span class="addon__badge">{{ block.settings.badge }}</span>{%- endif -%}
+          <span class="addon__price">+ {{ av.price | money }}</span>
+        </label>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+{%- endif -%}

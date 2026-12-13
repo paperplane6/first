@@ -1,0 +1,55 @@
+{%- comment -%}
+  One-page stores: sends visitors of this page (homepage, catalog, search) straight to the product page.
+  In the theme editor it shows a note instead of redirecting, so the editor keeps working.
+{%- endcomment -%}
+{%- liquid
+  assign target = section.settings.product
+  if target == blank
+    assign target = nil
+    for cand in collections.all.products
+      assign addon_tags = cand.tags | join: '|' | downcase | prepend: '|' | append: '|'
+      assign addon_hit = false
+      if addon_tags contains '|upsell|' or cand.variants.first.requires_shipping == false
+        assign addon_hit = true
+      endif
+      if addon_hit
+        continue
+      endif
+      if target == nil or cand.price > target.price
+        assign target = cand
+      endif
+    endfor
+  endif
+-%}
+{%- if target != blank -%}
+  {%- unless request.design_mode -%}
+    <script>window.location.replace({{ target.url | json }});</script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ target.url }}"></noscript>
+  {%- endunless -%}
+  <div class="page-width section redirect-note">
+    {%- if request.design_mode -%}<p class="editor-hint">Visitors to this page are sent straight to the product page. To edit the product page: use the page menu at the top center of the editor (it says "Home page") → Products → pick your product. Links inside this preview do not switch the editor.</p>{%- endif -%}
+    <p><a class="btn btn--accent" href="{{ target.url }}">{{ section.settings.link_label }}</a></p>
+  </div>
+{%- elsif request.design_mode -%}
+  <div class="page-width editor-hint">Add a product in Shopify admin (Products). Visitors to this page will be sent straight to it.</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Redirect to product",
+  "settings": [
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product",
+      "info": "Leave blank to use the store's first product."
+    },
+    {
+      "type": "text",
+      "id": "link_label",
+      "label": "Fallback link text",
+      "default": "Go to the product"
+    }
+  ]
+}
+{% endschema %}

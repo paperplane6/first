@@ -1,0 +1,121 @@
+<section class="hero" style="--hero-bg: {{ section.settings.bg }}; --hero-fg: {{ section.settings.fg }};">
+  <div class="page-width hero__grid{% if section.settings.image_first %} hero__grid--flip{% endif %}">
+    <div class="hero__copy">
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow eyebrow--accent">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h1 class="hero__title">{{ section.settings.heading }}</h1>
+      {%- if section.settings.text != blank -%}<div class="hero__text rte">{{ section.settings.text }}</div>{%- endif -%}
+      <div class="hero__ctas">
+        {%- if section.settings.button_label != blank -%}<a class="btn btn--accent btn--lg" href="{{ section.settings.button_link | default: '#buy' }}">{{ section.settings.button_label }}</a>{%- endif -%}
+        {%- if section.settings.button2_label != blank -%}<a class="btn btn--ghost btn--lg" href="{{ section.settings.button2_link | default: '#how' }}">{{ section.settings.button2_label }}</a>{%- endif -%}
+      </div>
+      {%- if section.settings.trust != blank -%}<p class="hero__trust">{% render 'icon', name: 'shield' %}<span>{{ section.settings.trust }}</span></p>{%- endif -%}
+    </div>
+    <div class="hero__media">
+      {%- if section.settings.video != blank -%}
+        {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false, class: 'hero__img' }}
+      {%- elsif section.settings.image != blank -%}
+        {{ section.settings.image | image_url: width: 1500 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 50vw, 100vw', widths: '500,800,1100,1500', class: 'hero__img' }}
+      {%- elsif section.settings.fallback_asset != blank -%}
+        <img class="hero__img" src="{{ section.settings.fallback_asset | asset_url }}" alt="{{ section.settings.heading | escape }}" width="1200" height="1200" fetchpriority="high">
+      {%- endif -%}
+      {%- if section.settings.badge != blank -%}<span class="hero__badge">{{ section.settings.badge }}</span>{%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Small text above heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your big promise"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "<p>One line that explains what it does and why it matters.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Main button text",
+      "default": "Shop now"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Main button link"
+    },
+    {
+      "type": "text",
+      "id": "button2_label",
+      "label": "Second button text",
+      "default": "How it works"
+    },
+    {
+      "type": "url",
+      "id": "button2_link",
+      "label": "Second button link"
+    },
+    {
+      "type": "text",
+      "id": "trust",
+      "label": "Trust line",
+      "default": "Free shipping and 30-day returns"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Video (overrides image)"
+    },
+    {
+      "type": "text",
+      "id": "fallback_asset",
+      "label": "Fallback image (theme asset file name)",
+      "default": "hero.jpg"
+    },
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "Badge on image"
+    },
+    {
+      "type": "checkbox",
+      "id": "image_first",
+      "label": "Image on the left",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Background",
+      "default": "#f5f5f4"
+    },
+    {
+      "type": "color",
+      "id": "fg",
+      "label": "Text color",
+      "default": "#111111"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero"
+    }
+  ]
+}
+{% endschema %}

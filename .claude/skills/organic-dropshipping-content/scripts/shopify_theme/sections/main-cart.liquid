@@ -1,0 +1,184 @@
+<section class="section page-width cart">
+  <h1 class="h2">Your cart</h1>
+  {%- liquid
+    assign has_main = false
+    for item in cart.items
+      assign addon_tags = item.product.tags | join: '|' | downcase | prepend: '|' | append: '|'
+      assign addon_hit = false
+      if addon_tags contains '|upsell|' or item.product.variants.first.requires_shipping == false
+        assign addon_hit = true
+      endif
+      for b in section.blocks
+        if b.type == 'addon' and b.settings.product == item.product.handle
+          assign addon_hit = true
+        endif
+      endfor
+      unless addon_hit
+        assign has_main = true
+      endunless
+    endfor
+    assign main_target = section.settings.main_product
+    if main_target == blank
+    assign main_target = nil
+    for cand in collections.all.products
+      assign addon_tags = cand.tags | join: '|' | downcase | prepend: '|' | append: '|'
+      assign addon_hit = false
+      if addon_tags contains '|upsell|' or cand.variants.first.requires_shipping == false
+        assign addon_hit = true
+      endif
+      for b in section.blocks
+        if b.type == 'addon' and b.settings.product == cand.handle
+          assign addon_hit = true
+        endif
+      endfor
+      if addon_hit
+        continue
+      endif
+      if main_target == nil or cand.price > main_target.price
+        assign main_target = cand
+      endif
+    endfor
+    endif
+  -%}
+  {%- if cart.item_count > 0 -%}
+    <form action="{{ routes.cart_url }}" method="post" class="cart__form" novalidate>
+      <ul class="cart__items">
+        {%- for item in cart.items -%}
+          <li class="cart__item">
+            <a class="cart__media" href="{{ item.url }}">
+              {%- if item.image -%}{{ item.image | image_url: width: 240 | image_tag: loading: 'lazy' }}{%- endif -%}
+            </a>
+            <div class="cart__meta">
+              <a href="{{ item.url }}" class="cart__title">{{ item.product.title }}</a>
+              {%- unless item.product.has_only_default_variant -%}<p class="muted">{{ item.variant.title }}</p>{%- endunless -%}
+              <p>{{ item.final_price | money }}</p>
+              {%- for allocation in item.line_level_discount_allocations -%}<p class="cart__discount small">{{ allocation.discount_application.title }} (&minus;{{ allocation.amount | money }})</p>{%- endfor -%}
+              <a class="cart__remove" href="{{ item.url_to_remove }}">Remove</a>
+            </div>
+            <input class="qty__input cart__qty" type="number" name="updates[]" value="{{ item.quantity }}" min="0" aria-label="Quantity for {{ item.product.title | escape }}">
+            <p class="cart__line">{{ item.final_line_price | money }}</p>
+          </li>
+        {%- endfor -%}
+      </ul>
+      <div class="cart__footer">
+        {%- if section.settings.note != blank -%}<p class="cart__note">{% render 'icon', name: 'truck' %}<span>{{ section.settings.note }}</span></p>{%- endif -%}
+        <p class="cart__total"><span>Subtotal</span><strong>{{ cart.total_price | money_with_currency }}</strong></p>
+        <p class="muted small">Taxes and shipping calculated at checkout.</p>
+        <div class="cart__actions">
+          <button type="submit" name="update" class="btn btn--outline">Update cart</button>
+          {%- if has_main -%}<button type="submit" name="checkout" class="btn btn--accent btn--lg">Checkout</button>{%- endif -%}
+        </div>
+        {%- unless has_main -%}
+          <div class="cart__addon-only">
+            <p>{{ section.settings.addon_only_text }}</p>
+            {%- if main_target != blank -%}<a class="btn btn--accent btn--lg" href="{{ main_target.url }}">{{ section.settings.addon_only_button }}</a>{%- endif -%}
+          </div>
+        {%- endunless -%}
+        {%- if additional_checkout_buttons and has_main -%}<div class="cart__dynamic">{{ content_for_additional_checkout_buttons }}</div>{%- endif -%}
+      </div>
+    </form>
+    {%- assign cart_addons = section.blocks | where: 'type', 'addon' -%}
+    {%- if cart_addons.size > 0 -%}
+      <div class="addons addons--cart">
+        {%- for block in cart_addons -%}
+          {%- assign ap = all_products[block.settings.product] -%}
+          {%- if ap != blank and ap.available -%}
+            {%- assign in_cart = false -%}
+            {%- for item in cart.items -%}{%- if item.product_id == ap.id -%}{%- assign in_cart = true -%}{%- endif -%}{%- endfor -%}
+            {%- unless in_cart -%}
+              {%- assign av = ap.selected_or_first_available_variant -%}
+              <form action="{{ routes.cart_add_url }}" method="post" class="addon addon--cart" {{ block.shopify_attributes }}>
+                <input type="hidden" name="id" value="{{ av.id }}">
+                <input type="hidden" name="return_to" value="{{ routes.cart_url }}">
+                <span class="addon__icon">
+                  {%- if block.settings.icon != blank -%}{{ block.settings.icon | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}
+                  {%- elsif ap.featured_image -%}{{ ap.featured_image | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}
+                  {%- elsif block.settings.fallback_asset != blank -%}<img src="{{ block.settings.fallback_asset | asset_url }}" alt="" width="80" height="80" loading="lazy">{%- endif -%}
+                </span>
+                <span class="addon__main">
+                  <span class="addon__title">{{ block.settings.title | default: ap.title }}</span>
+                  {%- if block.settings.note != blank -%}<span class="addon__note">{{ block.settings.note }}</span>{%- endif -%}
+                </span>
+                <button type="submit" class="btn btn--outline addon__add">+ {{ av.price | money }}</button>
+              </form>
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  {%- else -%}
+    <p>Your cart is empty.</p>
+    <a class="btn btn--accent" href="{{ routes.root_url }}">Continue shopping</a>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Cart",
+  "settings": [
+    {
+      "type": "product",
+      "id": "main_product",
+      "label": "Main product (add-on pages and carts point here)",
+      "info": "Pick your main product. Blank = highest-priced non-add-on."
+    },
+    {
+      "type": "text",
+      "id": "note",
+      "label": "Note above the total",
+      "default": "Free shipping on every order"
+    },
+    {
+      "type": "text",
+      "id": "addon_only_text",
+      "label": "Message when the cart has only add-ons",
+      "default": "Extras are only available together with the main product."
+    },
+    {
+      "type": "text",
+      "id": "addon_only_button",
+      "label": "Button to the main product",
+      "default": "Go to the product"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "addon",
+      "name": "Upsell add-on",
+      "settings": [
+        {
+          "type": "text",
+          "id": "product",
+          "label": "Add-on product handle",
+          "info": "The add-on product's URL handle, e.g. mystery-box. Tag it upsell."
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title (blank = product title)"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Small note under the title"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Small tag (e.g. Beliebt)"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon (blank = product image)"
+        },
+        {
+          "type": "text",
+          "id": "fallback_asset",
+          "label": "Fallback icon asset (theme file)"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

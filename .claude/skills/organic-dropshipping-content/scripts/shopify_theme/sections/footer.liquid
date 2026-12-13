@@ -1,0 +1,100 @@
+<footer class="site-footer">
+  <div class="page-width site-footer__grid">
+    <div class="site-footer__brand">
+      {%- if section.settings.logo_asset != blank -%}
+        <img class="site-footer__logo" src="{{ section.settings.logo_asset | asset_url }}" alt="{{ shop.name | escape }}" width="{{ section.settings.logo_width }}" height="{{ section.settings.logo_width | divided_by: 3 }}" loading="lazy">
+      {%- else -%}
+        <span class="wordmark wordmark--light">{{ section.settings.wordmark | default: shop.name }}</span>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}<div class="rte">{{ section.settings.text }}</div>{%- endif -%}
+      {%- if section.settings.email != blank -%}<p>{{ section.settings.email_label }} <a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p>{%- endif -%}
+    </div>
+    {%- if section.settings.show_policies -%}
+      <nav class="site-footer__links" aria-label="{{ section.settings.policies_label | escape }}">
+        {%- for policy in shop.policies -%}<a href="{{ policy.url }}">{{ policy.title }}</a>{%- endfor -%}
+        {%- if section.settings.email != blank -%}<a href="mailto:{{ section.settings.email }}">{{ section.settings.contact_label }}</a>{%- endif -%}
+      </nav>
+    {%- elsif section.settings.menu != blank -%}
+      <nav class="site-footer__links" aria-label="Footer">
+        {%- for link in section.settings.menu.links -%}<a href="{{ link.url }}">{{ link.title }}</a>{%- endfor -%}
+      </nav>
+    {%- endif -%}
+  </div>
+  <div class="page-width site-footer__bottom">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ shop.name }}</p>
+    <div class="payment-icons">
+      {%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag: class: 'payment-icon' }}{%- endfor -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Footer brand text",
+      "default": "STORE"
+    },
+    {
+      "type": "text",
+      "id": "logo_asset",
+      "label": "Footer logo file (light version)"
+    },
+    {
+      "type": "range",
+      "id": "logo_width",
+      "label": "Footer logo width",
+      "min": 80,
+      "max": 300,
+      "step": 10,
+      "unit": "px",
+      "default": 180
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Short text",
+      "default": "<p>Made for people who are tired of standing.</p>"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Support email"
+    },
+    {
+      "type": "text",
+      "id": "email_label",
+      "label": "Text before the email",
+      "default": "Questions?"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_policies",
+      "label": "Show store policy links instead of the menu",
+      "info": "Lists every policy filled in under Settings > Policies",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "policies_label",
+      "label": "Policy links label (screen readers)",
+      "default": "Legal"
+    },
+    {
+      "type": "text",
+      "id": "contact_label",
+      "label": "Contact link text",
+      "default": "Contact"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Footer menu",
+      "default": "footer"
+    }
+  ]
+}
+{% endschema %}

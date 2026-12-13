@@ -1,0 +1,124 @@
+<section class="section" style="background: {{ section.settings.bg }}" id="compare">
+  <div class="page-width">
+    {% render 'section-heading', s: section.settings %}
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead><tr><th></th><th class="compare__us">{{ section.settings.col_us }}</th><th>{{ section.settings.col_a }}</th>{%- if section.settings.col_b != blank -%}<th>{{ section.settings.col_b }}</th>{%- endif -%}</tr></thead>
+        <tbody>
+          {%- for block in section.blocks -%}
+            <tr {{ block.shopify_attributes }}>
+              <th scope="row">{{ block.settings.feature }}</th>
+              {%- assign cells = block.settings.us | append: '|' | append: block.settings.a | append: '|' | append: block.settings.b | split: '|' -%}
+              {%- for cell in cells -%}
+                {%- if forloop.index == 3 and section.settings.col_b == blank -%}{%- continue -%}{%- endif -%}
+                {%- assign v = cell | strip | downcase -%}
+                <td class="{% if forloop.first %}compare__us{% endif %}">
+                  {%- if v == 'yes' -%}<span class="yes">{% render 'icon', name: 'check' %}</span>
+                  {%- elsif v == 'no' -%}<span class="no">{% render 'icon', name: 'x' %}</span>
+                  {%- else -%}{{ cell }}{%- endif -%}
+                </td>
+              {%- endfor -%}
+            </tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Comparison table",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Small text above heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "How it compares"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "text",
+      "id": "col_us",
+      "label": "Your column",
+      "default": "Us"
+    },
+    {
+      "type": "text",
+      "id": "col_a",
+      "label": "Column 2",
+      "default": "Them"
+    },
+    {
+      "type": "text",
+      "id": "col_b",
+      "label": "Column 3 (optional)"
+    },
+    {
+      "type": "color",
+      "id": "bg",
+      "label": "Background",
+      "default": "#f5f5f4"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature",
+          "label": "Feature",
+          "default": "Feature"
+        },
+        {
+          "type": "text",
+          "id": "us",
+          "label": "Your value",
+          "info": "Type yes or no for icons",
+          "default": "yes"
+        },
+        {
+          "type": "text",
+          "id": "a",
+          "label": "Column 2 value",
+          "default": "no"
+        },
+        {
+          "type": "text",
+          "id": "b",
+          "label": "Column 3 value",
+          "default": "no"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Comparison table",
+      "blocks": [
+        {
+          "type": "row"
+        },
+        {
+          "type": "row"
+        },
+        {
+          "type": "row"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
