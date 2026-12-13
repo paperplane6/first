@@ -10,6 +10,12 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 - Price point / margin: TBD
 - Brand name / logo / box: **idle mode** (user's logo in `brand/idle-mode-logo.png`). Box style: matte black + neon RGB edge (user, 2026-12-13). **Box LOCKED: box v1, job 5ca01164-f6ec-4ba6-a1b5-e920f43a150c.** Must not resemble the competitor's.
 
+## ICPs & avatars
+| Character | Description | Setting |
+|---|---|---|
+| Gamer guy (ICP 1) | Late 20s, plays after work / up late (long-time open-world crime-game crowd + streamers; user 2026-12-13). Short messy dark brown hair, trimmed beard, black zip hoodie over grey tee, grey joggers, black headphones around neck | Best Buy-style store (no logos); dark RGB gaming room |
+| Gamer girl (ICP 2) | TBD, built after the guy version | pastel cozy setup |
+
 ## Competitor teardown
 | Ref video | Why it went viral | Usage breakdown | Our better version |
 |---|---|---|---|
@@ -25,3 +31,4 @@ Status: new product, intake started 2026-12-13. Niche switched from office/WFH t
 | Concept | Shot | Job ID | Notes |
 |---|---|---|---|
 | Brand | Box v1 (`brand/box_v1.png`) | 5ca01164-f6ec-4ba6-a1b5-e920f43a150c | FLUX 3, 2 cr. Matte black + RGB edge, logo white/blue, hammock art. **APPROVED + LOCKED by user 2026-12-13.** Use this job ID as the box reference in every clip; no changes to the box from now on |
+| H3 shock store (guy) | 5s, Wan 3.0 720p, 7.5 cr, refs: box v1. Avatar created in this clip (no separate still, user's call) | 7e73628e-23be-448d-8ffc-a0c94445c3d1 | `clips/H3_shock_store_guy_v1.mp4`. **Awaiting your review** |
