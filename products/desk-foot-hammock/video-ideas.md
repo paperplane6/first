@@ -34,8 +34,10 @@ Each video = ONE hook (≈3–5s) + the shared body (≈7s) ≈ 10–12s.
 |---|---|---|---|---|
 | B1 | Unboxing, TOP-DOWN, hands and arms only (black hoodie sleeves): gaming desk with keyboard, laptop, a second monitor and PC with RGB lighting visible; lid lifts straight off our box → lift out the grey hammock with sherpa lining, black straps and clips, whole and visible. Collectibles not needed in this shot | ref 3.1–4.2s | MAGI-2 5s 1080p 12.5 cr | desk frame approved (+ controller); video rendering |
 | B2 | NEW (competitor doesn't have it): hands clip the two strap clips onto the desk edge, left side then right side. Show the clips going on; NOT the hanging-in-the-hammock part | new | TBD | not started |
-| B3 | Cut shot: his feet resting in the hammock under the desk while he games | ref 4.2–5.9s | TBD | not started |
-| B4 | Cut shot: second angle of his feet in the hammock while he games | ref 5.9–9.2s | TBD | not started |
+| B3 | UPDATED by user 2026-12-13: wide room shot (hammock already clipped on from B2). He grabs the white-and-black controller off the desk → sits down in his gaming chair → lifts ONE foot up into the hammock. Room visible: RGB setup, PC, figurines, "Grab_one_fr" gamertag sign. Hard cut to B4 | new (flow) | TBD | not started |
+| B4 | Cut from B3: second angle, BOTH feet resting in the hammock under the desk while he plays a game on the controller | ref 4.2–9.2s | TBD | not started |
+
+Body flow: B1 unboxing → B2 clips onto the desk → B3 controller, sit, one foot in → cut → B4 feet in hammock while gaming.
 
 Room details for the gaming-room shots: RGB lights (not neon), PC setup, collectibles/small figurines (original designs, no licensed characters), and a neon sign with his gamertag **"Grab_one_fr"** on the wall (user 2026-12-13). Use them where the shot shows the room.
 
