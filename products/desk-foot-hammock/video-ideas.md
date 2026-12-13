@@ -29,13 +29,15 @@ Each video = ONE hook (≈3–5s) + the shared body (≈7s) ≈ 10–12s.
 | H4 | **Tap to pay** (new) | Checkout counter: our box on the counter facing camera → avatar's hand taps a phone on the card terminal → terminal beeps/approves → hand slides the box off the counter toward themselves. Close, slightly over-the-shoulder. | new concept | Wan 3.0 4s, ≈6 cr + start frame |
 | H5 | **Warehouse pallet grab** (new) | Huge warehouse store (tall steel racking, concrete floor, no logos): a pallet stacked with our boxes → avatar walks up, lifts one box off the top of the pallet, turns and drops it into a flatbed cart. | new concept | Wan 3.0 4s, ≈6 cr + start frame |
 
-### Body (built once per ICP, reused behind every hook)
+### Body (built once per ICP, reused behind every hook) — UPDATED by user 2026-12-13
 | # | Beat | Copies | Model / est. cost |
 |---|---|---|---|
-| B1 | Unboxing on the gaming desk, top-down: lid off our box → lift out the grey hammock with the sherpa lining and black straps/clips, whole and visible | ref 3.1–4.2s | MAGI 5s ≈12.5 cr |
-| B2 | Side close-up at foot height: socked feet resting in the hammock under the desk, slight sway, hands on keyboard/controller above, RGB glow | ref 4.2–5.9s | Wan 3.0 4s ≈6 cr |
-| B3 | Low front shot from the floor: hammock clipped to both desk edges, both feet inside, gaming chair behind | ref 5.9–7.7s | Wan 3.0 4s ≈6 cr |
-| B4 | Wide side shot of the whole setup: playing a game, feet swinging in the hammock (payoff, CTA moment) | ref 7.7–9.2s | Wan 3.0 4s ≈6 cr |
+| B1 | Unboxing, TOP-DOWN, hands and arms only (black hoodie sleeves): gaming desk with keyboard, laptop, a second monitor and PC with RGB lighting visible; lid lifts straight off our box → lift out the grey hammock with sherpa lining, black straps and clips, whole and visible. Collectibles not needed in this shot | ref 3.1–4.2s | MAGI-2 5s 1080p 12.5 cr |
+| B2 | NEW (competitor doesn't have it): hands clip the two strap clips onto the desk edge, left side then right side. Show the clips going on; NOT the hanging-in-the-hammock part | new | TBD |
+| B3 | Cut shot: his feet resting in the hammock under the desk while he games | ref 4.2–5.9s | TBD |
+| B4 | Cut shot: second angle of his feet in the hammock while he games | ref 5.9–9.2s | TBD |
+
+Room details for the gaming-room shots: RGB lights (not neon), PC setup, collectibles/small figurines (original designs, no licensed characters), and a neon sign with his gamertag **"Grab_one_fr"** on the wall (user 2026-12-13). Use them where the shot shows the room.
 
 Estimated per ICP: hooks ≈31.5 + body ≈30.5 + start frames ≈1–1.25 each ≈ **70 credits**; both ICPs ≈ 140. Exact prices are given before each generation.
 
