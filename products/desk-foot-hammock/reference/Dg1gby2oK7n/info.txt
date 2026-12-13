@@ -1,0 +1,4 @@
+source: products/_new-product/reference/Dg1gby2oK7n/raw.mp4
+duration: 9.23s
+resolution: 1080x1920
+audio track: True
