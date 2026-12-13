@@ -1,6 +1,6 @@
 # Under-desk foot hammock — Tracker
 
-Status: new product, intake started 2026-12-13. Product-selection scorecard: NOT run yet (no credits before it).
+Status: new product, intake started 2026-12-13. Niche switched from office/WFH to GAMING (user, 2026-12-13); ICPs gamer guy + gamer girl, split-tested. Plan and decisions: `video-ideas.md`. Product-selection scorecard: NOT run yet (no credits before it).
 
 ## Intake (fill before any generation)
 - What it is: under-desk foot hammock, grey outer, cream sherpa lining, two black adjustable straps with metal clips that hook over the desk edge.
@@ -8,7 +8,7 @@ Status: new product, intake started 2026-12-13. Product-selection scorecard: NOT
 - How it's used: clip each strap onto the desk edge/frame (left and right) → adjust strap length → rest both feet inside while seated; it swings slightly.
 - Supplier photos: waiting for the supplier link
 - Price point / margin: TBD
-- Brand name / logo / box: TBD (must not resemble the competitor's)
+- Brand name / logo / box: user's own logo + brand name (waiting on files). Box style: matte black + neon RGB edge (user, 2026-12-13). Must not resemble the competitor's.
 
 ## Competitor teardown
 | Ref video | Why it went viral | Usage breakdown | Our better version |

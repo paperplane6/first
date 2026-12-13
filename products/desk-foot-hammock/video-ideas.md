@@ -1,0 +1,51 @@
+# Foot hammock: gaming niche, video ideas
+
+Niche switched from office/WFH to GAMING (user, 2026-12-13). Reference: IG Dg1gby2oK7n (`reference/Dg1gby2oK7n/ANALYSIS.md`).
+
+## Decisions (user, 2026-12-13)
+- ICPs: **gamer guy AND gamer girl, split-tested.** Build the guy version first, then the girl version of the same hooks.
+- Store look: **Best Buy-style** electronics store (bright blue-and-yellow big-box look, gaming-accessory aisle). **No real logos, names or signage** in any clip; the text hook can name the store.
+- Box: **matte black + neon RGB** light-strip edge, hammock shown under a gaming desk. User's own logo + brand name (waiting on files).
+- No text in clips (user adds text in the app). No slow motion. Real-time speed.
+
+## ICP settings
+| | Gamer guy | Gamer girl |
+|---|---|---|
+| Person | 18–30, black hoodie, joggers, black socks | 18–30, oversized pastel hoodie, fuzzy socks |
+| Room | dark room, RGB-lit PC tower, LED strip behind the desk, dual monitors, black gaming chair, headset | white/pink desk, cat-ear headset, fairy lights, pastel RGB, plushie on the shelf |
+| Store hands | black hoodie sleeve, no rings | pastel hoodie sleeve, painted nails |
+
+Same sleeve/nails/socks in every clip of one ICP (continuity).
+
+## Master beat sheet (one body, 5 swappable hooks)
+Each video = ONE hook (≈3–5s) + the shared body (≈7s) ≈ 10–12s.
+
+### Hooks
+| # | Hook | Beats | Copies | Model / est. cost |
+|---|---|---|---|---|
+| H1 | **3-2-1 cloth reveal** (saved concept) | In the gaming room, RGB setup behind. Avatar faces camera, LEFT hand holds our box under a cloth, RIGHT hand pinches the top. Says only "3… 2… 1… let's see how it turns out!", lifting the cloth slightly on each number with a small bob between. Cloth whips off after the line → box revealed, small genuine smile. | saved-concepts "3-2-1 CLOTH REVEAL" | Wan 3.0 720p 5s, refs only, ≈7.5 cr |
+| H2 | **Store grab** | POV in the gaming-accessory aisle: hand pulls our box off a shelf of identical boxes → holds it up to camera → lowers it into the cart. | ref 0.0–3.1s | Wan 3.0 4s, ≈6 cr + start frame |
+| H3 | **In-store gasp + point** (shock store) | Avatar walks the aisle, camera backing up in front → glances aside, double-take, real (not cartoonish) shocked face, points at the shelf → QUICK pan to our boxes on the shelf (hero unit + stock). One take; the shelf frame is the END of the take. | saved-concepts "SHOCK STORE" | Wan 3.0 4s, ≈6 cr |
+| H4 | **Tap to pay** (new) | Checkout counter: our box on the counter facing camera → avatar's hand taps a phone on the card terminal → terminal beeps/approves → hand slides the box off the counter toward themselves. Close, slightly over-the-shoulder. | new concept | Wan 3.0 4s, ≈6 cr + start frame |
+| H5 | **Warehouse pallet grab** (new) | Huge warehouse store (tall steel racking, concrete floor, no logos): a pallet stacked with our boxes → avatar walks up, lifts one box off the top of the pallet, turns and drops it into a flatbed cart. | new concept | Wan 3.0 4s, ≈6 cr + start frame |
+
+### Body (built once per ICP, reused behind every hook)
+| # | Beat | Copies | Model / est. cost |
+|---|---|---|---|
+| B1 | Unboxing on the gaming desk, top-down: lid off our box → lift out the grey hammock with the sherpa lining and black straps/clips, whole and visible | ref 3.1–4.2s | MAGI 5s ≈12.5 cr |
+| B2 | Side close-up at foot height: socked feet resting in the hammock under the desk, slight sway, hands on keyboard/controller above, RGB glow | ref 4.2–5.9s | Wan 3.0 4s ≈6 cr |
+| B3 | Low front shot from the floor: hammock clipped to both desk edges, both feet inside, gaming chair behind | ref 5.9–7.7s | Wan 3.0 4s ≈6 cr |
+| B4 | Wide side shot of the whole setup: playing a game, feet swinging in the hammock (payoff, CTA moment) | ref 7.7–9.2s | Wan 3.0 4s ≈6 cr |
+
+Estimated per ICP: hooks ≈31.5 + body ≈30.5 + start frames ≈1–1.25 each ≈ **70 credits**; both ICPs ≈ 140. Exact prices are given before each generation.
+
+### Suggested text (the user adds text in the app)
+- H1–H5 hook: "GAMER BOYS… you NEED this 😭🎮" / "GAMER GIRLS… you NEED this 😭🎮"
+- B1: "best thing in my cart" · B2–B3: "SO soft inside ☁️" · B4: 'Comment "<KEYWORD>" if you want one!'
+
+## Order of work
+1. User sends logo + brand name → box (FLUX, ≈3 cr) → user approves → box locked.
+2. Supplier link + product photos → product-only reference image (HIGH quality).
+3. Avatars per ICP (guy first).
+4. Per setting, first clip only → approval → rest of that setting.
+5. Stitch each hook + body into one finished video.
