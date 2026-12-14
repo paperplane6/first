@@ -14,3 +14,8 @@
 - **What happened:** In the B2 wide clip the crochet hook warped/bent as she set the blanket down. The start frame had the hook already in her hand, so the video had to move a thin rigid object through the set-down motion.
 - **User fix:** Set the fabric down first, THEN she pulls the hook out from her lap.
 - **Rule:** Keep thin rigid tools (hooks, needles, pens) out of the hands during a set-down motion. Start frames show the fabric alone; the tool appears in its own simple, separate move.
+
+## 2026-12-14: Clip B2 v2, hook still drops and the pose looks stiff
+- **What happened:** v2 (same start frame, the hook "drops into her lap" then she pulls it out) still dropped and glitched the hook. She also sat upright and stiff with the desk held away from her.
+- **User fix:** Start over. She leans back against the couch, the lap desk is pushed up snug against her, and she is already crocheting (no set-down, no pick-up). Natural sounds only: crocheting and sitting, no music.
+- **Rule:** For craft payoffs, start mid-activity with the tool already in hand. Avoid set-down or pick-up moves with thin tools. Avatars sit relaxed (leaning back, desk snug), never stiff and upright.
