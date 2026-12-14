@@ -40,4 +40,4 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 ## Brand: Lapcraft
 | Item | Model / cost | Job | File | Status |
 |---|---|---|---|---|
-| Logo v1 (cozy wordmark + yarn ball & hook icon, sage + cream) | GPT Image 2.6 high, 1.25 cr | 87997b26-c6e6-4c4c-b218-0662d93a3c2f | `brand/lapcraft-logo_v1.png` | Awaiting your review |
+| Logo v1 (cozy wordmark + yarn ball & hook icon, sage + cream) | GPT Image 2.6 high, 1.25 cr | 87997b26-c6e6-4c4c-b218-0662d93a3c2f | `brand/lapcraft-logo_v1.png` | **APPROVED, LOCKED** |

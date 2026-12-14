@@ -1,4 +1,5 @@
 **LOCKED NAME: Lapcraft** (user, 2026-12-14). Handle idea @lapcraft.co.
+**LOCKED LOGO:** `brand/lapcraft-logo.png` (job 87997b26-c6e6-4c4c-b218-0662d93a3c2f), sage green + cream.
 
 # Brand name + bio ideas: crafter lap desk (2026-12-14)
 
