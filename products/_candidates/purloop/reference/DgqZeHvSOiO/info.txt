@@ -1,0 +1,9 @@
+source: https://www.instagram.com/reel/DgqZeHvSOiO/
+duration: 12.05s
+resolution: 1080x1920
+audio track: True
+uploader: Purloop.us
+title: Video by purloop.us
+description: Comment “Comfort” if you’d like to buy one😍📝👩‍🏫#christmas #teacher #school
+like_count: 5927
+comment_count: 265
