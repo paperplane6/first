@@ -14,3 +14,6 @@ Audience (all 4): 99.8-100% non-followers. Men 97% (H3). Ages mostly 18-34. Top 
 - Reach: H2 (half its views came from Facebook). Hold: H1 (lowest skip, most of the video watched). Shares: H1 (8). Likes: H3 (27). Only H2 got comments (4) and profile visits (2).
 - No clear winner yet: 1 day of data, small numbers, and each reel changed hook video, text, comment word, sound, hashtags and post time at once.
 - Buying intent is near zero so far, and most viewers are outside the US.
+
+## Next
+- H5 warehouse pallet: user will post it with the round 2 split test videos (user, 2026-12-14).
