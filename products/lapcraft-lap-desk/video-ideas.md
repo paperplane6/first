@@ -23,7 +23,7 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | S2 | 4.9–5.9s | On the couch by the Christmas tree, slides the pillow around her lap | Same: our avatar slides it around her lap | Clip B: Wan 3.0 4s, 6 cr (S2+S3 one take) | not started |
 | S3 | 5.9–7.0s | Wide: opens the laptop on top | Wide: sets her crochet project (half-made chunky blanket, hook in hand) on the flat top | ↑ Clip B | not started |
 | S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | Clip C: Wan 3.0 4s, 6 cr (S4+S5 one take) | not started |
-| S5 | 7.8–8.7s | Close: water bottle into the other pocket | Close: tumbler into the other pocket | ↑ Clip C | not started |
+| S5 | 7.8–8.7s | Close: water bottle into the other pocket | Close: tumbler into the other pocket (both pockets are identical flat slip pockets) | ↑ Clip C | not started |
 | S6 | 8.7–11.05s | Wide: typing, cozy, smiling, snow outside | Wide: crocheting, cozy, smiling; yarn strand runs from the pocket to her hook | Clip D: Wan 3.0 4s, 6 cr | not started |
 | S7 | 11.05–11.9s | Over-the-shoulder: typing on the laptop | Over-the-shoulder: hands crocheting on the flat top, yarn feeding from the pocket | Clip E: Wan 3.0 4s, 6 cr (trim) | not started |
 
@@ -47,8 +47,8 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | 1 | Brand: name, bio, logo | ✅ Locked (Lapcraft, bio, sage logo) |
 | 2 | Wrap reveal decided | ✅ Copper/brown foil + logo sticker + feel two corners + X cut |
 | 3 | Avatar + couch scene | ✅ Locked (`frames/avatar_LOCKED.png`) |
-| 4 | **Product reference image** | 👉 **WE ARE HERE.** User sent a product photo (`reference/product/product_photo_user_01.jpg`, 2026-12-14); next: clean high-quality product ref (+ pocket close-up from competitor frames) |
-| 5 | Start frames per shot (wrap box top-down, lap scene) | Not started |
+| 4 | Product reference image | ✅ Locked (`frames/product_ref_LOCKED.png`, job e085acd8-5350-4e1c-b488-9d4b9b266057): two identical flat pockets, one per leg |
+| 5 | **Start frames per shot (wrap box top-down, lap scene)** | 👉 **WE ARE HERE** |
 | 6 | Clip A (S1 wrap reveal) first → your approval | Not started |
 | 7 | Clips B–E (S2–S7) | Not started |
 | 8 | Stitch into one finished video (free) | Not started |
