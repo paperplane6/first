@@ -1,4 +1,4 @@
-# Candidate: U-shaped lap desk pillow (competitor: purloop.us)
+# Lapcraft: U-shaped lap desk pillow (competitors: hugdeskco, lapelle.us, purloop.us)
 
 Status: early read, 3 reels / 3 accounts analysed, no credits spent (2026-12-14). Teardown: `reference/DgqZeHvSOiO/ANALYSIS.md`.
 
