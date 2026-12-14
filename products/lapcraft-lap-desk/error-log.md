@@ -28,3 +28,8 @@
 ## 2026-12-14: C2 start frame v1, body and hand on the wrong side
 - **What happened:** v1 framed her torso square to the camera with the hand coming in like C1. In the reference, the camera switches to her other (left) side for the second pocket: torso turned at the upper left, LEFT hand reaching down from the upper right.
 - **Rule:** When a reference cuts to the other side of the product, copy which side the camera is on, which hand she uses and where her body sits. Say all three in the prompt, and use the reference frame that shows the hand most clearly.
+
+## 2026-12-14: Clip E v1, crocheting looks fake (no loops form)
+- **What happened:** Her hands moved the hook, but no loops were created, so it didn't read as real crocheting.
+- **User fix:** The loops must show. A new loop has to start and finish so it looks authentic.
+- **Rule:** For any crochet or knit action, write out the real stitch step by step: hook into the stitch, yarn over, pull a loop through (a loop visibly appears on the hook), yarn over again, pull through, and the new stitch tightens onto the edge. Ask for a slow, natural, readable pace (still real time) and a hook and yarn big enough to see.
