@@ -56,4 +56,4 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 | Clip B v1 (S2+S3: slide pillow around lap → set crochet blanket on top) | Wan 3.0 720p 4s + thinking, 6 cr, start frame 24b55d53 | 78fbe135-b01b-4732-aea7-15c4f90cfb14 | `clips/B_S2S3_lap_crochet_v1.mp4` | REJECTED: pillow deflates into a soft shape on landing; not 1:1 with the reference |
 | Masked ref 5.85s composition (upload) | ffmpeg blur on text band | f4a14c47-8385-495b-a0a8-26ffb7f721b1 | `frames/_B1_end_ref_composition_masked.jpg` | composition ref only |
 | B1 end frame v1 (rigid U landed on lap, copies ref 5.85s) | GPT Image 2.6 high, 1.25 cr | 459afbce-10d6-4097-8e37-af0ea07309a5 | `frames/B1_lap_end_v1.png` → `frames/B1_lap_end_LOCKED.png` | LOCKED |
-| B1 clip v1 (S2 lap slide, start 24b55d53 → end 459afbce) | Wan 3.0 720p 4s + thinking, 6 cr | 41642e10-9f71-4bd0-97be-74b967a88d5a | `clips/B1_S2_lap_slide_v1.mp4` | Awaiting your review |
+| B1 clip v1 (S2 lap slide, start 24b55d53 → end 459afbce) | Wan 3.0 720p 4s + thinking, 6 cr | 41642e10-9f71-4bd0-97be-74b967a88d5a | `clips/B1_S2_lap_slide_v1.mp4` | **APPROVED** |
