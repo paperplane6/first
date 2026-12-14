@@ -14,6 +14,7 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 - **Couch:** wine/burgundy velvet sofa with a chunky **sage green** knitted throw (user 2026-12-14: less cream; pops against the grey pillow and her cream sweater).
 - **Setting:** her own young-adult apartment, cozy and only *semi* decorated for Christmas (~30–40% of the scene) (a small tree or a few lights, early in the season, not fully done). She's an active crafter, so crafting things live in the background: yarn baskets, balls of yarn, knitting needles and hooks in a jar, a half-finished project on the armchair.
 - **Wrap (LOCKED, user 2026-12-14, revised):** shiny brown/copper-bronze foil wrapping paper with the sage Lapcraft logo sticker in the middle. Steps: hands feel two corners of the gift (no pressing the middle, nothing squishes; replaces the lint roll, user 2026-12-14) → scissors X cut → flaps back → reveal. No twine, no rip, no bow (too risky for AI video).
+- **S1 hands (user 2026-12-14):** two people like the reference: her cream knit sleeves + a friend's dark forest-green knit sleeves.
 - No text in clips (user adds text in the app). No slow motion. Real-time speed.
 
 ## Beat sheet (crochet version, copies DgYwQmiSLlZ)
