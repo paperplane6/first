@@ -22,8 +22,8 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 |---|---|---|---|---|---|
 | S1 | 0.0–4.9s | Top-down: pink-wrapped box on a cream rug, lint-rolled, cut in an X, flaps back, black paper, grey pillow revealed | Top-down on a cream rug. Box wrapped in shiny brown/copper foil paper, sage **Lapcraft logo sticker** in the middle. 0–1.5s: her hands feel two corners of the gift, curious, like guessing what's inside; the foil crinkles. She does NOT press the middle and nothing squishes. 1.5–4.0s: scissors cut the wrap in an X. 4.0–4.9s: four hands fold the flaps back → black paper → grey pillow revealed. Crisp foil crinkle and scissor sounds |
 | S2 | 4.9–5.9s | On the couch by the Christmas tree, slides the pillow around her lap | Same: our avatar slides it around her lap | **Clip B1**: Wan 3.0 4s, 6 cr, start = locked clip B start frame, end = locked B1 end frame (rigid U landed on lap) | ✅ Approved (`clips/B1_S2_lap_slide_v1.mp4`) |
-| S3 | 5.9–7.0s | Wide: opens the laptop on top | Wide (cut, like the reference): sets her crochet project (half-made chunky blanket, hook in hand) on the flat top | **Clip B2**: wide start frame 1.25 cr + Wan 3.0 4s, 6 cr | 👉 **NEXT**: start frame ✅ locked, clip not made |
-| S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | Clip C: Wan 3.0 4s, 6 cr (S4+S5 one take) | not started |
+| S3 | 5.9–7.0s | Wide: opens the laptop on top | Wide (cut, like the reference): sets her crochet project (half-made chunky blanket, hook in hand) on the flat top | **Clip B2**: wide start frame 1.25 cr + Wan 3.0 4s, 6 cr | ✅ Approved v3 (`clips/B2_S3_wide_crochet_v3.mp4`): reference couch in burgundy, already crocheting, natural sound + quiet TV |
+| S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | Clip C: Wan 3.0 4s, 6 cr (S4+S5 one take) | 👉 **NEXT** |
 | S5 | 7.8–8.7s | Close: water bottle into the other pocket | Close: tumbler into the other pocket (both pockets are identical flat slip pockets) | ↑ Clip C | not started |
 | S6 | 8.7–11.05s | Wide: typing, cozy, smiling, snow outside | Wide: crocheting, cozy, smiling; yarn strand runs from the pocket to her hook | Clip D: Wan 3.0 4s, 6 cr | not started |
 | S7 | 11.05–11.9s | Over-the-shoulder: typing on the laptop | Over-the-shoulder: hands crocheting on the flat top, yarn feeding from the pocket | Clip E: Wan 3.0 4s, 6 cr (trim) | not started |
@@ -51,7 +51,7 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | 4 | Product reference image | ✅ Locked (`frames/product_ref_LOCKED.png`, job e085acd8-5350-4e1c-b488-9d4b9b266057): two identical flat pockets, one per leg |
 | 5 | Start frames per shot | ✅ S1 wrap start frame locked v2 big box (`frames/S1_wrap_start_LOCKED.png`, job cd256f44-6f45-4692-8124-1d0fe67b2b3c); lap-scene frames come after Clip A |
 | 6 | Clip A (S1 wrap reveal) | ✅ v2 approved (`clips/A_S1_wrap_reveal_v2.mp4`) |
-| 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: Clip B v1 rejected (pillow deflated; the reference has a cut at 5.9s), so it's split into B1 + B2. B1 ✅ approved, B2 start frame v5 ✅ locked (reference couch in burgundy, reference angle) → **B2 clip next** (natural sounds only, she is already crocheting) |
+| 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: A ✅ B1 ✅ B2 ✅ → **Clip C next** (yarn ball + tumbler into the pockets) |
 | 8 | Stitch into one finished video (free) | Not started |
 | 9 | Split-test versions (knit, diamond painting, sketch) | Later |
 | — | Supplier cost/shipping → final GO math | Waiting on supplier |
