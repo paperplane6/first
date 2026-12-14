@@ -84,4 +84,9 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 | E start frame v3 (v2 edit: working yarn ball in her lap about half size, since the blanket is longer) | GPT Image 2.6 high 9:16, 1.25 cr | 8b811a9d-2c19-46b4-b4a0-8ce6b590c1d7 | `frames/E_ots_crochet_start_v3.png` → `frames/E_ots_crochet_start_LOCKED.png` | **APPROVED, LOCKED** |
 | Clip E v1 (over-the-shoulder crocheting, small yarn ball in her lap; natural sound + quiet TV; start 8b811a9d) | Wan 3.0 720p 4s + thinking + audio, 6 cr | 87bc6e20-87b7-4c52-99c9-76888e42df8c | `clips/E_S7_ots_crochet_v1.mp4` | REJECTED: no real loops form, so it does not look like real crocheting |
 | Clip E v2 (real single crochet stitches written out step by step so the loops form; start 8b811a9d) | Wan 3.0 720p 4s + thinking + audio, 6 cr | 85bfc3db-f066-4a38-a515-da212266d5ad | `clips/E_S7_ots_crochet_v2.mp4` | REJECTED: still no real loops. AI video cannot do close-up crochet stitches reliably |
-| Clip E v3 (no stitching: she sets the hook down, lifts the blanket edge to show her progress and smooths it flat; start 8b811a9d) | Wan 3.0 720p 4s + thinking + audio, 6 cr | 102ca70e-5470-4bca-bc5e-f79cc85a41c2 | `clips/E_S7_blanket_showoff_v3.mp4` | Awaiting your review |
+| Clip E v3 (no stitching: she sets the hook down, lifts the blanket edge to show her progress and smooths it flat; start 8b811a9d) | Wan 3.0 720p 4s + thinking + audio, 6 cr | 102ca70e-5470-4bca-bc5e-f79cc85a41c2 | `clips/E_S7_blanket_showoff_v3.mp4` | Not used: user chose to end on clip D |
+
+## Finished video (crochet version)
+| File | Cuts (from each clip) | Length |
+|---|---|---|
+| `final/Lapcraft_crochet_FULL.mp4` (+ `_phone`) | A v2 0–5.04s → B1 0–2.0s → B2 v3 0–1.3s → C1 0–1.9s → C2 0–2.3s → D 0–3.5s (ends on D, no clip E) | 16.05s |

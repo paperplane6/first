@@ -26,7 +26,7 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | **Clip C1** | ✅ Approved (`clips/C1_S4_pocket_yarn_v1.mp4`). **Stitch: use 0–1.9s only** (she disappears at 2.0s). End frame 1.9s = continuity for C2 |
 | S5 | 7.8–8.7s | Close: water bottle into the other pocket | Close: tumbler into the other pocket (both pockets are identical flat slip pockets) | **Clip C2**: start frame 1.25 cr (built from the C1 1.9s end frame) + clip 6 cr | ✅ Approved (`clips/C2_S5_pocket_tumbler_v1.mp4`) |
 | S6 | 8.7–11.05s | Wide: typing, cozy, smiling, snow outside | Wide: crocheting, cozy, smiling. Her working yarn ball sits in her lap so nothing tugs. The visible (left) pocket holds the **spare** yarn ball: when she runs out, she swaps it in without getting up. No tumbler and no yarn in the right pocket in this shot (user 2026-12-14) | Clip D: Wan 3.0 4s, 6 cr | ✅ Approved (`clips/D_S6_wide_crochet_v1.mp4`) |
-| S7 | 11.05–11.9s | Over-the-shoulder: typing on the laptop | Over-the-shoulder: **blanket show-off** (user picked this 2026-12-14 after 2 failed stitch close-ups): she sets the hook down, lifts the longer blanket edge and smooths it flat. Blanket noticeably longer to show progress, working yarn ball in her lap smaller to match (user 2026-12-14), yarn feeding from the ball in her lap; spare yarn ball peeking from the pocket at the bottom (where the reference shows the bottle lid) | Clip E: Wan 3.0 4s, 6 cr (trim) | 👉 Rendering (start frame v3 ✅ locked) |
+| S7 | 11.05–11.9s | Over-the-shoulder: typing on the laptop | Over-the-shoulder: **blanket show-off** (user picked this 2026-12-14 after 2 failed stitch close-ups): she sets the hook down, lifts the longer blanket edge and smooths it flat. Blanket noticeably longer to show progress, working yarn ball in her lap smaller to match (user 2026-12-14), yarn feeding from the ball in her lap; spare yarn ball peeking from the pocket at the bottom (where the reference shows the bottle lid) | Clip E | ❌ Dropped: 2 stitch close-ups failed, show-off v3 not used. Video ends on clip D (user 2026-12-14) |
 
 ≈ **31.5 cr** for the crochet video + ≈ 3–4 cr of images (product reference, avatar, start frames). Exact price before each run.
 
@@ -51,7 +51,7 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | 4 | Product reference image | ✅ Locked (`frames/product_ref_LOCKED.png`, job e085acd8-5350-4e1c-b488-9d4b9b266057): two identical flat pockets, one per leg |
 | 5 | Start frames per shot | ✅ S1 wrap start frame locked v2 big box (`frames/S1_wrap_start_LOCKED.png`, job cd256f44-6f45-4692-8124-1d0fe67b2b3c); lap-scene frames come after Clip A |
 | 6 | Clip A (S1 wrap reveal) | ✅ v2 approved (`clips/A_S1_wrap_reveal_v2.mp4`) |
-| 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: A ✅ B1 ✅ B2 ✅ → Clip C split into C1 (yarn ball) + C2 (tumbler), like the reference cut. C1 ✅ approved (trim to 0–1.9s) → C2 ✅ approved → D ✅ approved → **Clip E next** (over-the-shoulder hands crocheting), then stitch |
-| 8 | Stitch into one finished video (free) | Not started |
+| 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: A ✅ B1 ✅ B2 ✅ → Clip C split into C1 (yarn ball) + C2 (tumbler), like the reference cut. C1 ✅ approved (trim to 0–1.9s) → C2 ✅ approved → D ✅ approved → E dropped, ends on D ✅ |
+| 8 | Stitch into one finished video (free) | ✅ `final/Lapcraft_crochet_FULL.mp4` + `_phone` (16.05s). 👉 **Awaiting your review** |
 | 9 | Split-test versions (knit, diamond painting, sketch) | Later |
 | — | Supplier cost/shipping → final GO math | Waiting on supplier |
