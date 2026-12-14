@@ -1,0 +1,11 @@
+source: https://www.instagram.com/reel/DgYwQmiSLlZ/
+duration: 11.91s
+resolution: 1080x1920
+audio track: True
+uploader: HugDeskCo
+title: Video by hugdeskco
+description: Comment “cozy” if you want one 🫠☁️👩‍💻
+
+#wfhlife #wfh #remotework #girlfriendgifts #cozy
+like_count: 11932
+comment_count: 490
