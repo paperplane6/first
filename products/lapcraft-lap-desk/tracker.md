@@ -59,4 +59,4 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 | B1 clip v1 (S2 lap slide, start 24b55d53 → end 459afbce) | Wan 3.0 720p 4s + thinking, 6 cr | 41642e10-9f71-4bd0-97be-74b967a88d5a | `clips/B1_S2_lap_slide_v1.mp4` | **APPROVED** |
 | Masked ref 6.4s composition (upload) | ffmpeg blur on text band | 61e3d1c9-eed7-4c03-90a3-0a637a804d80 | `frames/_B2_ref_composition_masked.jpg` | composition ref only |
 | B2 wide start frame v1 (wide couch shot, crochet blanket about to go on top, copies ref 6.4s) | GPT Image 2.6 high 9:16, 1.25 cr | 7b8bdb29-9f48-43a1-a83b-148495607c85 | `frames/B2_wide_start_v1.png` → `frames/B2_wide_start_LOCKED.png` | **APPROVED, LOCKED** |
-| B2 clip v1 (S3 wide: sets crochet blanket on the flat top, start 7b8bdb29) | Wan 3.0 720p 4s + thinking, 6 cr | aeb71491-9a14-4d46-8086-d4af29b70498 | `clips/B2_S3_wide_crochet_v1.mp4` | Rendering |
+| B2 clip v1 (S3 wide: sets crochet blanket on the flat top, start 7b8bdb29) | Wan 3.0 720p 4s + thinking, 6 cr | aeb71491-9a14-4d46-8086-d4af29b70498 | `clips/B2_S3_wide_crochet_v1.mp4` | Awaiting your review |
