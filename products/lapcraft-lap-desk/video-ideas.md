@@ -10,12 +10,15 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 ## Decisions (user, 2026-12-14)
 - No branded box (none of the 3 competitors used one). Gift-wrap reveal only.
 - Copy purloop's trick: a **Lapcraft logo sticker** on top of the gift wrap.
+- **Avatar:** cozy crafter, woman in her late 20s, chunky knit sweater in a warm color, hair in a loose claw clip, relatable (not a model).
+- **Setting:** her own young-adult apartment, cozy and only *semi* decorated for Christmas (a small tree or a few lights, early in the season, not fully done). She's an active crafter, so crafting things live in the background: yarn baskets, balls of yarn, knitting needles and hooks in a jar, a half-finished project on the armchair.
+- **Wrap:** proposed brown kraft paper with the sage Lapcraft logo sticker (not too Christmassy, fits crafting, works all year). Awaiting the user's OK.
 - No text in clips (user adds text in the app). No slow motion. Real-time speed.
 
 ## Beat sheet (crochet version, copies DgYwQmiSLlZ)
 | # | Time | Reference shot | Our shot | Clip / model / cost | Status |
 |---|---|---|---|---|---|
-| S1 | 0.0–4.9s | Top-down: pink-wrapped box on a cream rug, lint-rolled, cut in an X, flaps back, black paper, grey pillow revealed | Same, top-down. Wrapped box with the **Lapcraft logo sticker** in the middle. Lint roll → scissors X cut → flaps back → black paper → grey pillow | Clip A: Wan 3.0 5s, 7.5 cr | not started |
+| S1 | 0.0–4.9s | Top-down: pink-wrapped box on a cream rug, lint-rolled, cut in an X, flaps back, black paper, grey pillow revealed | Same, top-down. Box wrapped in brown kraft paper with the **Lapcraft logo sticker** in the middle. Lint roll → scissors X cut → flaps back → black paper → grey pillow | Clip A: Wan 3.0 5s, 7.5 cr | not started |
 | S2 | 4.9–5.9s | On the couch by the Christmas tree, slides the pillow around her lap | Same: our avatar slides it around her lap | Clip B: Wan 3.0 4s, 6 cr (S2+S3 one take) | not started |
 | S3 | 5.9–7.0s | Wide: opens the laptop on top | Wide: sets her crochet project (half-made chunky blanket, hook in hand) on the flat top | ↑ Clip B | not started |
 | S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | Clip C: Wan 3.0 4s, 6 cr (S4+S5 one take) | not started |
