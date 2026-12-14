@@ -50,8 +50,8 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | 3 | Avatar + couch scene | ✅ Locked (`frames/avatar_LOCKED.png`) |
 | 4 | Product reference image | ✅ Locked (`frames/product_ref_LOCKED.png`, job e085acd8-5350-4e1c-b488-9d4b9b266057): two identical flat pockets, one per leg |
 | 5 | Start frames per shot | ✅ S1 wrap start frame locked v2 big box (`frames/S1_wrap_start_LOCKED.png`, job cd256f44-6f45-4692-8124-1d0fe67b2b3c); lap-scene frames come after Clip A |
-| 6 | **Clip A (S1 wrap reveal) first → your approval** | 👉 **WE ARE HERE** |
-| 7 | Clips B–E (S2–S7) | Not started |
+| 6 | Clip A (S1 wrap reveal) | ✅ v2 approved (`clips/A_S1_wrap_reveal_v2.mp4`) |
+| 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: Clip B start frame (her on the couch with the pillow) next |
 | 8 | Stitch into one finished video (free) | Not started |
 | 9 | Split-test versions (knit, diamond painting, sketch) | Later |
 | — | Supplier cost/shipping → final GO math | Waiting on supplier |
