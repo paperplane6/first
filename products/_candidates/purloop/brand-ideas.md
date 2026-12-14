@@ -25,3 +25,7 @@ B. Crochet, knit, diamond paint, all cozied up 🧶 Lap desk with pockets for ya
 C. Crochet. Knit. Diamond paint. 🧶 All from your couch, with pockets for yarn, hooks & snacks ☕ Comment "craft" for the link ⬇️ (124)
 D. Your couch, now a craft station 🛋️🧶 Pockets for yarn, hooks & snacks, so you can crochet, knit or diamond paint all cozied up ☕ Comment "cozy" ⬇️ (145)
 E. Cozy craft station for your lap 🧶 Crochet, knit, diamond paint, with pockets for every supply ☕ Comment "craft" to get yours ⬇️ (127)
+
+## Proposed final bio (user's wording, trimmed to fit 150)
+Your couch, now a craft station 🛋️🧶 Pockets for every supply, so you can crochet, knit, sketch or diamond paint all cozied up ☕ Comment "cozy" ⬇️ (145; ~147 if emojis count double)
+Awaiting the user's OK.
