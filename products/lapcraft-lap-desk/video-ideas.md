@@ -12,13 +12,13 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 - Copy purloop's trick: a **Lapcraft logo sticker** on top of the gift wrap.
 - **Avatar:** cozy crafter, woman in her late 20s, chunky knit sweater in a warm color, hair in a loose claw clip, relatable (not a model).
 - **Setting:** her own young-adult apartment, cozy and only *semi* decorated for Christmas (a small tree or a few lights, early in the season, not fully done). She's an active crafter, so crafting things live in the background: yarn baskets, balls of yarn, knitting needles and hooks in a jar, a half-finished project on the armchair.
-- **Wrap (LOCKED, user 2026-12-14, revised):** shiny brown/copper-bronze foil wrapping paper with the sage Lapcraft logo sticker in the middle. Same proven steps as the 3M video: lint roll → scissors X cut → flaps back → reveal. No twine, no rip, no bow (too risky for AI video).
+- **Wrap (LOCKED, user 2026-12-14, revised):** shiny brown/copper-bronze foil wrapping paper with the sage Lapcraft logo sticker in the middle. Steps: hands feel/squeeze the gift (corners, then press into the middle so the soft foam gives under the foil; replaces the lint roll, user 2026-12-14) → scissors X cut → flaps back → reveal. No twine, no rip, no bow (too risky for AI video).
 - No text in clips (user adds text in the app). No slow motion. Real-time speed.
 
 ## Beat sheet (crochet version, copies DgYwQmiSLlZ)
 | # | Time | Reference shot | Our shot | Clip / model / cost | Status |
 |---|---|---|---|---|---|
-| S1 | 0.0–4.9s | Top-down: pink-wrapped box on a cream rug, lint-rolled, cut in an X, flaps back, black paper, grey pillow revealed | Top-down on a cream rug. Box wrapped in shiny brown/copper foil paper, sage **Lapcraft logo sticker** in the middle. 0–1.5s: a hand rolls a lint roller over the wrap. 1.5–4.0s: scissors cut the wrap in an X. 4.0–4.9s: four hands fold the flaps back → black paper → grey pillow revealed. Crisp foil crinkle and scissor sounds |
+| S1 | 0.0–4.9s | Top-down: pink-wrapped box on a cream rug, lint-rolled, cut in an X, flaps back, black paper, grey pillow revealed | Top-down on a cream rug. Box wrapped in shiny brown/copper foil paper, sage **Lapcraft logo sticker** in the middle. 0–1.5s: her hands feel around the gift, squeezing the corners, then press into the middle and the soft foam squishes down under the crinkling foil and springs back (guessing what's inside). 1.5–4.0s: scissors cut the wrap in an X. 4.0–4.9s: four hands fold the flaps back → black paper → grey pillow revealed. Crisp foil crinkle and scissor sounds |
 | S2 | 4.9–5.9s | On the couch by the Christmas tree, slides the pillow around her lap | Same: our avatar slides it around her lap | Clip B: Wan 3.0 4s, 6 cr (S2+S3 one take) | not started |
 | S3 | 5.9–7.0s | Wide: opens the laptop on top | Wide: sets her crochet project (half-made chunky blanket, hook in hand) on the flat top | ↑ Clip B | not started |
 | S4 | 7.0–7.8s | Close: phone into the side pocket | Close: drops a yarn ball into the side pocket | Clip C: Wan 3.0 4s, 6 cr (S4+S5 one take) | not started |
