@@ -19,7 +19,7 @@ Bio options (IG max 150 characters):
 
 Before locking a name: check the IG + TikTok handle, the .com/.co domain, and a quick USPTO trademark search.
 
-## Bio options: 1 + 3 combined (awaiting the user's pick)
+## Bio options: 1 + 3 combined — user picked D (2026-12-14); "diamond paint" wording under discussion
 A. Your couch, now a craft station 🧶 Crochet, knit & diamond paint, all cozied up ☕ Comment "cozy" to get yours ⬇️ (111)
 B. Crochet, knit, diamond paint, all cozied up 🧶 Lap desk with pockets for yarn, hooks & snacks ☕ Comment "cozy" to get yours ⬇️ (125)
 C. Crochet. Knit. Diamond paint. 🧶 All from your couch, with pockets for yarn, hooks & snacks ☕ Comment "craft" for the link ⬇️ (124)
