@@ -33,3 +33,4 @@
 - **What happened:** Her hands moved the hook, but no loops were created, so it didn't read as real crocheting.
 - **User fix:** The loops must show. A new loop has to start and finish so it looks authentic.
 - **Rule:** For any crochet or knit action, write out the real stitch step by step: hook into the stitch, yarn over, pull a loop through (a loop visibly appears on the hook), yarn over again, pull through, and the new stitch tightens onto the edge. Ask for a slow, natural, readable pace (still real time) and a hook and yarn big enough to see.
+- **Update (E v2):** Writing the stitch out step by step did not help; still no real loops. Conclusion: Wan 3.0 cannot reliably render a close-up crochet stitch. Do not spend more credits retrying it. In close-ups, use actions with no stitch detail (smoothing or lifting the finished piece), or crafts that read easily on video (sketching, diamond painting).
