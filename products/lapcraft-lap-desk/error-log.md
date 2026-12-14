@@ -24,3 +24,7 @@
 - **What happened:** v3 stretched the whole couch so it looked funny, and the frames had a glossy, cinematic AI look unlike the reference's casual phone footage.
 - **User fix:** Extend ONLY the seat cushion she sits on, so her feet hang a little off the floor and it still looks real. Everything should look shot on an iPhone 17 Pro Max, not cinematic.
 - **Rule:** Every frame prompt asks for a casual iPhone 17 Pro Max look: natural light, true colors, deep focus, no bokeh, no film grade or glow. Use the masked reference frame as a look reference. Change furniture only locally, never stretch whole objects.
+
+## 2026-12-14: C2 start frame v1, body and hand on the wrong side
+- **What happened:** v1 framed her torso square to the camera with the hand coming in like C1. In the reference, the camera switches to her other (left) side for the second pocket: torso turned at the upper left, LEFT hand reaching down from the upper right.
+- **Rule:** When a reference cuts to the other side of the product, copy which side the camera is on, which hand she uses and where her body sits. Say all three in the prompt, and use the reference frame that shows the hand most clearly.
