@@ -1,0 +1,10 @@
+source: https://www.instagram.com/reel/DgiwYbhBU-Y/
+duration: 13.45s
+resolution: 1080x1920
+audio track: True
+uploader: Lapelle
+title: Video by lapelle.us
+description: Comment “desk” if you need one! 🤯👩‍💻
+#wfh #remotework #giftideas
+like_count: 15962
+comment_count: 237
