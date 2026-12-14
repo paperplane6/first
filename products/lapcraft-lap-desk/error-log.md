@@ -4,4 +4,4 @@
 |---|---|---|---|
 
 ## Watch-outs (before generation)
-- S1 twine bow pull: AI video often tangles string and fingers. Keep it ONE tug by one hand, the bow unravels and slides off; describe the twine as one simple loop bow. If it fails, fall back to splitting the pull into its own short clip.
+- S1: twine bow and ripping were dropped (2026-12-14) because AI video often tangles string and fingers; the proven foil + X cut is used instead.
