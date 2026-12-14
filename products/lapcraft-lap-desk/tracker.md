@@ -42,4 +42,4 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 |---|---|---|---|---|
 | Logo v1 (cozy wordmark + yarn ball & hook icon, sage + cream) | GPT Image 2.6 high, 1.25 cr | 87997b26-c6e6-4c4c-b218-0662d93a3c2f | `brand/lapcraft-logo_v1.png` | **APPROVED, LOCKED** |
 | Avatar + couch scene v1 (brunette, cream oversized knit, brown leggings; wine velvet sofa + cream knit throw; crafty room, ~1/3 Christmas) | GPT Image 2.6 high 9:16, 1.25 cr | ec5afe15-75d7-4600-ba38-5fdca82da729 | `frames/avatar_couch_v1.png` | Too much cream; throw changed in v2 |
-| Avatar + couch scene v2 (v1 edit: sage green knit throw) | GPT Image 2.6 high 9:16, 1.25 cr | 0848d81e-4185-4b3c-a4a1-d82152d7cbd7 | `frames/avatar_couch_v2_sage_throw.png` | Awaiting your review |
+| Avatar + couch scene v2 (v1 edit: sage green knit throw) | GPT Image 2.6 high 9:16, 1.25 cr | 0848d81e-4185-4b3c-a4a1-d82152d7cbd7 | `frames/avatar_couch_v2_sage_throw.png` (copy: `frames/avatar_LOCKED.png`) | **APPROVED, LOCKED avatar + couch scene** |
