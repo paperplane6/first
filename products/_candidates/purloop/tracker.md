@@ -36,3 +36,8 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 ## Scorecard gaps
 - Need 2+ more competitor reels, ideally with real view counts (TikTok shows them) with real view counts (≥2M from ≥2 accounts) and the first-viral date.
 - Price point / supplier unknown.
+
+## Brand: Lapcraft
+| Item | Model / cost | Job | File | Status |
+|---|---|---|---|---|
+| Logo v1 (cozy wordmark + yarn ball & hook icon, sage + cream) | GPT Image 2.6 high, 1.25 cr | 87997b26-c6e6-4c4c-b218-0662d93a3c2f | `brand/lapcraft-logo_v1.png` | Awaiting your review |
