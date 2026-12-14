@@ -1,3 +1,5 @@
+**LOCKED NAME: Lapcraft** (user, 2026-12-14). Handle idea @lapcraft.co.
+
 # Brand name + bio ideas: crafter lap desk (2026-12-14)
 
 Positioning: the cozy couch craft station for crocheters, knitters and diamond painters. Avoid anything close to the competitors (purloop, hugdeskco, lapelle) and to "purl/loop".
@@ -16,3 +18,10 @@ Bio options (IG max 150 characters):
 3. Crochet, knit, diamond paint, all cozied up 🛋️🧶 Pockets for every supply. Comment "craft" for the link ⬇️
 
 Before locking a name: check the IG + TikTok handle, the .com/.co domain, and a quick USPTO trademark search.
+
+## Bio options: 1 + 3 combined (awaiting the user's pick)
+A. Your couch, now a craft station 🧶 Crochet, knit & diamond paint, all cozied up ☕ Comment "cozy" to get yours ⬇️ (111)
+B. Crochet, knit, diamond paint, all cozied up 🧶 Lap desk with pockets for yarn, hooks & snacks ☕ Comment "cozy" to get yours ⬇️ (125)
+C. Crochet. Knit. Diamond paint. 🧶 All from your couch, with pockets for yarn, hooks & snacks ☕ Comment "craft" for the link ⬇️ (124)
+D. Your couch, now a craft station 🛋️🧶 Pockets for yarn, hooks & snacks, so you can crochet, knit or diamond paint all cozied up ☕ Comment "cozy" ⬇️ (145)
+E. Cozy craft station for your lap 🧶 Crochet, knit, diamond paint, with pockets for every supply ☕ Comment "craft" to get yours ⬇️ (127)
