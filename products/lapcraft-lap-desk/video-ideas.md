@@ -41,8 +41,16 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 - Hook: "Don't let a crochet girl see this 😳😭" (swap "knitting girl" / "diamond painting girl" / "artist girl")
 - CTA (from 8.7s): 'Comment "cozy" if you want one 🧶☁️'
 
-## Order of work
-1. Product-only reference image (HIGH quality, rebuilt from the supplier photos or a masked competitor frame).
-2. Avatar + couch/room frame → approval.
-3. Clip A (wrap reveal) first → approval → the rest.
-4. Stitch into one finished video (free).
+## Order of work (where we are)
+| # | Step | Status |
+|---|---|---|
+| 1 | Brand: name, bio, logo | ✅ Locked (Lapcraft, bio, sage logo) |
+| 2 | Wrap reveal decided | ✅ Copper/brown foil + logo sticker + feel two corners + X cut |
+| 3 | Avatar + couch scene | ✅ Locked (`frames/avatar_LOCKED.png`) |
+| 4 | **Product reference image** | 👉 **WE ARE HERE.** User sent a product photo (`reference/product/product_photo_user_01.jpg`, 2026-12-14); next: clean high-quality product ref (+ pocket close-up from competitor frames) |
+| 5 | Start frames per shot (wrap box top-down, lap scene) | Not started |
+| 6 | Clip A (S1 wrap reveal) first → your approval | Not started |
+| 7 | Clips B–E (S2–S7) | Not started |
+| 8 | Stitch into one finished video (free) | Not started |
+| 9 | Split-test versions (knit, diamond painting, sketch) | Later |
+| — | Supplier cost/shipping → final GO math | Waiting on supplier |
