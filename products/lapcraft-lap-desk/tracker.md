@@ -138,3 +138,6 @@ Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25;
 | H4 clip v1 (hunched over, rubs neck, sighs) | Wan 3.0 4s + thinking + audio, 6 cr, start 29d55f4a | a1d4ee1b-90ae-4503-aa2d-150e4ace083a | `clips/H4_hunched_v1.mp4` | Awaiting your review |
 | H2 clip v1 (he hands her the silver gift, she starts tearing it) | Wan 3.0 4s + thinking + audio, 6 cr, start 3a4b18c3 | 0f55f371-429c-46a0-bc3a-2386129f7706 | `clips/H2_boyfriend_gift_v1.mp4` | Awaiting your review |
 | H5 clip v1 (grandma crocheting, Lapcraft around her waist) | Wan 3.0 4s + thinking + audio, 6 cr, start f89ab24e | a4a8d77f-1a0c-4dd3-8c63-7b3c88614de6 | `clips/H5_grandma_v1.mp4` | Awaiting your review |
+| Montage M1 start frame v1 (blonde 30s woman in bed, reading lamp, US flag on nightstand) | GPT Image 2.6 high 9:16, 1.25 cr | 7dfbdb71-786a-49c9-a1e1-4e69e5e40f0d | `frames/M1_bed_lamp_start_v1.png` | Awaiting your review |
+| Montage M2 start frame v1 (auburn 20s woman, green armchair, bookshelf) | GPT Image 2.6 high 9:16, 1.25 cr | 71fd8e1a-b170-4bc1-9d44-411e88c1a096 | `frames/M2_bookshelf_start_v1.png` | Awaiting your review |
+| Montage M3 start frame v1 (curly-haired 20s woman, beige couch, Christmas tree, US flag) | GPT Image 2.6 high 9:16, 1.25 cr | 506a8264-01e7-4594-ad99-2610ca8ce0db | `frames/M3_tree_flag_start_v1.png` | Awaiting your review |
