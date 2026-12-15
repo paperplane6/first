@@ -55,6 +55,17 @@ Our math at their price: $95 - $71.69 cost - ~$3 card fees = **~$20 per order be
 `https://hugdesk.shop/products/hugdesk-working-pillow`: **$98.99**, no crossed-out price. Buy 1 / 2 / 3 bundle tiers (the tier prices didn't show in the page text). Add-ons: shipping protection $4.99, "Skip the line" priority $4.99. Free shipping; 2-3 days prep + 7-12 days delivery. Memory foam, polyester cover, 61 x 57 x 30 cm. Shows "4.7/5 (10,127 reviews)" labelled as reviews "from other retailers" (borrowed reviews: don't copy, it breaks FTC rules on fake reviews). Same page template as purloop (same sections, wording and priority add-on), so likely the same operator.
 **Market price: ~$95-99 + ~$5-10 in add-ons.** Our margin at $98.99: ~$24 before duties; ~$34 if the buyer takes both add-ons. Still thin: shipping has to come down.
 
+## Competitor price: lapelle-us.shop (checked 2026-12-15)
+`https://lapelle-us.shop/products/lapelle-pillow-desk`: **$109.99** (crossed out $169.99, "SAVE 35%", "Stock Clearance Sale", "98% sold"). Buy 2 = $206.98 ($103.49 each), Buy 3 = $294.47 ($98.16 each). Add-ons $4.99 each: shipping protection, Skip the Line, 30-day warranty. Free shipping; 1-3 days prep + 8-14 business days delivery. 30-day returns. Memory foam, polyester 200 TC cover, 73 x 60 x 30 cm. "4.8/5 (524+ happy customers)". Same template, card wording, bundle labels and review text as hugdesk and purloop: almost certainly one operator with 3 stores.
+
+## Market summary (2026-12-15)
+| Store | 1 pillow | 2 pillows | Add-ons | Delivery |
+|---|---|---|---|---|
+| purloop | $95.00 | $169 | $4.95 | 5-11 bd |
+| hugdesk | $98.99 | (not shown) | 2 x $4.99 | 7-12 bd + prep |
+| lapelle | $109.99 | $206.98 | 3 x $4.99 | 8-14 bd + prep |
+Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25; $109.99 -> ~$35 (+ up to ~$10 add-ons); 2 for $199.99 -> ~$51 for both. **Verdict: still NOT a GO at $46.92 shipping.** With shipping ~$20 (cost ~$45): $99.99 -> ~$52, $109.99 -> ~$62 per order = GO.
+
 ## Brand: Lapcraft
 | Item | Model / cost | Job | File | Status |
 |---|---|---|---|---|
