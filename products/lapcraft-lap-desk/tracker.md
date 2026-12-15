@@ -179,4 +179,4 @@ Base after every hook: B1 0-2.0, B2v3 0-1.3, C1 0-1.9, C2 0-2.3, D 0-3.5. Phone 
 | `final/full/Lapcraft_FULL_H2_boyfriend_gift.mp4` | H2 0-4.04, W3 0-3.0, B2v3 0-1.3, C1, C2, D 0-3.0 | 15.56s | 0-12.5s "He finally gets my yarn obsession 😭" / end CTA | Awaiting your review |
 | `final/full/Lapcraft_FULL_H3_mailer_pov.mp4` | H3 0-3.5, W2 0-3.0, C1, C2, B2v3 0-1.3, D 0-3.0 | 15.02s | 0-12s "Crochet girlies dream gift 🤩" / end CTA | Awaiting your review |
 | `final/full/Lapcraft_FULL_H4_hunched.mp4` | H4 0-4.04, W3 0-3.0, B2v3 0-1.3, C1, C2, D 0-3.0 | 15.56s | 0-4s "My neck after 3 hours of crocheting…" / 4-12.5s "…until I found this 🧶" / end CTA | Awaiting your review |
-| `final/full/Lapcraft_FULL_H5_grandma.mp4` | H5 0-4.04, M1 0-1.5, M2 0-1.5, W3 0-3.0, C1, C2, D 0-2.0 | 16.26s | 0-13s "Got this for my grandma and she hasn't put it down 😭" / end CTA | Awaiting your review |
+| `final/full/Lapcraft_FULL_H5_grandma.mp4` | H5 0-4.04, M1 0-1.5, M2 0-1.5, W3 0-3.0, C1, C2, D 0-2.0 | 16.26s | 0-13s "From grandma to granddaughter, every crocheter needs one 🥰" (user pick 2026-12-15) / end CTA | Awaiting your review |
