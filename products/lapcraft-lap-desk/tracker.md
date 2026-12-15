@@ -147,3 +147,17 @@ Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25;
 | M1 clip v1 (bed, calm crocheting, smile) | Wan 3.0 4s + thinking + audio, 6 cr, start 5be6571f | 99859cb3-ceb0-4597-bb2e-38735ff9f04d | `clips/M1_bed_lamp_v1.mp4` | Awaiting your review: 4.04s, steady crocheting, bottle stays in pocket, clean |
 | M2 clip v1 (bookshelf armchair, calm crocheting) | Wan 3.0 4s + thinking + audio, 6 cr, start a9762ed5 | 7ebcfab0-6436-4b02-85cb-5c5e863494aa | `clips/M2_bookshelf_v1.mp4` | Awaiting your review: 4.04s, she reaches into the pocket ~2s and the top yarn ball disappears after; use 0-2.0s for montage |
 | M3 clip v1 (couch by the tree, laughs off camera) | Wan 3.0 4s + thinking + audio, 6 cr, start 6854ab61 | 499c88c2-02b8-4966-9aad-9dd21cda31ea | `clips/M3_tree_flag_v1.mp4` | Awaiting your review: 4.04s, smiling and crocheting, legs stay in the U, clean |
+
+## Stitched round (2026-12-15) — hook clips H2-H5 and montage clips M1-M3 approved by user
+Base after every hook: B1 0-2.0, B2v3 0-1.3, C1 0-1.9, C2 0-2.3, D 0-3.5. Phone copies in `final/phone/`.
+
+| Video | Build | Length | Status |
+|---|---|---|---|
+| `final/hooks/Lapcraft_H1_gift_wrap.mp4` | A full + base | 16.05s | Awaiting your review |
+| `final/hooks/Lapcraft_H2_boyfriend_gift.mp4` | H2 full + base | 15.06s | Awaiting your review |
+| `final/hooks/Lapcraft_H3_mailer_pov.mp4` | H3 0-3.5 + base | 14.52s | Awaiting your review |
+| `final/hooks/Lapcraft_H4_hunched.mp4` | H4 full + base | 15.06s | Awaiting your review |
+| `final/hooks/Lapcraft_H5_grandma.mp4` | H5 full + base | 15.06s | Awaiting your review |
+| `final/montage/Lapcraft_R1_woollycat_style.mp4` | A 1.54-5.04 (cut + reveal), M1, H5, M2, M3, D @1.5s | 11.0s | Awaiting your review |
+| `final/montage/Lapcraft_R2_pearlora_style.mp4` | H2 0-3.0, B1 0-1.5, M3, M1, H5, M2, D @1.5s | 12.0s | Awaiting your review |
+| `final/montage/Lapcraft_R3_yarnbaa_style.mp4` | H3 0-3.0, M2, M3, H5, M1, D @1.6s | 11.0s | Awaiting your review |
