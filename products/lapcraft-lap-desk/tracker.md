@@ -47,6 +47,10 @@ Note from supplier: "The factory only has this one, ..." (rest of the message no
 
 Read: shipping is 65% of the cost (bulky foam shipped by size). At $71.69 + duties the product needs to sell for ~$149+ to leave a healthy margin. **GO math: NOT a GO at this cost yet.** Next: ask for a vacuum-compressed packing quote, a duties-paid (DDP) price, and check competitor sell prices.
 
+## Competitor price: purloop.shop (checked 2026-12-15)
+`https://purloop.shop/products/purloop-lap-desk-pillow`: **$95.00** (crossed out $135.95, "Christmas Sale -30%"). Buy 2 = $169 ($84.50 each). Free worldwide shipping. +$4.95 "Priority Processing" add-on (free with 2). Delivery 5-11 business days (product data says 8-16 in transit). Claims 4.8/5 from 223 reviews. Velvet cover, 73 x 60 x 30 cm.
+Our math at their price: $95 - $71.69 cost - ~$3 card fees = **~$20 per order before duties**; a 2-pack at $169 leaves ~$20 for both. Too thin. Shipping must come down to ~$20 (landed ~$45) to make ~$47 per order at $95. Still waiting on: compressed-packing + DDP quote from Louise, hugdeskco and lapelle prices.
+
 ## Brand: Lapcraft
 | Item | Model / cost | Job | File | Status |
 |---|---|---|---|---|
