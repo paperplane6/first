@@ -161,3 +161,10 @@ Base after every hook: B1 0-2.0, B2v3 0-1.3, C1 0-1.9, C2 0-2.3, D 0-3.5. Phone 
 | `final/montage/Lapcraft_R1_woollycat_style.mp4` | A 1.54-5.04 (cut + reveal), M1, H5, M2, M3, D @1.5s | 11.0s | Awaiting your review |
 | `final/montage/Lapcraft_R2_pearlora_style.mp4` | H2 0-3.0, B1 0-1.5, M3, M1, H5, M2, D @1.5s | 12.0s | Awaiting your review |
 | `final/montage/Lapcraft_R3_yarnbaa_style.mp4` | H3 0-3.0, M2, M3, H5, M1, D @1.6s | 11.0s | Awaiting your review |
+
+## B1 swap: lap slide with new avatars, no music (user go 2026-12-15, 14.5 cr total)
+| Item | Model / cost | Job ID | File | Status |
+|---|---|---|---|---|
+| W2 start frame v1 (green chair girl holding pillow, about to slide onto lap) | GPT Image 2.6 high 9:16, 1.25 cr, refs a9762ed5 + B1 start 24b55d53 + product | 30642f0b-1048-47e2-a51c-04594fca45a5 | `frames/W2_greenchair_lapslide_start_v1.png` | Awaiting your review |
+| W3 start frame v1 (couch-by-tree girl, same pose) | GPT Image 2.6 high 9:16, 1.25 cr, refs 6854ab61 + 24b55d53 + product | 4b6d5940-fb8b-4ca9-b8eb-bc35b8b93b84 | `frames/W3_tree_lapslide_start_v1.png` | Awaiting your review |
+| W2 / W3 clips | Wan 3.0 4s, audio OFF (no music), 6 cr each | — | — | Waiting on frame approval |
