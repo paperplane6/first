@@ -66,6 +66,11 @@ Our math at their price: $95 - $71.69 cost - ~$3 card fees = **~$20 per order be
 | lapelle | $109.99 | $206.98 | 3 x $4.99 | 8-14 bd + prep |
 Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25; $109.99 -> ~$35 (+ up to ~$10 add-ons); 2 for $199.99 -> ~$51 for both. **Verdict: still NOT a GO at $46.92 shipping.** With shipping ~$20 (cost ~$45): $99.99 -> ~$52, $109.99 -> ~$62 per order = GO.
 
+## Supplier status (2026-12-15)
+- Louise: asked for vacuum-compressed packing quote + duties paid (DDP) price. Waiting.
+- Second supplier: user asked for a quote. Waiting.
+- Target for GO: landed cost (product + shipping + duties) ~$45 or less, delivery within ~14 business days.
+
 ## Brand: Lapcraft
 | Item | Model / cost | Job | File | Status |
 |---|---|---|---|---|
