@@ -171,3 +171,12 @@ Base after every hook: B1 0-2.0, B2v3 0-1.3, C1 0-1.9, C2 0-2.3, D 0-3.5. Phone 
 | W3 start frame v2 (same method) | GPT Image 2.6 high, 1.25 cr, refs 24b55d53 + 6854ab61 | 2213192e-8138-4f34-88a2-8d5f62157270 | `frames/W3_tree_lapslide_start_v2.png` | Awaiting your review |
 | W2 clip v1 (green chair girl lap slide) | Wan 3.0 4s + thinking, audio OFF, 6 cr, start 80e0acc6 (frames v2 APPROVED by user) | 8222e0cd-481b-4f50-b1b2-3c198ab698d8 | `clips/W2_greenchair_lapslide_v1.mp4` | **APPROVED by user 2026-12-15**: 4.0s, silent, pillow stays rigid, wraps waist, pocket faces camera |
 | W3 clip v1 (girl by the tree lap slide) | Wan 3.0 4s + thinking, audio OFF, 6 cr, start 2213192e | d493e81c-dbb7-4004-82e7-a60d25e99db7 | `clips/W3_tree_lapslide_v1.mp4` | **APPROVED by user 2026-12-15**: 4.0s, silent, pillow stays rigid, wraps waist, pocket faces camera |
+
+## Full videos per hook (2026-12-15), new waist-wrap shots W2/W3 replace B1 (no music)
+| Video | Build | Length | On-screen text | Status |
+|---|---|---|---|---|
+| `final/full/Lapcraft_FULL_H1_gift_wrap.mp4` | A 0-5.04, W2 0-3.0, C1 0-1.9, C2 0-2.3, M3 0-1.5, D 0-2.5 | 16.25s | 0-13s "The perfect gift for a crochet lover doesn't exi- 🥰" / 13s-end "Comment 'cozy' if you want one 🥰" | Awaiting your review |
+| `final/full/Lapcraft_FULL_H2_boyfriend_gift.mp4` | H2 0-4.04, W3 0-3.0, B2v3 0-1.3, C1, C2, D 0-3.0 | 15.56s | 0-12.5s "He finally gets my yarn obsession 😭" / end CTA | Awaiting your review |
+| `final/full/Lapcraft_FULL_H3_mailer_pov.mp4` | H3 0-3.5, W2 0-3.0, C1, C2, B2v3 0-1.3, D 0-3.0 | 15.02s | 0-12s "Crochet girlies dream gift 🤩" / end CTA | Awaiting your review |
+| `final/full/Lapcraft_FULL_H4_hunched.mp4` | H4 0-4.04, W3 0-3.0, B2v3 0-1.3, C1, C2, D 0-3.0 | 15.56s | 0-4s "My neck after 3 hours of crocheting…" / 4-12.5s "…until I found this 🧶" / end CTA | Awaiting your review |
+| `final/full/Lapcraft_FULL_H5_grandma.mp4` | H5 0-4.04, M1 0-1.5, M2 0-1.5, W3 0-3.0, C1, C2, D 0-2.0 | 16.26s | 0-13s "Got this for my grandma and she hasn't put it down 😭" / end CTA | Awaiting your review |
