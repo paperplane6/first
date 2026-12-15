@@ -1,2 +1,0 @@
-language: en
-Audio present but no speech detected (music/ambient only).
