@@ -54,4 +54,4 @@ hugdeskco `reference/DgYwQmiSLlZ/` (posted 2026-12-01, 11.9s, music only). ~3M p
 | 7 | **Clips B–E (S2–S7)** | 👉 **WE ARE HERE**: A ✅ B1 ✅ B2 ✅ → Clip C split into C1 (yarn ball) + C2 (tumbler), like the reference cut. C1 ✅ approved (trim to 0–1.9s) → C2 ✅ approved → D ✅ approved → E dropped, ends on D ✅ |
 | 8 | Stitch into one finished video (free) | ✅ `final/Lapcraft_crochet_FULL.mp4` + `_phone` (16.05s). 👉 **Awaiting your review** |
 | 9 | Split-test versions (knit, diamond painting, sketch) | Later |
-| — | Supplier cost/shipping → final GO math | Waiting on supplier |
+| — | Supplier cost/shipping → final GO math | Quote in (2026-12-15): $71.69 landed before duties. Not a GO yet: waiting on compressed-packing + duties-paid quote and competitor prices |

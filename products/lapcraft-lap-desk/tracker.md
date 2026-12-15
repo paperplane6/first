@@ -37,6 +37,16 @@ Verdict: **PASSION NICHE — leaning GO** on the crafter angle, pending supplier
 - Need 2+ more competitor reels, ideally with real view counts (TikTok shows them) with real view counts (≥2M from ≥2 accounts) and the first-viral date.
 - Price point / supplier unknown.
 
+## Supplier quote (Louise, 2026-12-15) - `supplier/quote_2026-12-15_louise.png`
+| Item | Cost |
+|---|---|
+| Product | $24.77 |
+| Shipping to US, YunExpress 6-10 working days | $46.92 |
+| **Landed total (taxes/duties NOT included)** | **$71.69** |
+Note from supplier: "The factory only has this one, ..." (rest of the message not seen yet).
+
+Read: shipping is 65% of the cost (bulky foam shipped by size). At $71.69 + duties the product needs to sell for ~$149+ to leave a healthy margin. **GO math: NOT a GO at this cost yet.** Next: ask for a vacuum-compressed packing quote, a duties-paid (DDP) price, and check competitor sell prices.
+
 ## Brand: Lapcraft
 | Item | Model / cost | Job | File | Status |
 |---|---|---|---|---|
