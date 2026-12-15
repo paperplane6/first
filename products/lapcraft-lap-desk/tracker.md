@@ -124,3 +124,11 @@ Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25;
 | File | Cuts (from each clip) | Length |
 |---|---|---|
 | `final/Lapcraft_crochet_FULL.mp4` (+ `_phone`) | A v2 0–5.04s → B1 0–2.0s → B2 v3 0–1.3s → C1 0–1.9s → C2 0–2.3s → D 0–3.5s (ends on D, no clip E) | 16.05s |
+
+## Hook round (user GO 2026-12-15: 4 hooks, 29 cr; no box, copper wrap / poly mailer instead)
+| Item | Model / cost | Job | File | Status |
+|---|---|---|---|---|
+| H2 start frame v1 (bed, boyfriend in doorway with the copper gift) | GPT Image 2.6 high 9:16, 1.25 cr | cb6d9bf9-6b0a-4480-af2c-763d0eb35941 | `frames/H2_boyfriend_gift_start_v1.png` | Awaiting your review |
+| H3 start frame v1 (POV pulling Lapcraft out of a sage logo poly mailer) | GPT Image 2.6 high 9:16, 1.25 cr | 220428e7-5117-47d3-959f-4519063540c6 | `frames/H3_mailer_pov_start_v1.png` | Awaiting your review (pillow looks rounder than the locked boxy U) |
+| H4 start frame v1 (hunched over crocheting, rubbing her neck) | GPT Image 2.6 high 9:16, 1.25 cr | 29d55f4a-7684-4bf2-a8d6-5803699caac4 | `frames/H4_hunched_start_v1.png` | Awaiting your review |
+| H5 start frame v1 (grandma crocheting on Lapcraft in an armchair) | GPT Image 2.6 high 9:16, 1.25 cr | 5f434187-fbc3-4053-8a59-1400c250e3ce | `frames/H5_grandma_start_v1.png` | Awaiting your review (legs look chunkier than the locked boxy U) |
