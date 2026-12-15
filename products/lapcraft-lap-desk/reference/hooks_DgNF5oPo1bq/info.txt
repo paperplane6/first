@@ -1,0 +1,9 @@
+source: https://www.instagram.com/reel/DgNF5oPo1bq/
+duration: 10.61s
+resolution: 1076x1914
+audio track: True
+uploader: 
+title: Video by woollycat.store
+description: Comment “Cat” if you need one #crocheting #crochetlove #christmas #crochet #usa
+like_count: 27731
+comment_count: 566

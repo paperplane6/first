@@ -1,0 +1,9 @@
+source: https://www.instagram.com/reel/DgJxMDnuGdz/
+duration: 12.52s
+resolution: 1080x1920
+audio track: True
+uploader: 
+title: Video by pearlora.1
+description: He finally gets my yarn obsession 😭🧶 #crochet #giftsforher
+like_count: 23515
+comment_count: 208

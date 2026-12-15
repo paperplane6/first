@@ -1,0 +1,9 @@
+source: https://www.instagram.com/reel/DgN2Pyohe3c/
+duration: 11.50s
+resolution: 1080x1920
+audio track: True
+uploader: 
+title: Video by yarnbaa.us
+description: Comment "Yarn" if you want one 😍🧶🇺🇸 #usa #usareels
+like_count: 27839
+comment_count: 1774
