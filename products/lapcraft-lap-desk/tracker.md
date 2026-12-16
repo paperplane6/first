@@ -70,6 +70,7 @@ Our margin before duties at $71.69 cost (~3% + $0.30 card fees): $99.99 -> ~$25;
 - Louise: asked for vacuum-compressed packing quote + duties paid (DDP) price. Waiting.
 - Second supplier: user asked for a quote. Waiting.
 - **2026-12-16: second supplier quoted $53.80** (user report; still to confirm: includes shipping? duties/DDP? delivery days?). If $53.80 is landed before duties: $99.99 -> ~$42.89 per order, $109.99 -> ~$52.59, 2 for $199.99 -> ~$86 for both. $17.89 cheaper than Louise ($71.69). Close to the ~$45 GO target: GO if duties are included or small and delivery is within ~14 business days.
+- **2026-12-16 confirmed by user: $53.80 is the final cost (shipping and duties included), delivery 6-12 working days. VERDICT: GO** with the second supplier. Faster than all 3 competitors (8-16 days). Next: order a sample, then the store.
 - Target for GO: landed cost (product + shipping + duties) ~$45 or less, delivery within ~14 business days.
 
 ## Brand: Lapcraft
