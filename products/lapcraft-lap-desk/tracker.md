@@ -182,3 +182,12 @@ Base after every hook: B1 0-2.0, B2v3 0-1.3, C1 0-1.9, C2 0-2.3, D 0-3.5. Phone 
 | `final/full/Lapcraft_FULL_H3_mailer_pov.mp4` | H3 0-3.5, W2 0-3.0, C1, C2, B2v3 0-1.3, D 0-3.0 | 15.02s | 0-12s "Crochet girlies dream gift 🤩" / end CTA | Awaiting your review |
 | `final/full/Lapcraft_FULL_H4_hunched.mp4` | H4 0-4.04, W3 0-3.0, B2v3 0-1.3, C1, C2, D 0-3.0 | 15.56s | 0-4s "My neck after 3 hours of crocheting…" / 4-12.5s "…until I found this 🧶" / end CTA | Awaiting your review |
 | `final/full/Lapcraft_FULL_H5_grandma.mp4` | H5 0-4.04, M1 0-1.5, M2 0-1.5, W3 0-3.0, C1, C2, D 0-2.0 | 16.26s | 0-13s "From grandma to granddaughter, every crocheter needs one 🥰" (user pick 2026-12-15) / end CTA | Awaiting your review |
+
+## Pocket close-ups for new avatars (user go 2026-12-16, 29 cr: 4 frames + 4 clips, natural sound, rings + bracelet, no painted nails)
+Both pockets are SIDE pockets: deep narrow one = bottles (like C2), wide flat one = supplies (like C1).
+| Item | Model / cost | Job ID | File | Status |
+|---|---|---|---|---|
+| P1 frame: tree girl, blush pink 40oz tumbler w/ handle (edit of C2 locked 0a5cecf4) | GPT Image 2.6 high, 1.25 cr | b21c9d4a-245c-43d4-b4fb-6b42d504790f | `frames/P1_tree_tumbler_start_v1.png` | Awaiting your review |
+| P2 frame: tree girl, mustard zip hook case (edit of C1 locked d2a7f8ea) | GPT Image 2.6 high, 1.25 cr | d53aef91-5920-4560-9e18-36ffcc386ce9 | `frames/P2_tree_hookcase_start_v1.png` | Awaiting your review |
+| P3 frame: green chair girl, cobalt sport bottle (edit of C2) | GPT Image 2.6 high, 1.25 cr | d37f21db-c1be-413e-9672-3e3b1eeb4de4 | `frames/P3_chair_sportbottle_start_v1.png` | Awaiting your review |
+| P4 frame: green chair girl, lavender yarn skein (edit of C1) | GPT Image 2.6 high, 1.25 cr | f5ee809e-d731-4d22-8626-8ca4f5d76777 | `frames/P4_chair_skein_start_v1.png` | Awaiting your review |
