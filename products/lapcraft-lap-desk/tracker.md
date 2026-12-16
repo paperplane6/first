@@ -191,3 +191,7 @@ Both pockets are SIDE pockets: deep narrow one = bottles (like C2), wide flat on
 | P2 frame: tree girl, mustard zip hook case (edit of C1 locked d2a7f8ea) | GPT Image 2.6 high, 1.25 cr | d53aef91-5920-4560-9e18-36ffcc386ce9 | `frames/P2_tree_hookcase_start_v1.png` | Awaiting your review |
 | P3 frame: green chair girl, cobalt sport bottle (edit of C2) | GPT Image 2.6 high, 1.25 cr | d37f21db-c1be-413e-9672-3e3b1eeb4de4 | `frames/P3_chair_sportbottle_start_v1.png` | Awaiting your review |
 | P4 frame: green chair girl, lavender yarn skein (edit of C1) | GPT Image 2.6 high, 1.25 cr | f5ee809e-d731-4d22-8626-8ca4f5d76777 | `frames/P4_chair_skein_start_v1.png` | Awaiting your review |
+| P1 clip: tumbler into bottle pocket | Wan 3.0 4s + thinking + natural audio, 6 cr, start b21c9d4a (frames APPROVED by user) | eba92305-fe02-4a66-83ce-d3ff4c5daae8 | `clips/P1_tree_tumbler_v1.mp4` | Awaiting your review: clean, tumbler slides in, hand rests on top |
+| P2 clip: hook case into wide pocket | same, start d53aef91 | 121cdacd-1fd8-4fbf-bfa9-5f2b7e84472c | `clips/P2_tree_hookcase_v1.mp4` | Awaiting your review: clean |
+| P3 clip: sport bottle into bottle pocket | same, start d37f21db | 4070e2d9-7f81-459a-8f22-bab5f2c32e32 | `clips/P3_chair_sportbottle_v1.mp4` | Awaiting your review: clean |
+| P4 clip: yarn skein into wide pocket | same, start f5ee809e | 49a27acd-6259-4bdd-bf95-1ec711b881cd | `clips/P4_chair_skein_v1.mp4` | Awaiting your review: paper band on the skein fades out by the end (reads as a round yarn ball) |
