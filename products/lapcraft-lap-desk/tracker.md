@@ -197,3 +197,12 @@ Both pockets are SIDE pockets: deep narrow one = bottles (like C2), wide flat on
 | P2 clip: hook case into wide pocket | same, start d53aef91 | 121cdacd-1fd8-4fbf-bfa9-5f2b7e84472c | `clips/P2_tree_hookcase_v1.mp4` | **APPROVED by user 2026-12-16**: clean |
 | P3 clip: sport bottle into bottle pocket | same, start d37f21db | 4070e2d9-7f81-459a-8f22-bab5f2c32e32 | `clips/P3_chair_sportbottle_v1.mp4` | **APPROVED by user 2026-12-16**: clean |
 | P4 clip: yarn skein into wide pocket | same, start f5ee809e | 49a27acd-6259-4bdd-bf95-1ec711b881cd | `clips/P4_chair_skein_v1.mp4` | **APPROVED by user 2026-12-16**: paper band on the skein fades out by the end (reads as a round yarn ball) |
+
+## Full videos with new pocket clips (2026-12-16). All open on the winning copper-wrap A (0-5.04). Pocket clips cut 0-2.5s.
+| Video | Build | Length | Hook text (0 to ~13s) + CTA last 3s | Status |
+|---|---|---|---|---|
+| `final/full2/Lapcraft_V1_tree_girl.mp4` | A, W3 0-3.0, P1v2, P2, M3 0-3.0 | 16.0s | "Don't let a crochet girl see this 🤫" | Awaiting your review |
+| `final/full2/Lapcraft_V2_green_chair_girl.mp4` | A, W2 0-3.0, P3, P4, M2 0-2.0 | 15.0s | "Don't let a knitter see this 🤫" | Awaiting your review |
+| `final/full2/Lapcraft_V3_mix_a.mp4` | A, W2, P1v2, P4, M1 0-1.5, D 0-2.5 | 17.0s | "Hide this from your mom who crochets 🤫" | Awaiting your review |
+| `final/full2/Lapcraft_V4_mix_b.mp4` | A, W3, P3, P2, H5 0-1.5, D 0-2.5 | 17.0s | "Don't show your crochet bestie this 😭" | Awaiting your review |
+CTA on all: "Comment 'cozy' if you want one 🥰". Phone copies in `final/phone/`.
