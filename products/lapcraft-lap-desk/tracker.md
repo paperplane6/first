@@ -203,6 +203,6 @@ Both pockets are SIDE pockets: deep narrow one = bottles (like C2), wide flat on
 |---|---|---|---|---|
 | `final/full2/Lapcraft_V1_tree_girl.mp4` | A, W3 0-3.0, P1v2, P2, M3 0-3.0 | 16.0s | "Don't let a crochet girl see this 🤫" | Awaiting your review |
 | `final/full2/Lapcraft_V2_green_chair_girl.mp4` | A, W2 0-3.0, P3, P4, M2 0-2.0 | 15.0s | "Don't let a knitter see this 🤫" | Awaiting your review |
-| `final/full2/Lapcraft_V3_mix_a.mp4` | A, W2, P1v2, P4, M1 0-1.5, D 0-2.5 | 17.0s | "never show this to a crocheter" (all lowercase, user pick 2026-12-17; CTA lowercase too) | Awaiting your review |
+| `final/full2/Lapcraft_V3_mix_a.mp4` | A, W2, P1v2, P4, M1 0-1.5, D 0-2.5 | 17.0s | 0-5s "never show this to a crocheter" / 5-14s "…unless you want their back to finally stop hurting" / 14s-end "comment 'cozy' if you want this 🥰" (all lowercase, user picks 2026-12-17) | Awaiting your review |
 | `final/full2/Lapcraft_V4_mix_b.mp4` | A, W3, P3, P2, H5 0-1.5, D 0-2.5 | 17.0s | "Don't show your crochet bestie this 😭" | Awaiting your review |
 CTA on all: "Comment 'cozy' if you want one 🥰". Phone copies in `final/phone/`.
