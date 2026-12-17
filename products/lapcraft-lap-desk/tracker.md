@@ -233,3 +233,6 @@ Redo notes from user (2026-12-18):
 - R1: copy the viral opener exactly: 2 pairs of hands (one from the top holding the gift, hers from the bottom), she feels/pats the gift, then it gets cut open. Bigger box. Keep the copper wrap.
 - R2: after picking the pillow up off the table she sits ALL the way back on the couch; pillow big enough to wrap fully around her waist.
 - R3: legs unfolded and through the U (not tucked); fire lit; bigger tree; more stockings on the mantel; U opening faces her, wrapped around her waist.
+| R1 v2 wrap cut (video ref = uploaded viral opener 00b01ecd, + logo + product) | 0eaa2f66-8dc0-4c99-8cc5-2bcad10e15d7 | `clips/R1_wrap_cut_real_v2.mp4` | Awaiting your review: matches the viral opener (gray sleeves top, burgundy hands bottom, pat, X cut, reveal), big box |
+| R2 v2 lap slide | cf9f7f8a-a3b6-4fd5-b02b-1d8fea159391 | `clips/R2_lap_slide_real_v2.mp4` | Awaiting your review: picks it up, sits all the way back, U wraps her waist |
+| R3 v2 wide crochet | 2e72a276-f582-4989-b792-5afa774948bb | `clips/R3_wide_crochet_real_v2.mp4` | Awaiting your review: fire lit, 6 stockings, bigger tree, legs out; hard to tell if it's a hook or needles at this size |
