@@ -206,3 +206,17 @@ Both pockets are SIDE pockets: deep narrow one = bottles (like C2), wide flat on
 | `final/full2/Lapcraft_V3_mix_a.mp4` | A, W2, P1v2, P4, M1 0-1.5, D 0-2.5 | 17.0s | 0-5s "never show this to a crocheter" / 5-14s "…unless you want their back to finally stop hurting" / 14s-end "comment 'cozy' if you want this 🥰" (all lowercase, user picks 2026-12-17) | Awaiting your review |
 | `final/full2/Lapcraft_V4_mix_b.mp4` | A, W3, P3, P2, H5 0-1.5, D 0-2.5 | 17.0s | "Don't show your crochet bestie this 😭" | Awaiting your review |
 CTA on all: "Comment 'cozy' if you want one 🥰". Phone copies in `final/phone/`.
+
+## NEXT (planned 2026-12-17, not started; waiting on user's go): realistic rebuild of the viral video
+The first video ("Don't let a crochet girl see this 🤫", `final/Lapcraft_crochet_FULL.mp4`) hit ~14.2K views (audience still mostly non-US).
+Rebuild it shot for shot with more realistic footage. New rules: prompt-to-video (Wan 3.0, 4s, 9:16, 720p, thinking + audio, 6 cr each) with `image_references` = product e085acd8 + logo 87997b26 (+ avatar 0848d81e for her face); no start frames unless a shot keeps failing.
+Look: phone at arm's length, slightly tilted or low angle, uneven everyday indoor light, real skin texture with pores, shine and flyaways, casual clothes, lived-in messy rooms, no glossy AI look. (User shared 2 real selfies as a style guide only: not stored, never used as references.)
+| # | Shot | Status |
+|---|---|---|
+| 1 | Copper wrap cut open, top-down | Planned |
+| 2 | Slides it around her waist on the couch | Planned |
+| 3 | Wide shot crocheting | Planned |
+| 4 | Yarn ball into the wide side pocket, close-up | Planned |
+| 5 | Tumbler into the bottle side pocket, close-up (handle stays outside) | Planned |
+| 6 | Ending wide shot crocheting | Planned |
+Price quoted: 36 cr for all 6. Waiting on the user's go.
