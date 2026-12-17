@@ -236,5 +236,10 @@ Redo notes from user (2026-12-18):
 | R1 v2 wrap cut (video ref = uploaded viral opener 00b01ecd, + logo + product) | 0eaa2f66-8dc0-4c99-8cc5-2bcad10e15d7 | `clips/R1_wrap_cut_real_v2.mp4` | REJECTED: keep the movements, but use v1's copper paper + wood floor with area rug; holder in bare arms |
 | R2 v2 lap slide | cf9f7f8a-a3b6-4fd5-b02b-1d8fea159391 | `clips/R2_lap_slide_real_v2.mp4` | REJECTED: keep the movements, but use v1's background |
 | R3 v2 wide crochet | 2e72a276-f582-4989-b792-5afa774948bb | `clips/R3_wide_crochet_real_v2.mp4` | APPROVED |
-| R1 v3 wrap cut (video ref = R1 v2 upload c3c9c2bb, image refs = v1 paper/floor still 0b2b26d8 + logo + product) | 45d47230-65c2-4a5a-b838-e7459a5da714 | `clips/R1_wrap_cut_real_v3.mp4` | Awaiting your review: bare arms with a gold bangle, rug + wood floor, clean cut. Folds came out as diagonal seams on top (not on the sides), a logo sticker was added, and the inner box is gray with tissue, not black |
-| R2 v3 lap slide (video ref = R2 v2 upload 46ad4ec4, image refs = v1 background still d54287dc + avatar + product) | bbd7dbe9-d671-4e5d-83b5-d4020585e108 | `clips/R2_lap_slide_real_v3.mp4` | Awaiting your review: v1 background (beams, brick fireplace, blue-ornament tree), sits back, U wraps her waist |
+| R1 v3 wrap cut (video ref = R1 v2 upload c3c9c2bb, image refs = v1 paper/floor still 0b2b26d8 + logo + product) | 45d47230-65c2-4a5a-b838-e7459a5da714 | `clips/R1_wrap_cut_real_v3.mp4` | APPROVED: bare arms with a gold bangle, rug + wood floor, clean cut. Folds came out as diagonal seams on top (not on the sides), a logo sticker was added, and the inner box is gray with tissue, not black |
+| R2 v3 lap slide (video ref = R2 v2 upload 46ad4ec4, image refs = v1 background still d54287dc + avatar + product) | bbd7dbe9-d671-4e5d-83b5-d4020585e108 | `clips/R2_lap_slide_real_v3.mp4` | APPROVED: v1 background (beams, brick fireplace, blue-ornament tree), sits back, U wraps her waist |
+
+### Full realistic video (2026-12-17)
+`final/full3/Lapcraft_REAL_FULL.mp4` (22.1s, natural sound, no music), phone copy at `final/phone/Lapcraft_REAL_FULL_phone.mp4`.
+Order: R1 v3 (0–5.0), R2 v3 (5.0–9.1), R3 v2 0–3s (9.1–12.1), R4 0–3s (12.1–15.1), R5 0–3s (15.1–18.1), R6 (18.1–22.1).
+Text: 0–5s "Don't let a crochet girl see this 🤫" · 5–15s second line · 15s–end "comment 'cozy' if you want this 🥰". Status: Awaiting your review.
