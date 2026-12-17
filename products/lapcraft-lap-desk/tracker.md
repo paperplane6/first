@@ -222,9 +222,14 @@ Look: phone at arm's length, slightly tilted or low angle, uneven everyday indoo
 Price quoted: 36 cr for all 6. **User go 2026-12-18.** Same avatar (face ref 0848d81e), new look: chunky burgundy knit sweater, light-wash jeans, claw-clip bun. New set: cozy farmhouse, oatmeal linen couch, brown wood floors, real tree with white lights and BLUE ornaments, brick fireplace with stockings. Shot 1 made 5s (~7.5 cr), so total ~37.5 cr.
 | # | Job ID | File | Status |
 |---|---|---|---|
-| R1 wrap cut (5s, refs logo + product) | b6cd91c7-08a6-4913-a1ba-b63abc21c344 | `clips/R1_wrap_cut_real_v1.mp4` | Awaiting your review: very real look (hands, rug, scissors); the pillow inside the box looks like an odd two-hump U from above |
-| R2 lap slide | 71684e4a-e796-410c-9f08-81157ef3d5f4 | `clips/R2_lap_slide_real_v1.mp4` | Awaiting your review: clean, pillow keeps its shape, wraps her waist |
-| R3 wide crochet | 92765df8-7583-4dfb-8e9b-8b9534ef4869 | `clips/R3_wide_crochet_real_v1.mp4` | Awaiting your review: real look; she uses knitting needles (not a crochet hook) |
-| R4 yarn into wide side pocket | 01babf8c-9ae5-4d4e-8699-3cdd42f97aa3 | `clips/R4_pocket_yarn_real_v1.mp4` | Awaiting your review: clean, yarn into the wide pocket, hand rests on top |
-| R5 dusty blue tumbler into bottle side pocket | ea2a82b6-ffd4-48ec-99a7-9ff4be69ad5e | `clips/R5_pocket_tumbler_real_v1.mp4` | Awaiting your review: tumbler goes in; the pocket side bulges/warps a little mid-clip |
-| R6 ending wide crochet | 6523a97e-de35-4604-81b1-c06fda221edd | `clips/R6_end_crochet_real_v1.mp4` | Awaiting your review: clean, blue tumbler in the pocket matches R5; knitting needles again |
+| R1 wrap cut (5s, refs logo + product) | b6cd91c7-08a6-4913-a1ba-b63abc21c344 | `clips/R1_wrap_cut_real_v1.mp4` | REJECTED (action off; see redo notes): very real look (hands, rug, scissors); the pillow inside the box looks like an odd two-hump U from above |
+| R2 lap slide | 71684e4a-e796-410c-9f08-81157ef3d5f4 | `clips/R2_lap_slide_real_v1.mp4` | REJECTED (action off; see redo notes): clean, pillow keeps its shape, wraps her waist |
+| R3 wide crochet | 92765df8-7583-4dfb-8e9b-8b9534ef4869 | `clips/R3_wide_crochet_real_v1.mp4` | REJECTED (action off; see redo notes): real look; she uses knitting needles (not a crochet hook) |
+| R4 yarn into wide side pocket | 01babf8c-9ae5-4d4e-8699-3cdd42f97aa3 | `clips/R4_pocket_yarn_real_v1.mp4` | **APPROVED by user 2026-12-18**: clean, yarn into the wide pocket, hand rests on top |
+| R5 dusty blue tumbler into bottle side pocket | ea2a82b6-ffd4-48ec-99a7-9ff4be69ad5e | `clips/R5_pocket_tumbler_real_v1.mp4` | **APPROVED by user 2026-12-18**: tumbler goes in; the pocket side bulges/warps a little mid-clip |
+| R6 ending wide crochet | 6523a97e-de35-4604-81b1-c06fda221edd | `clips/R6_end_crochet_real_v1.mp4` | **APPROVED by user 2026-12-18**: clean, blue tumbler in the pocket matches R5; knitting needles again |
+
+Redo notes from user (2026-12-18):
+- R1: copy the viral opener exactly: 2 pairs of hands (one from the top holding the gift, hers from the bottom), she feels/pats the gift, then it gets cut open. Bigger box. Keep the copper wrap.
+- R2: after picking the pillow up off the table she sits ALL the way back on the couch; pillow big enough to wrap fully around her waist.
+- R3: legs unfolded and through the U (not tucked); fire lit; bigger tree; more stockings on the mantel; U opening faces her, wrapped around her waist.
