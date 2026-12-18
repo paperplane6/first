@@ -312,3 +312,4 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 - Cause: `button_radius` was 999 in store-config.json, but the theme only allows 0–40. Shopify throws out the whole settings file over one bad value, so everything fell back to defaults. My preview didn't check this, so it looked right.
 - Fix: button_radius set to 40 (still pill-shaped). build_store.py now checks every select and range value against the theme's limits and stops the build if one is off.
 - Rebuilt lapcraft-theme.zip: Theme Check 0 offenses. Status: awaiting re-upload by user.
+- Theme now loads in Shopify, but no product showed: products aren't part of a theme. Made `store/lapcraft-products-import.csv` (Lapcraft Lap Pillow $99.99, 2.05 kg; Shipping protection and Priority processing $4.99, tagged upsell, no shipping). README has import steps. Status: awaiting user import.
