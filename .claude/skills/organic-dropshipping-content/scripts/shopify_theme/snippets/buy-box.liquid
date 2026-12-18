@@ -126,8 +126,13 @@
               assign b_pct = section.settings[pct_key] | default: 0
               assign badge = section.settings[badge_key]
               assign note = section.settings[note_key]
-              assign unit_off = current.price | times: b_pct | divided_by: 100
-              assign b_total = current.price | minus: unit_off | times: b_qty
+              comment
+                Take the % off the whole line and round to the nearest cent, as Shopify's checkout does
+                (per-unit integer math gave $180.00 for 2 × $99.99 at 10% instead of $179.98).
+              endcomment
+              assign b_full = current.price | times: b_qty
+              assign b_off = b_full | times: b_pct | plus: 50 | divided_by: 100
+              assign b_total = b_full | minus: b_off
               assign b_compare = current.compare_at_price | default: current.price | times: b_qty
             -%}
             {%- if b_title != blank and b_qty > 0 -%}
