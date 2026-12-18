@@ -337,3 +337,4 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
   - "He finally gets my yarn obsession": count not visible
   - the original viral: count not visible
 - Read: the realistic footage is the top performer (1,087 and 786). The pain hook is #2 (853), so H4 is already posted. Grandma/knitter is the weakest (430–495).
+- User: the 1,087 video is the split test of the original viral video (the realistic REAL_FULL rebuild).
