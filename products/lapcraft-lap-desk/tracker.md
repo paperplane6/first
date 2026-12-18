@@ -243,3 +243,16 @@ Redo notes from user (2026-12-18):
 `final/full3/Lapcraft_REAL_FULL.mp4` (22.1s, natural sound, no music), phone copy at `final/phone/Lapcraft_REAL_FULL_phone.mp4`.
 Order: R1 v3 (0–5.0), R2 v3 (5.0–9.1), R3 v2 0–3s (9.1–12.1), R4 0–3s (12.1–15.1), R5 0–3s (15.1–18.1), R6 (18.1–22.1).
 Text: 0–5s "Don't let a crochet girl see this 🤫" · 5–15s second line · 15s–end "comment 'cozy' if you want this 🥰". Status: Awaiting your review.
+
+## Store build (started 2026-12-18): competitor product-image teardown
+Sheets: `reference/store_competitors/{purloop,hugdesk,lapelle-us}_sheet.jpg` (reference only, never fed into generations).
+All 3 use the same 6–7 image set:
+1. Hero collage: brand name + "Your cozy home office", product on cream + woman using it, 3 icon benefits (memory foam / laptop desk / work from home).
+2. Product alone, 3/4 angle, warm cream/peach studio background, side pocket visible.
+3. Side view: pocket holding phone + bottle.
+4. In use on sofa: woman in burgundy sweater typing on a laptop, U around her waist, phone in the pocket.
+5. In use in bed, bottle in the side pocket.
+6. "One pillow, three ways": working / reading / relaxing.
+7. Size: 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm) with dimension lines.
+Their gap: every image is WFH/laptop. Nobody shows crafters → Lapcraft's images are crochet/knit-first.
+Specs: the supplier quote has no dimensions, so use 73 × 60 × 30 cm as a placeholder (confirm with the supplier).
