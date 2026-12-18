@@ -1,0 +1,984 @@
+<title>Lapcraft store preview</title><meta name="claude:search" content="A clickable preview of the Lapcraft Shopify store, with a home page and a product page for a U-shaped memory foam lap pillow made for crochet and knitting. Toggle between pages, pick a bundle, tick add-ons and try the buy box. Sage green and cream storefront.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --c-primary: #2f3a28;
+    --c-accent: #6f8f55;
+    --c-accent-text: #ffffff;
+    --c-bg: #fbf8f3;
+    --c-bg-alt: #f3ece2;
+    --c-text: #2b2f27;
+    --c-muted: #6b6f63;
+    --c-border: #e6dfd3;
+    --f-heading: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --f-body: 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --radius: 999px;
+    --card-radius: 18px;
+    --page-width: 1200px;
+  }
+</style>
+<style>
+[hidden]{display:none!important}
+/* Single Product Pro: base styles. Colors/fonts come from theme settings (snippets/css-variables.liquid). */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--c-bg);color:var(--c-text);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video,svg{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit}
+h1,h2,h3,.h2,.wordmark{font-family:var(--f-heading);line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:1rem;top:1rem;z-index:999;background:#fff;padding:.5rem 1rem}
+.page-width{max-width:var(--page-width);margin:0 auto;padding:0 20px}
+.page-width--narrow{max-width:820px}
+.center{text-align:center}
+.muted{color:var(--c-muted)}.small{font-size:.875rem}
+.rte p:last-child{margin-bottom:0}.rte a{color:var(--c-accent)}
+.icon{width:1.25em;height:1.25em;flex:none}
+.placeholder{background:var(--c-bg-alt);fill:var(--c-muted)}
+.editor-hint{padding:1rem;border:2px dashed var(--c-border);border-radius:var(--card-radius);color:var(--c-muted);text-align:center}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:var(--radius);border:2px solid transparent;font-family:var(--f-heading);font-weight:800;font-size:1rem;letter-spacing:.02em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+.btn--accent{background:var(--c-accent);color:var(--c-accent-text);box-shadow:0 8px 24px -10px var(--c-accent)}
+.btn--accent:hover{box-shadow:0 12px 28px -10px var(--c-accent)}
+.btn--outline{background:transparent;border-color:var(--c-text);color:var(--c-text)}
+.btn--ghost{background:transparent;border-color:currentColor;color:inherit}
+.btn--lg{padding:1.05rem 2rem;font-size:1.05rem}
+.btn--sm{padding:.55rem 1rem;font-size:.85rem}
+.btn--block{width:100%}
+
+/* Badges, eyebrow */
+.badge{display:inline-block;padding:.25rem .6rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.02em}
+.badge--accent{background:var(--c-accent);color:var(--c-accent-text)}
+.eyebrow{font-family:var(--f-heading);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.75rem}
+.eyebrow--accent{color:var(--c-accent)}
+
+/* Announcement */
+.announcement{background:var(--ann-bg);color:var(--ann-fg);text-align:center;font-size:.85rem;font-weight:600;letter-spacing:.02em}
+.announcement__track{position:relative;height:38px;overflow:hidden}
+.announcement__item{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;padding:0 1rem;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility 0s linear .25s}
+.announcement__item.is-active{opacity:1;visibility:visible;transform:none;transition:opacity .3s .3s,transform .3s .3s,visibility 0s linear .3s}
+.announcement a{text-decoration:none}
+
+/* Header */
+.site-header{background:var(--c-bg);border-bottom:1px solid var(--c-border);z-index:50}
+.site-header--sticky{position:sticky;top:0}
+.site-header__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.site-header__logo{text-decoration:none;display:flex;align-items:center}
+.logo-img{height:auto;width:100%}
+.wordmark{font-weight:900;font-size:1.5rem;letter-spacing:.04em;text-transform:uppercase;margin:0;color:var(--c-primary)}
+.wordmark::after{content:"";display:inline-block;width:.32em;height:.32em;margin-left:.12em;border-radius:50%;background:var(--c-accent)}
+.wordmark--light{color:#fff}
+.site-header__nav{display:none;gap:1.75rem;font-weight:600}
+.site-header__nav a{text-decoration:none;color:var(--c-muted)}
+.site-header__nav a:hover,.site-header__nav a[aria-current]{color:var(--c-text)}
+.site-header__actions{display:flex;align-items:center;gap:.75rem}
+.site-header__cta{display:none}
+.site-header__cart{position:relative;display:flex;padding:.4rem;text-decoration:none}
+.site-header__cart .icon{width:26px;height:26px}
+.cart-count{position:absolute;top:-2px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--c-accent);color:var(--c-accent-text);font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+@media(min-width:750px){.site-header__nav{display:flex}.site-header__cta{display:inline-flex}}
+
+/* Sections */
+.section{padding:64px 0}
+@media(min-width:990px){.section{padding:96px 0}}
+.section-heading{text-align:center;max-width:720px;margin:0 auto 40px}
+.section-heading--left{text-align:left;margin-left:0}
+.h2{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:900;text-transform:uppercase}
+.section-heading__sub{color:var(--c-muted);font-size:1.1rem}
+
+/* Hero */
+.hero{background:var(--hero-bg);color:var(--hero-fg);padding:40px 0 56px;overflow:hidden}
+.hero__grid{display:grid;gap:28px;align-items:center}
+.hero__title{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
+.hero__text{font-size:1.15rem;max-width:34rem;opacity:.9;margin-bottom:1.5rem}
+.hero__ctas{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero__trust{display:flex;align-items:center;gap:.5rem;margin-top:1.25rem;font-weight:600;font-size:.95rem}
+.hero__trust .icon{color:var(--c-accent)}
+.hero__media{position:relative}
+.hero__img{width:100%;border-radius:var(--card-radius);object-fit:cover;aspect-ratio:1/1}
+.hero__badge{position:absolute;left:16px;bottom:16px;background:var(--c-primary);color:#fff;padding:.55rem 1rem;border-radius:999px;font-weight:800;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase}
+@media(min-width:990px){.hero{padding:72px 0 96px}.hero__grid{grid-template-columns:1.05fr 1fr;gap:64px}.hero__grid--flip .hero__media{order:-1}}
+
+/* Product / buy box */
+.section--product{padding:40px 0 64px}
+.product{display:grid;gap:28px}
+@media(min-width:990px){.product{grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}.product__info{position:sticky;top:96px}}
+.gallery__main{position:relative;background:var(--c-bg-alt);border-radius:var(--card-radius);overflow:hidden}
+.gallery__img{width:100%;aspect-ratio:1/1;object-fit:contain}
+.gallery__badge{position:absolute;top:14px;left:14px}
+.gallery__thumbs{display:flex;gap:10px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+.gallery__thumb{flex:0 0 72px;height:72px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--c-bg-alt);cursor:pointer}
+.gallery__thumb img{width:100%;height:100%;object-fit:cover}
+.gallery__thumb.is-active{border-color:var(--c-accent)}
+.product__title{font-family:var(--f-heading);line-height:1.1;font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;text-transform:uppercase}
+.product__rating{display:flex;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem}
+.stars{display:inline-flex;color:#f5a623}.stars .icon{width:18px;height:18px}
+.price{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:.75rem 0 1rem}
+.price__now{font-family:var(--f-heading);font-size:1.9rem;font-weight:900}
+.price__was{color:var(--c-muted);font-size:1.15rem}
+.product__sub{color:var(--c-muted);margin-bottom:1rem}
+.bullets{list-style:none;margin:0 0 1.25rem;padding:0;display:grid;gap:.55rem}
+.bullets li{display:flex;gap:.6rem;align-items:flex-start;font-weight:600}
+.bullets .icon{color:var(--c-accent);margin-top:.15em}
+.options{display:grid;gap:.75rem;margin-bottom:1rem}
+.option__label{display:block;font-weight:700;margin-bottom:.35rem;font-size:.9rem}
+.option__select{width:100%;padding:.8rem 1rem;border:2px solid var(--c-border);border-radius:var(--radius);background:var(--c-bg);font:inherit}
+.buy-row{display:flex;gap:.75rem}
+.qty{display:flex;align-items:center;border:2px solid var(--c-border);border-radius:var(--radius);overflow:hidden;flex:none}
+.qty__btn{width:42px;height:100%;min-height:52px;border:0;background:transparent;font-size:1.25rem;cursor:pointer}
+.qty__input{width:44px;border:0;text-align:center;font:inherit;font-weight:700;-moz-appearance:textfield;background:transparent}
+.qty__input::-webkit-outer-spin-button,.qty__input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.dynamic-checkout{margin-top:.75rem}
+.urgency{display:flex;align-items:center;gap:.6rem;margin:1rem 0 0;font-weight:600;font-size:.95rem}
+.urgency__dot{width:10px;height:10px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 0 rgba(22,163,74,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+.trust{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;text-align:center;font-size:.8rem;font-weight:700}
+.trust li{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:.75rem .4rem;background:var(--c-bg-alt);border-radius:12px}
+.trust .icon{color:var(--c-accent);width:22px;height:22px}
+.guarantee{display:flex;gap:.9rem;align-items:flex-start;margin-top:1rem;padding:1rem;border:2px solid var(--c-text);border-radius:var(--card-radius)}
+.guarantee .icon{width:30px;height:30px;color:var(--c-accent)}
+.guarantee p{margin:.15rem 0 0;color:var(--c-muted);font-size:.95rem}
+.payment-icons{display:flex;flex-wrap:wrap;gap:6px;margin-top:1rem}
+.payment-icon{width:38px;height:24px}
+.accordion{border-bottom:1px solid var(--c-border)}
+.product__info .accordion:first-of-type{margin-top:1.25rem;border-top:1px solid var(--c-border)}
+.accordion summary{list-style:none;cursor:pointer;padding:1.05rem 0;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.accordion summary::-webkit-details-marker{display:none}
+.accordion summary::after{content:"+";font-size:1.4rem;font-weight:400;transition:transform .2s}
+.accordion[open] summary::after{transform:rotate(45deg)}
+.accordion__body{padding:0 0 1.1rem;color:var(--c-muted)}
+
+/* Sticky ATC */
+.sticky-atc{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--c-bg);border-top:1px solid var(--c-border);box-shadow:0 -10px 30px -12px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s ease}
+.sticky-atc.is-visible{transform:none}
+.sticky-atc__inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:10px;padding-bottom:10px}
+.sticky-atc__info{display:flex;align-items:center;gap:.75rem;min-width:0}
+.sticky-atc__img{width:46px;height:46px;border-radius:8px;object-fit:cover;background:var(--c-bg-alt)}
+.sticky-atc__info>div{min-width:0}
+.sticky-atc__inner>.btn{flex:0 0 auto}
+.sticky-atc__title{display:block;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw}
+.sticky-atc__price{font-weight:700;color:var(--c-muted);font-size:.9rem}
+@media(max-width:749px){.sticky-atc__img,.sticky-atc__title{display:none}.sticky-atc__inner>.btn{flex:1 1 auto}.sticky-atc__price{font-size:1.05rem;color:var(--c-text);white-space:nowrap}}
+
+/* Benefits */
+.benefits{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:600px){.benefits{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:990px){.benefits--3{grid-template-columns:repeat(3,1fr)}.benefits--4{grid-template-columns:repeat(4,1fr)}}
+.benefit{padding:28px;border-radius:var(--card-radius);background:var(--c-bg-alt);border:1px solid var(--c-border)}
+.benefit__icon{display:inline-flex;width:52px;height:52px;align-items:center;justify-content:center;border-radius:14px;background:var(--c-primary);color:#fff;margin-bottom:1rem}
+.benefit__icon .icon{width:26px;height:26px}
+.benefit__title{font-size:1.2rem;font-weight:800;text-transform:uppercase}
+.benefit__text{color:var(--c-muted);margin:0}
+
+/* Steps */
+.steps{list-style:none;margin:0 0 40px;padding:0;display:grid;gap:20px}
+@media(min-width:990px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding:28px;background:var(--c-bg);border-radius:var(--card-radius);border:1px solid var(--c-border)}
+.step__media{margin:-28px -28px 20px;border-radius:var(--card-radius) var(--card-radius) 0 0;overflow:hidden}
+.step__media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.step__num{display:inline-flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;background:var(--c-accent);color:var(--c-accent-text);font-family:var(--f-heading);font-weight:900;font-size:1.2rem;margin-bottom:.9rem}
+.step__title{font-size:1.25rem;font-weight:800;text-transform:uppercase}
+.step__text{color:var(--c-muted);margin:0}
+
+/* Video clips */
+.clips{display:grid;grid-auto-flow:column;grid-auto-columns:72%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+@media(min-width:750px){.clips{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto}}
+.clip{margin:0;scroll-snap-align:start}
+.clips--single{display:flex;justify-content:center;overflow:visible}
+.clips--single .clip{width:min(360px,82%)}
+.clip__video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--card-radius);background:#222}
+.clip__empty{display:flex;align-items:center;justify-content:center;color:#aaa;font-size:.9rem;text-align:center;padding:1rem}
+.clip figcaption{margin-top:.6rem;font-weight:700;opacity:.9}
+
+/* Specs */
+.specs{display:grid;gap:32px;align-items:center}
+@media(min-width:990px){.specs{grid-template-columns:1fr 1fr;gap:64px}.specs--solo{grid-template-columns:1fr;max-width:820px}}
+.specs__media img{width:100%;border-radius:var(--card-radius);background:var(--c-bg-alt)}
+.specs__table{width:100%;border-collapse:collapse}
+.specs__table th,.specs__table td{padding:.9rem 0;border-bottom:1px solid var(--c-border);text-align:left;vertical-align:top}
+.specs__table th{font-weight:700;width:42%;padding-right:1rem}
+.specs__table td{color:var(--c-muted)}
+.specs__note{margin-top:1rem;font-size:.85rem;color:var(--c-accent);font-weight:600}
+
+/* Comparison */
+.compare-wrap{overflow-x:auto}
+.compare{width:100%;min-width:520px;border-collapse:separate;border-spacing:0;background:var(--c-bg);border-radius:var(--card-radius);overflow:hidden;border:1px solid var(--c-border)}
+.compare th,.compare td{padding:1rem;text-align:center;border-bottom:1px solid var(--c-border)}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+.compare tbody th{text-align:left;font-weight:700}
+.compare thead th{font-family:var(--f-heading);font-weight:900;text-transform:uppercase;font-size:.95rem}
+.compare__us{background:var(--c-primary);color:#fff}
+.compare thead .compare__us{background:var(--c-accent);color:var(--c-accent-text)}
+.compare .yes{display:inline-flex;color:#16a34a}.compare__us .yes{color:#fff}
+.compare .no{display:inline-flex;color:#c0c0c0}
+
+/* Reviews */
+.reviews{display:grid;gap:16px}
+@media(min-width:990px){.reviews{grid-template-columns:repeat(3,1fr)}}
+.reviews__app{grid-column:1/-1}
+.review{margin:0;padding:24px;border-radius:var(--card-radius);background:var(--c-bg-alt)}
+.review blockquote{margin:.75rem 0 1rem;font-size:1.05rem}
+.verified{display:inline-flex;align-items:center;gap:.25rem;color:#16a34a;font-size:.85rem;font-weight:600}
+.verified .icon{width:14px;height:14px}
+
+/* FAQ */
+.faq{border-top:1px solid var(--c-border)}
+.faq .accordion summary{font-size:1.05rem}
+
+/* CTA */
+.cta{background:var(--cta-bg);color:var(--cta-fg);padding:80px 0;text-align:center}
+.cta__title{font-size:clamp(2.2rem,6vw,4rem);font-weight:900;text-transform:uppercase;line-height:.95}
+.cta__text{font-size:1.15rem;opacity:.85;max-width:36rem;margin:0 auto 1.75rem}
+.cta__small{margin-top:1rem;font-size:.9rem;opacity:.7}
+
+/* Split */
+.split{display:grid;gap:32px;align-items:center}
+@media(min-width:990px){.split{grid-template-columns:1fr 1fr;gap:64px}.split--flip .split__media{order:-1}}
+.split__media img{width:100%;border-radius:var(--card-radius)}
+.split__body .btn{margin-top:1.25rem}
+
+/* Cards / grids */
+.grid-products{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:990px){.grid-products{grid-template-columns:repeat(3,1fr)}}
+.card{display:block;text-decoration:none;border-radius:var(--card-radius);overflow:hidden;background:var(--c-bg-alt)}
+.card__media{position:relative}
+.card__img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card__badge{position:absolute;top:10px;left:10px}
+.card__info{padding:14px 16px}
+.card__title{font-size:1rem;font-weight:800;margin:0 0 .25rem}
+.card__price{margin:0;font-weight:700}
+.pagination{margin-top:2rem;text-align:center}
+.pagination span{margin:0 .3rem}
+
+/* Cart */
+.cart__items{list-style:none;padding:0;margin:0 0 24px;border-top:1px solid var(--c-border)}
+.cart__item{display:grid;grid-template-columns:84px 1fr auto;grid-template-areas:"media meta line" "media qty line";gap:.5rem 1rem;padding:16px 0;border-bottom:1px solid var(--c-border);align-items:start}
+.cart__media{grid-area:media}.cart__media img{border-radius:10px;width:84px;height:84px;object-fit:cover;background:var(--c-bg-alt)}
+.cart__meta{grid-area:meta}.cart__meta p{margin:.15rem 0}
+.cart__title{font-weight:800;text-decoration:none}
+.cart__qty{grid-area:qty;width:80px;padding:.5rem;border:2px solid var(--c-border);border-radius:var(--radius)}
+.cart__line{grid-area:line;font-weight:800;margin:0}
+.cart__remove{font-size:.85rem;color:var(--c-muted)}
+.cart__footer{max-width:420px;margin-left:auto}
+.cart__note{display:flex;align-items:center;gap:.5rem;padding:.75rem 1rem;background:var(--c-bg-alt);border-radius:12px;font-weight:600}
+.cart__note .icon{color:var(--c-accent)}
+.cart__total{display:flex;justify-content:space-between;font-size:1.2rem;margin:1rem 0 .25rem}
+.cart__actions{display:flex;gap:.75rem;margin-top:1rem}.cart__actions .btn--lg{flex:1}
+.cart__dynamic{margin-top:.75rem}
+
+/* Search / password / article */
+.search-form{display:flex;gap:.5rem;margin-bottom:2rem}
+.search-form input,.password input{flex:1;padding:.8rem 1rem;border:2px solid var(--c-border);border-radius:var(--radius);font:inherit}
+.password form{display:flex;gap:.5rem;margin:1.5rem auto;max-width:440px}
+.password__login{margin-top:2rem;color:var(--c-muted)}
+.article__img{border-radius:var(--card-radius);margin:1.5rem 0}
+
+/* Footer */
+.site-footer{background:var(--c-primary);color:#d6d6d6;padding:56px 0 24px;font-size:.95rem}
+.site-footer a{color:#fff;text-decoration:none}
+.site-footer__grid{display:grid;gap:28px}
+@media(min-width:750px){.site-footer__grid{grid-template-columns:2fr 1fr}}
+.site-footer__logo{height:auto;margin-bottom:1rem}
+.site-footer__links{display:grid;gap:.6rem;align-content:start}
+.site-footer__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem}
+.site-footer__bottom p{margin:0}
+
+/* Reveal on scroll */
+.reveal{transform:translateY(14px);transition:transform .6s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Bundle cards */
+.bundles{border:0;padding:0;margin:0 0 1rem;display:grid;gap:.6rem}
+.bundles__legend{font-weight:700;font-size:.9rem;margin-bottom:.5rem;padding:0}
+.bundle{position:relative;display:flex;align-items:center;gap:.8rem;padding:.9rem 1rem;border:2px solid var(--c-border);border-radius:var(--card-radius);background:var(--c-bg);cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.bundle:hover{border-color:var(--c-primary)}
+.bundle.is-active{border-color:var(--c-accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--c-accent) 18%,transparent)}
+.bundle.is-disabled{opacity:.5;cursor:not-allowed}
+.bundle__radio{accent-color:var(--c-accent);width:1.1rem;height:1.1rem;flex:none;margin:0}
+.bundle__radio:focus-visible{outline:2px solid var(--c-accent);outline-offset:2px}
+.bundle__main{display:flex;flex-direction:column;gap:.1rem;flex:1;min-width:0}
+.bundle__title{font-weight:800}
+.bundle__note{font-size:.85rem;color:var(--c-muted)}
+.bundle__price{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.bundle__price s{font-size:.85rem;color:var(--c-muted)}
+.bundle__badge{position:absolute;top:-.65rem;right:.9rem;background:var(--c-accent);color:var(--c-accent-text);font-size:.72rem;font-weight:800;letter-spacing:.03em;padding:.2rem .55rem;border-radius:999px}
+
+/* Phones: keep the price and buy button close to the top of the product page */
+@media (max-width: 749px) {
+  .gallery__main .gallery__img { max-height: 46vh; width: 100%; object-fit: contain; }
+  .product__info { margin-top: .25rem; }
+}
+
+/* Title + price: above the photo on phones/tablets, beside it on desktop */
+.product__head--top .product__sub{margin-top:.25rem}
+@media (max-width: 989px){.product__head--side{display:none}.product__head--top .product__title{font-size:clamp(1.5rem,6vw,2rem)}.product__head--top .price{margin:.5rem 0 0}}
+@media (min-width: 990px){.product__head--top{display:none}}
+@media (max-width: 749px){.gallery__main .gallery__img{max-height:40vh}}
+
+.cart__discount{color:var(--c-accent);font-weight:700}
+
+/* Upsell add-ons */
+.addons{display:grid;grid-template-columns:minmax(0,1fr);gap:.6rem;margin:1rem 0}
+.product>*,.addon{min-width:0}
+.addons--cart{margin:1.5rem 0 0}
+.addon{display:flex;align-items:center;gap:.8rem;padding:.7rem .9rem;border:2px dashed var(--c-accent);border-radius:var(--card-radius);background:var(--c-bg);cursor:pointer}
+.addon:has(.addon__check:checked){border-style:solid;background:var(--c-bg-alt)}
+.addon__check{width:1.25rem;height:1.25rem;flex:none;accent-color:var(--c-accent)}
+.addon__icon img{width:52px;height:52px;object-fit:contain;display:block}
+.addon__main{display:flex;flex-direction:column;flex:1;min-width:0}
+.addon__title{font-weight:700;line-height:1.25}
+.addon__note{font-size:.85rem;opacity:.75}
+.addon__price{font-weight:700;white-space:nowrap}
+.addon__add{white-space:nowrap;padding:.5rem .8rem}
+
+/* Slim add-on strip under the bundle cards (Kaching-style) */
+.addons--strip{gap:0;margin:-.25rem 0 1rem;border:2px solid var(--c-border);border-radius:var(--card-radius);overflow:hidden;background:var(--c-bg)}
+.addons--strip .addon{border:0;border-radius:0;padding:.45rem .75rem;gap:.6rem;background:transparent}
+.addons--strip .addon + .addon{border-top:1px solid var(--c-border)}
+.addons--strip .addon:has(.addon__check:checked){background:var(--c-bg-alt)}
+.addons--strip .addon__icon img{width:32px;height:32px}
+.addons--strip .addon__check{width:1.1rem;height:1.1rem}
+.addons--strip .addon__title{font-size:.95rem}
+.addons--strip .addon__note{font-size:.75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.addons--strip .addon__price{font-size:.95rem}
+.addon__badge{flex:none;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:.15rem .45rem;border-radius:999px;background:var(--c-accent);color:var(--c-accent-text)}
+
+.cart__addon-only{margin-top:1rem;padding:1rem;border:2px dashed var(--c-accent);border-radius:var(--card-radius);text-align:center;display:grid;gap:.75rem}
+
+/* Delivery line */
+.delivery{display:flex;gap:.6rem;align-items:flex-start;margin:.9rem 0 0;padding:.75rem .9rem;border:1px solid var(--c-border);border-radius:var(--card-radius);background:var(--c-bg-alt);font-size:.92rem;line-height:1.4}
+.delivery svg{flex:0 0 auto;width:22px;height:22px;margin-top:1px}
+/* Review stars (real reviews only: Shopify reviews.rating metafield, set by a reviews app) */
+.stars{display:inline-flex;align-items:center;gap:.5rem;margin:.35rem 0 .2rem;color:var(--c-text);text-decoration:none;font-size:.9rem;font-weight:600}
+.stars__bar{--pct:0%;position:relative;display:inline-block;font-size:1.05rem;letter-spacing:2px;line-height:1;color:#d5d9d6}
+.stars__bar::before{content:"\2605\2605\2605\2605\2605"}
+.stars__bar::after{content:"\2605\2605\2605\2605\2605";position:absolute;left:0;top:0;width:var(--pct);overflow:hidden;color:#f5b301;white-space:nowrap}
+
+</style>
+<style>
+html,body{background:#ffffff}
+.pv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));background:#1b1b1b;color:#d9d9d9;font:600 13px/1.3 system-ui,sans-serif}
+.pv-bar__label{color:#fff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+.pv-tab{color:#d9d9d9;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #3a3a3a}
+.pv-tab.is-active{background:#6f8f55;border-color:#6f8f55;color:#fff}
+.pv-tab:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.pv-bar__note{margin-left:auto;font-weight:500;color:#9a9a9a;font-size:12px}
+.pv-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:100;background:#111;color:#fff;padding:12px 18px;border-radius:12px;font:600 14px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100% - 32px);text-align:center}
+.sticky-atc{padding-bottom:env(safe-area-inset-bottom,0px)}
+.site-header--sticky{top:env(safe-area-inset-top,0px)}
+</style>
+<div class="pv-bar" role="navigation" aria-label="Preview pages">
+  <span class="pv-bar__label">Store preview</span>
+  <a href="#home" class="pv-tab" data-view="home">Home page</a>
+  <a href="#product" class="pv-tab" data-view="product">Product page</a>
+  <span class="pv-bar__note">Sample price. Checkout runs on your live store.</span>
+</div>
+<div class="pv-toast" id="pv-toast" hidden>Preview only: on your Shopify store this adds the product to the cart.</div>
+
+    <a class="skip-link" href="#MainContent">Skip to content</a>
+    <div class="announcement" style="--ann-bg: #6f8f55; --ann-fg: #ffffff;">
+  <div class="announcement__track js-announcement"><p class="announcement__item is-active" >🚚 FREE SHIPPING TO THE US</p><p class="announcement__item" >🧶 MADE FOR CROCHETERS & KNITTERS</p><p class="announcement__item" >30-DAY MONEY-BACK GUARANTEE</p></div>
+</div>
+    <header class="site-header site-header--sticky">
+  <div class="page-width site-header__inner">
+    <a href="/" class="site-header__logo" aria-label="Lapcraft"><img class="logo-img" src="assets/lapcraft-logo.png" alt="Lapcraft" width="170" height="56.666666666666664" style="max-width: var(--logo-w)"></a><nav class="site-header__nav" aria-label="Main"></nav><div class="site-header__actions"><a class="btn btn--accent btn--sm site-header__cta" href="#buy">Get yours</a><a href="/cart" class="site-header__cart" aria-label="Cart, 1 items">
+        <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span class="cart-count">1</span></a>
+    </div>
+  </div>
+</header>
+<style>:root { --logo-w: 170px; }</style>
+
+
+
+    
+<div id="view-home" role="main" tabindex="-1">
+      <section class="hero" style="--hero-bg: #f3ece2; --hero-fg: #2b2f27;">
+  <div class="page-width hero__grid">
+    <div class="hero__copy"><p class="eyebrow eyebrow--accent">As seen on Instagram</p><h1 class="hero__title">Your cozy crochet corner, anywhere</h1><div class="hero__text rte"><p>Lapcraft wraps around your waist and holds up your arms, so you can crochet, knit and read for hours without the back and shoulder ache.</p></div><div class="hero__ctas"><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a><a class="btn btn--ghost btn--lg" href="#how">See the details</a></div><p class="hero__trust"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Free US shipping + 30-day money-back guarantee</span></p></div>
+    <div class="hero__media"><img class="hero__img" src="assets/hero.jpg" alt="Your cozy crochet corner, anywhere" width="1200" height="1200" fetchpriority="high"><span class="hero__badge">Your back will thank you</span></div>
+  </div>
+</section>
+
+
+<section class="section section--product" style="background: #fbf8f3"><div class="product page-width" id="buy" data-product data-section="featured_product"><div class="product__head product__head--top"><p class="eyebrow">🔥 Going viral</p><h2 class="product__title">Lapcraft Lap Pillow</h2><div class="price">
+      <span class="price__now" data-price>$99.99</span>
+      <s class="price__was" data-compare hidden>$0.00</s>
+      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
+    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div>
+  <div class="product__media">
+    <div class="gallery">
+      <div class="gallery__main"><img src="assets/product-main.jpg" class="gallery__img js-gallery-main" alt=""></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/product-main.jpg" data-media-id="assets/product-main.jpg" aria-label="Show image 1">
+              <img src="assets/product-main.jpg" class="" alt="">
+            </button><button type="button" class="gallery__thumb" data-full="assets/hero.jpg" data-media-id="assets/hero.jpg" aria-label="Show image 2">
+              <img src="assets/hero.jpg" class="" alt="">
+            </button></div></div>
+  </div>
+
+  <div class="product__info">
+    <div class="product__head product__head--side"><p class="eyebrow">🔥 Going viral</p><p class="product__title">Lapcraft Lap Pillow</p><div class="price">
+      <span class="price__now" data-price>$99.99</span>
+      <s class="price__was" data-compare hidden>$0.00</s>
+      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
+    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div><ul class="bullets"><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>☁️ Cloud-soft memory foam that holds its shape</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🧶 Made for crochet, knitting and cozy hobbies</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🙌 Rests your arms so your back and shoulders don't</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>👜 2 side pockets for yarn, hooks, phone and drinks</span></li></ul><form class="product-form" id="product-form-featured_product">
+      <input type="hidden" name="id" value="1" class="js-variant-id"><fieldset class="bundles js-qty-bundles"><legend class="bundles__legend">Bundle & save</legend><label class="bundle is-active">
+                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-featured_product" value="1" data-total="9999" data-compare="9999" checked>
+                <span class="bundle__main">
+                  <span class="bundle__title">1 Lapcraft</span><span class="bundle__note">Perfect for you</span></span>
+                <span class="bundle__price">
+                  <strong>$99.99</strong></span></label><label class="bundle">
+                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-featured_product" value="2" data-total="17998.2" data-compare="19998">
+                <span class="bundle__main">
+                  <span class="bundle__title">2 Lapcrafts</span><span class="bundle__note">One for you, one to gift</span></span>
+                <span class="bundle__price">
+                  <strong>$179.98</strong><s>$199.98</s></span><span class="bundle__badge">Most popular</span></label><input type="hidden" name="quantity" value="1" class="js-bundle-qty">
+        </fieldset><div class="addons addons--strip"><label class="addon" >
+          <input type="checkbox" class="addon__check js-addon" value="900">
+          <span class="addon__icon"></span>
+          <span class="addon__main">
+            <span class="addon__title">Shipping protection</span><span class="addon__note">Covered if it's lost, stolen or damaged</span></span><span class="addon__price">+ $4.99</span>
+        </label><label class="addon" >
+          <input type="checkbox" class="addon__check js-addon" value="901">
+          <span class="addon__icon"></span>
+          <span class="addon__main">
+            <span class="addon__title">Priority processing</span><span class="addon__note">Your order is packed first</span></span><span class="addon__price">+ $4.99</span>
+        </label></div><div class="buy-row"><button type="submit" name="add" class="btn btn--accent btn--lg btn--block js-add" data-label="Add to cart">
+          <span class="js-add-label">Add to cart</span>
+        </button>
+      </div><div class="dynamic-checkout"><button type="button" class="btn btn--block" style="background:#5a31f4;color:#fff">Buy with Shop Pay</button></div></form><p class="delivery js-delivery" data-min="6" data-max="12" data-prefix="Arrives between" data-join="and" >
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+            <span><strong>Free shipping to the US</strong><br><span class="js-delivery-text">Delivered in 6-12 business days</span></span>
+          </p><ul class="trust" ><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Free US shipping</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>30-day guarantee</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Secure checkout</span></li></ul><div class="guarantee" >
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <div><strong>30-day money-back guarantee</strong><p>If it arrives damaged, defective or you just don't love it, we'll refund or replace it.</p></div>
+          </div><details class="accordion" >
+            <summary>What's included</summary>
+            <div class="accordion__body rte"><p>1 × Lapcraft U-shaped lap pillow<br>2 × built-in side pockets<br>Soft knit-texture cover<br>Memory foam filling</p></div>
+          </details><details class="accordion" >
+            <summary>Shipping</summary>
+            <div class="accordion__body rte"><p>Orders are processed in 1-3 business days. Delivery takes 6-12 business days to the US. You'll get a tracking link by email as soon as it ships.</p></div>
+          </details><details class="accordion" >
+            <summary>Returns & guarantee</summary>
+            <div class="accordion__body rte"><p>You have 30 days to request a return. If your order arrives damaged, defective or in poor condition, we'll send a full refund or a replacement at no cost.</p></div>
+          </details><div class="payment-icons" ><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#1a1f71">VISA</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><circle cx="15.5" cy="12" r="6.5" fill="#eb001b"/><circle cx="22.5" cy="12" r="6.5" fill="#f79e1b" fill-opacity=".9"/><path d="M19 6.6a6.5 6.5 0 0 1 0 10.8 6.5 6.5 0 0 1 0-10.8z" fill="#ff5f00"/></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#016fd0" stroke="#016fd0"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="900" fill="#fff">AMEX</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="900" font-style="italic"><tspan fill="#003087">Pay</tspan><tspan fill="#009cde">Pal</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#000" stroke="#000"/><text x="19" y="15.5" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="6.4" font-weight="600" fill="#fff">Apple Pay</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700"><tspan fill="#4285f4">G</tspan><tspan fill="#5f6368"> Pay</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#5a31f4" stroke="#5a31f4"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="800" fill="#fff">shop</text></svg></div><details class="accordion">
+        <summary>Description</summary>
+        <div class="accordion__body rte"><p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p></div>
+      </details></div>
+
+  <script type="application/json" class="js-product-json">{"title":"Lapcraft Lap Pillow","url":"#","price":9999,"compare_at_price":null,"has_only_default_variant":true,"options_with_values":[{"name":"Paket","values":["Gray"]}],"media":[{"src":"assets/product-main.jpg","id":"assets/product-main.jpg","preview_image":{"src":"assets/product-main.jpg"}},{"src":"assets/hero.jpg","id":"assets/hero.jpg","preview_image":{"src":"assets/hero.jpg"}}],"featured_media":{"src":"assets/product-main.jpg","id":"assets/product-main.jpg","preview_image":{"src":"assets/product-main.jpg"}},"description":"<p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p>","variants":[{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}],"options":["Paket"],"selected_or_first_available_variant":{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}}</script>
+</div><div class="sticky-atc js-sticky-atc" aria-hidden="true">
+    <div class="page-width sticky-atc__inner">
+      <div class="sticky-atc__info"><img src="assets/product-main.jpg" class="sticky-atc__img" alt=""><div>
+          <span class="sticky-atc__title">Lapcraft Lap Pillow</span>
+          <span class="sticky-atc__price" data-price>$99.99</span>
+        </div>
+      </div>
+      <button type="submit" form="product-form-featured_product" class="btn btn--accent js-add" data-label="Add to cart"><span class="js-add-label">Add to cart</span></button>
+    </div>
+  </div></section>
+
+
+<section class="section" style="background: #f3ece2">
+  <div class="page-width split split--flip">
+    <div class="split__media"><img src="assets/pocket.jpg" alt="Everything within reach" width="1200" height="1200" loading="lazy"></div>
+    <div class="split__body"><p class="eyebrow eyebrow--accent">Comfort in every little detail</p><h2 class="h2">Everything within reach</h2>
+      <div class="rte"><p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you. No more digging through the couch for your hook.</p></div><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3">
+  <div class="page-width split">
+    <div class="split__media"><img src="assets/bed.jpg" alt="Stitch for hours, hunch for zero" width="1200" height="1200" loading="lazy"></div>
+    <div class="split__body"><p class="eyebrow eyebrow--accent">Soft support, everyday comfort</p><h2 class="h2">Stitch for hours, hunch for zero</h2>
+      <div class="rte"><p>Rest your elbows on soft memory foam and let your project sit right in front of you. Couch, bed or armchair: it goes wherever you get cozy.</p></div><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #f3ece2" id="benefits">
+  <div class="page-width">
+    <div class="section-heading"><p class="eyebrow eyebrow--accent">Why Lapcraft</p><h2 class="h2">Made for your cozy hobbies</h2><p class="section-heading__sub">For crocheters, knitters and anyone who loves a long comfy session.</p></div>
+    <div class="benefits benefits--3"><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></span>
+          <h3 class="benefit__title">Cloud-like comfort</h3><p class="benefit__text">Soft memory foam cushions your arms so you can stitch for hours.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v9h11"/><path d="M6 12l-1 9M17 12l1 9M6 12h11"/></svg></span>
+          <h3 class="benefit__title">Sit back, not hunched</h3><p class="benefit__text">The U wraps your waist and brings your project up to you.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3 class="benefit__title">Everything within reach</h3><p class="benefit__text">2 side pockets hold yarn, hooks, your phone and your drink.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-8 0-14 6-14 14v2h2c8 0 12-6 12-16z"/><path d="M4 20 14 10"/></svg></span>
+          <h3 class="benefit__title">Bed, couch or chair</h3><p class="benefit__text">Light enough to take anywhere you get cozy.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3 class="benefit__title">Made for long sessions</h3><p class="benefit__text">Movie-night crochet, all-day knitting, binge-reading.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon icon--star" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
+          <h3 class="benefit__title">A gift they'll use daily</h3><p class="benefit__text">Every crocheter on your list needs one.</p></div></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3" id="specs">
+  <div class="page-width specs">
+    <div class="specs__media"><img src="assets/product-main.jpg" alt="Size &amp; specs" width="1200" height="1200" loading="lazy"></div>
+    <div class="specs__body">
+      <div class="section-heading section-heading--left"><p class="eyebrow eyebrow--accent">The details</p><h2 class="h2">Size & specs</h2></div>
+      <table class="specs__table">
+        <tbody><tr ><th scope="row">Size</th><td>Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)</td></tr><tr ><th scope="row">Filling</th><td>Memory foam</td></tr><tr ><th scope="row">Cover</th><td>Soft knit-texture fabric</td></tr><tr ><th scope="row">Pockets</th><td>2 side pockets</td></tr><tr ><th scope="row">Color</th><td>Gray</td></tr><tr ><th scope="row">Use</th><td>Crochet, knitting, reading, gaming, laptop</td></tr></tbody>
+      </table></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3" id="faq">
+  <div class="page-width page-width--narrow">
+    <div class="section-heading"><h2 class="h2">FAQs</h2></div>
+    <div class="faq"><details class="accordion"  open>
+          <summary>What is Lapcraft?</summary>
+          <div class="accordion__body rte"><p>A U-shaped memory foam lap pillow that wraps around your waist. It gives your arms a soft place to rest while you crochet, knit, read, game or work, so you're not hunched over your project.</p></div>
+        </details><details class="accordion" >
+          <summary>Is it good for crochet and knitting?</summary>
+          <div class="accordion__body rte"><p>That's what we made it for. Your elbows rest on the pillow, your work sits right in front of you, and the side pockets keep your yarn and hooks within reach.</p></div>
+        </details><details class="accordion" >
+          <summary>Is the pillow soft or firm?</summary>
+          <div class="accordion__body rte"><p>Both. The memory foam is soft enough to be comfy and firm enough to hold its shape and support your arms for hours.</p></div>
+        </details><details class="accordion" >
+          <summary>Can I use it on my bed or couch?</summary>
+          <div class="accordion__body rte"><p>Yes. It works on the couch, in bed, or in your favorite armchair.</p></div>
+        </details><details class="accordion" >
+          <summary>What fits in the side pockets?</summary>
+          <div class="accordion__body rte"><p>There are two side pockets: one deep enough for a water bottle or tumbler, one wide enough for yarn, a hook case, your phone or the remote.</p></div>
+        </details><details class="accordion" >
+          <summary>Can I use it with a laptop?</summary>
+          <div class="accordion__body rte"><p>Yes, but it's a soft pillow, not a rigid desk. Keep your laptop's air vents clear.</p></div>
+        </details><details class="accordion" >
+          <summary>When will my order arrive?</summary>
+          <div class="accordion__body rte"><p>Orders are processed in 1-3 business days, then delivery takes 6-12 business days to the US. You'll get tracking by email.</p></div>
+        </details><details class="accordion" >
+          <summary>What if I don't love it?</summary>
+          <div class="accordion__body rte"><p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it.</p></div>
+        </details></div>
+  </div>
+</section>
+
+
+<section class="cta" style="--cta-bg: #6f8f55; --cta-fg: #ffffff;">
+  <div class="page-width cta__inner">
+    <h2 class="cta__title">Get cozy. Stitch longer.</h2><p class="cta__text">Your arms rested, your yarn in reach, your back finally happy.</p><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a><p class="cta__small">Free US shipping + 30-day money-back guarantee</p></div>
+</section>
+
+
+
+    </div>
+<div id="view-product" hidden role="main" tabindex="-1">
+      <section class="section section--product" style="background: #ffffff">
+  <div class="product page-width" id="buy" data-product data-section="main_product"><div class="product__head product__head--top"><p class="eyebrow">🔥 Going viral</p><h1 class="product__title">Lapcraft Lap Pillow</h1><div class="price">
+      <span class="price__now" data-price>$99.99</span>
+      <s class="price__was" data-compare hidden>$0.00</s>
+      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
+    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div>
+  <div class="product__media">
+    <div class="gallery">
+      <div class="gallery__main"><img src="assets/product-main.jpg" class="gallery__img js-gallery-main" alt=""></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/product-main.jpg" data-media-id="assets/product-main.jpg" aria-label="Show image 1">
+              <img src="assets/product-main.jpg" class="" alt="">
+            </button><button type="button" class="gallery__thumb" data-full="assets/hero.jpg" data-media-id="assets/hero.jpg" aria-label="Show image 2">
+              <img src="assets/hero.jpg" class="" alt="">
+            </button></div></div>
+  </div>
+
+  <div class="product__info">
+    <div class="product__head product__head--side"><p class="eyebrow">🔥 Going viral</p><p class="product__title">Lapcraft Lap Pillow</p><div class="price">
+      <span class="price__now" data-price>$99.99</span>
+      <s class="price__was" data-compare hidden>$0.00</s>
+      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
+    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div><ul class="bullets"><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>☁️ Cloud-soft memory foam that holds its shape</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🧶 Made for crochet, knitting and cozy hobbies</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🙌 Rests your arms so your back and shoulders don't</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>👜 2 side pockets for yarn, hooks, phone and drinks</span></li></ul><form class="product-form" id="product-form-main_product">
+      <input type="hidden" name="id" value="1" class="js-variant-id"><fieldset class="bundles js-qty-bundles"><legend class="bundles__legend">Bundle & save</legend><label class="bundle is-active">
+                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-main_product" value="1" data-total="9999" data-compare="9999" checked>
+                <span class="bundle__main">
+                  <span class="bundle__title">1 Lapcraft</span><span class="bundle__note">Perfect for you</span></span>
+                <span class="bundle__price">
+                  <strong>$99.99</strong></span></label><label class="bundle">
+                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-main_product" value="2" data-total="17998.2" data-compare="19998">
+                <span class="bundle__main">
+                  <span class="bundle__title">2 Lapcrafts</span><span class="bundle__note">One for you, one to gift</span></span>
+                <span class="bundle__price">
+                  <strong>$179.98</strong><s>$199.98</s></span><span class="bundle__badge">Most popular</span></label><input type="hidden" name="quantity" value="1" class="js-bundle-qty">
+        </fieldset><div class="addons addons--strip"><label class="addon" >
+          <input type="checkbox" class="addon__check js-addon" value="900">
+          <span class="addon__icon"></span>
+          <span class="addon__main">
+            <span class="addon__title">Shipping protection</span><span class="addon__note">Covered if it's lost, stolen or damaged</span></span><span class="addon__price">+ $4.99</span>
+        </label><label class="addon" >
+          <input type="checkbox" class="addon__check js-addon" value="901">
+          <span class="addon__icon"></span>
+          <span class="addon__main">
+            <span class="addon__title">Priority processing</span><span class="addon__note">Your order is packed first</span></span><span class="addon__price">+ $4.99</span>
+        </label></div><div class="buy-row"><button type="submit" name="add" class="btn btn--accent btn--lg btn--block js-add" data-label="Add to cart">
+          <span class="js-add-label">Add to cart</span>
+        </button>
+      </div><div class="dynamic-checkout"><button type="button" class="btn btn--block" style="background:#5a31f4;color:#fff">Buy with Shop Pay</button></div></form><p class="delivery js-delivery" data-min="6" data-max="12" data-prefix="Arrives between" data-join="and" >
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+            <span><strong>Free shipping to the US</strong><br><span class="js-delivery-text">Delivered in 6-12 business days</span></span>
+          </p><ul class="trust" ><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Free US shipping</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>30-day guarantee</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Secure checkout</span></li></ul><div class="guarantee" >
+            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <div><strong>30-day money-back guarantee</strong><p>If it arrives damaged, defective or you just don't love it, we'll refund or replace it.</p></div>
+          </div><details class="accordion" >
+            <summary>What's included</summary>
+            <div class="accordion__body rte"><p>1 × Lapcraft U-shaped lap pillow<br>2 × built-in side pockets<br>Soft knit-texture cover<br>Memory foam filling</p></div>
+          </details><details class="accordion" >
+            <summary>Shipping</summary>
+            <div class="accordion__body rte"><p>Orders are processed in 1-3 business days. Delivery takes 6-12 business days to the US. You'll get a tracking link by email as soon as it ships.</p></div>
+          </details><details class="accordion" >
+            <summary>Returns & guarantee</summary>
+            <div class="accordion__body rte"><p>You have 30 days to request a return. If your order arrives damaged, defective or in poor condition, we'll send a full refund or a replacement at no cost.</p></div>
+          </details><div class="payment-icons" ><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#1a1f71">VISA</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><circle cx="15.5" cy="12" r="6.5" fill="#eb001b"/><circle cx="22.5" cy="12" r="6.5" fill="#f79e1b" fill-opacity=".9"/><path d="M19 6.6a6.5 6.5 0 0 1 0 10.8 6.5 6.5 0 0 1 0-10.8z" fill="#ff5f00"/></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#016fd0" stroke="#016fd0"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="900" fill="#fff">AMEX</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="900" font-style="italic"><tspan fill="#003087">Pay</tspan><tspan fill="#009cde">Pal</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#000" stroke="#000"/><text x="19" y="15.5" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="6.4" font-weight="600" fill="#fff">Apple Pay</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700"><tspan fill="#4285f4">G</tspan><tspan fill="#5f6368"> Pay</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#5a31f4" stroke="#5a31f4"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="800" fill="#fff">shop</text></svg></div><details class="accordion">
+        <summary>Description</summary>
+        <div class="accordion__body rte"><p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p></div>
+      </details></div>
+
+  <script type="application/json" class="js-product-json">{"title":"Lapcraft Lap Pillow","url":"#","price":9999,"compare_at_price":null,"has_only_default_variant":true,"options_with_values":[{"name":"Paket","values":["Gray"]}],"media":[{"src":"assets/product-main.jpg","id":"assets/product-main.jpg","preview_image":{"src":"assets/product-main.jpg"}},{"src":"assets/hero.jpg","id":"assets/hero.jpg","preview_image":{"src":"assets/hero.jpg"}}],"featured_media":{"src":"assets/product-main.jpg","id":"assets/product-main.jpg","preview_image":{"src":"assets/product-main.jpg"}},"description":"<p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p>","variants":[{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}],"options":["Paket"],"selected_or_first_available_variant":{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}}</script>
+</div><div class="sticky-atc js-sticky-atc" aria-hidden="true">
+    <div class="page-width sticky-atc__inner">
+      <div class="sticky-atc__info"><img src="assets/product-main.jpg" class="sticky-atc__img" alt=""><div>
+          <span class="sticky-atc__title">Lapcraft Lap Pillow</span>
+          <span class="sticky-atc__price" data-price>$99.99</span>
+        </div>
+      </div>
+      <button type="submit" form="product-form-main_product" class="btn btn--accent js-add" data-label="Add to cart"><span class="js-add-label">Add to cart</span></button>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #f3ece2">
+  <div class="page-width split split--flip">
+    <div class="split__media"><img src="assets/pocket.jpg" alt="Everything within reach" width="1200" height="1200" loading="lazy"></div>
+    <div class="split__body"><p class="eyebrow eyebrow--accent">Comfort in every little detail</p><h2 class="h2">Everything within reach</h2>
+      <div class="rte"><p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you.</p></div></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3">
+  <div class="page-width split">
+    <div class="split__media"><img src="assets/bed.jpg" alt="Stitch for hours, hunch for zero" width="1200" height="1200" loading="lazy"></div>
+    <div class="split__body"><p class="eyebrow eyebrow--accent">Soft support, everyday comfort</p><h2 class="h2">Stitch for hours, hunch for zero</h2>
+      <div class="rte"><p>Rest your elbows on soft memory foam while your project sits right in front of you.</p></div></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #f3ece2" id="benefits">
+  <div class="page-width">
+    <div class="section-heading"><p class="eyebrow eyebrow--accent">Why Lapcraft</p><h2 class="h2">Made for your cozy hobbies</h2></div>
+    <div class="benefits benefits--3"><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></span>
+          <h3 class="benefit__title">Cloud-like comfort</h3><p class="benefit__text">Soft memory foam cushions your arms so you can stitch for hours.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v9h11"/><path d="M6 12l-1 9M17 12l1 9M6 12h11"/></svg></span>
+          <h3 class="benefit__title">Sit back, not hunched</h3><p class="benefit__text">The U wraps your waist and brings your project up to you.</p></div><div class="benefit" >
+          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3 class="benefit__title">Everything within reach</h3><p class="benefit__text">2 side pockets hold yarn, hooks, your phone and your drink.</p></div></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3" id="specs">
+  <div class="page-width specs specs--solo">
+    <div class="specs__media"></div>
+    <div class="specs__body">
+      <div class="section-heading section-heading--left"><h2 class="h2">Size & specs</h2></div>
+      <table class="specs__table">
+        <tbody><tr ><th scope="row">Size</th><td>Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)</td></tr><tr ><th scope="row">Filling</th><td>Memory foam</td></tr><tr ><th scope="row">Cover</th><td>Soft knit-texture fabric</td></tr><tr ><th scope="row">Pockets</th><td>2 side pockets</td></tr><tr ><th scope="row">Color</th><td>Gray</td></tr><tr ><th scope="row">Use</th><td>Crochet, knitting, reading, gaming, laptop</td></tr></tbody>
+      </table></div>
+  </div>
+</section>
+
+
+<section class="section" style="background: #fbf8f3" id="faq">
+  <div class="page-width page-width--narrow">
+    <div class="section-heading"><h2 class="h2">FAQs</h2></div>
+    <div class="faq"><details class="accordion"  open>
+          <summary>What is Lapcraft?</summary>
+          <div class="accordion__body rte"><p>A U-shaped memory foam lap pillow that wraps around your waist. It gives your arms a soft place to rest while you crochet, knit, read, game or work, so you're not hunched over your project.</p></div>
+        </details><details class="accordion" >
+          <summary>Is it good for crochet and knitting?</summary>
+          <div class="accordion__body rte"><p>That's what we made it for. Your elbows rest on the pillow, your work sits right in front of you, and the side pockets keep your yarn and hooks within reach.</p></div>
+        </details><details class="accordion" >
+          <summary>Is the pillow soft or firm?</summary>
+          <div class="accordion__body rte"><p>Both. The memory foam is soft enough to be comfy and firm enough to hold its shape and support your arms for hours.</p></div>
+        </details><details class="accordion" >
+          <summary>Can I use it on my bed or couch?</summary>
+          <div class="accordion__body rte"><p>Yes. It works on the couch, in bed, or in your favorite armchair.</p></div>
+        </details><details class="accordion" >
+          <summary>What fits in the side pockets?</summary>
+          <div class="accordion__body rte"><p>There are two side pockets: one deep enough for a water bottle or tumbler, one wide enough for yarn, a hook case, your phone or the remote.</p></div>
+        </details><details class="accordion" >
+          <summary>Can I use it with a laptop?</summary>
+          <div class="accordion__body rte"><p>Yes, but it's a soft pillow, not a rigid desk. Keep your laptop's air vents clear.</p></div>
+        </details><details class="accordion" >
+          <summary>When will my order arrive?</summary>
+          <div class="accordion__body rte"><p>Orders are processed in 1-3 business days, then delivery takes 6-12 business days to the US. You'll get tracking by email.</p></div>
+        </details><details class="accordion" >
+          <summary>What if I don't love it?</summary>
+          <div class="accordion__body rte"><p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it.</p></div>
+        </details></div>
+  </div>
+</section>
+
+
+<section class="cta" style="--cta-bg: #6f8f55; --cta-fg: #ffffff;">
+  <div class="page-width cta__inner">
+    <h2 class="cta__title">Get cozy. Stitch longer.</h2><a class="btn btn--accent btn--lg" href="#buy">Add to cart</a><p class="cta__small">Free US shipping + 30-day money-back guarantee</p></div>
+</section>
+
+
+
+    </div>
+
+    <footer class="site-footer">
+  <div class="page-width site-footer__grid">
+    <div class="site-footer__brand"><img class="site-footer__logo" src="assets/lapcraft-logo.png" alt="Lapcraft" width="180" height="60" loading="lazy"><div class="rte"><p>The cozy lap pillow made for crocheters, knitters and anyone who loves a long, comfy session.</p></div></div><nav class="site-footer__links" aria-label="Footer"></nav></div>
+  <div class="page-width site-footer__bottom">
+    <p>&copy; 2026 Lapcraft</p>
+    <div class="payment-icons"><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#1a1f71">VISA</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><circle cx="15.5" cy="12" r="6.5" fill="#eb001b"/><circle cx="22.5" cy="12" r="6.5" fill="#f79e1b" fill-opacity=".9"/><path d="M19 6.6a6.5 6.5 0 0 1 0 10.8 6.5 6.5 0 0 1 0-10.8z" fill="#ff5f00"/></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#016fd0" stroke="#016fd0"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="900" fill="#fff">AMEX</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="900" font-style="italic"><tspan fill="#003087">Pay</tspan><tspan fill="#009cde">Pal</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#000" stroke="#000"/><text x="19" y="15.5" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="6.4" font-weight="600" fill="#fff">Apple Pay</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700"><tspan fill="#4285f4">G</tspan><tspan fill="#5f6368"> Pay</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#5a31f4" stroke="#5a31f4"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="800" fill="#fff">shop</text></svg></div>
+  </div>
+</footer>
+
+
+
+  
+<script>window.themeMoneyFormat="${{amount}}";</script>
+<script>
+/* Single Product Pro: theme behavior (no dependencies). */
+(function () {
+  'use strict';
+
+  function formatMoney(cents) {
+    var format = window.themeMoneyFormat || '${{amount}}';
+    /* Use the shopper's currency (Shopify Markets): derive the format from a sample rendered with the money filter */
+    var sample = window.themeMoneySample;
+    if (sample) {
+      var pats = [[/1\.234\.567,89/, '{{amount_with_comma_separator}}'], [/1,234,567\.89/, '{{amount}}'],
+        [/1'234'567\.89/, '{{amount_with_apostrophe_separator}}'], [/1 234 567,89/, '{{amount_with_comma_separator}}'],
+        [/1\.234\.568/, '{{amount_no_decimals_with_comma_separator}}'], [/1,234,568/, '{{amount_no_decimals}}']];
+      for (var k = 0; k < pats.length; k++) { if (pats[k][0].test(sample)) { format = sample.replace(pats[k][0], pats[k][1]); break; } }
+    }
+    var value = (Number(cents) || 0) / 100;
+    function withDelims(n, decimals, thousands, decimal) {
+      var parts = n.toFixed(decimals).split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, thousands);
+      return parts.join(decimals ? decimal : '');
+    }
+    return format.replace(/\{\{\s*(\w+)\s*\}\}/, function (_, key) {
+      switch (key) {
+        case 'amount_no_decimals': return withDelims(value, 0, ',', '.');
+        case 'amount_with_comma_separator': return withDelims(value, 2, '.', ',');
+        case 'amount_no_decimals_with_comma_separator': return withDelims(value, 0, '.', ',');
+        case 'amount_with_apostrophe_separator': return withDelims(value, 2, "'", '.');
+        default: return withDelims(value, 2, ',', '.');
+      }
+    });
+  }
+
+  /* Delivery date window (business days, skips weekends + 25/26 Dec + 1 Jan) */
+  document.querySelectorAll('.js-delivery').forEach(function (el) {
+    var out = el.querySelector('.js-delivery-text');
+    var min = parseInt(el.getAttribute('data-min'), 10), max = parseInt(el.getAttribute('data-max'), 10);
+    if (!out || !min || !max) return;
+    function addBiz(n) {
+      var d = new Date();
+      while (n > 0) {
+        d.setDate(d.getDate() + 1);
+        var wd = d.getDay(), md = (d.getMonth() + 1) + '-' + d.getDate();
+        if (wd !== 0 && wd !== 6 && md !== '12-25' && md !== '12-26' && md !== '1-1') n--;
+      }
+      return d;
+    }
+    try {
+      var lang = document.documentElement.lang || undefined;
+      var fmt = { weekday: 'short', day: 'numeric', month: 'short' };
+      out.textContent = el.getAttribute('data-prefix') + ' ' + addBiz(min).toLocaleDateString(lang, fmt) + ' ' + el.getAttribute('data-join') + ' ' + addBiz(max).toLocaleDateString(lang, fmt);
+    } catch (e) {}
+  });
+
+  /* Announcement bar rotation */
+  document.querySelectorAll('.js-announcement').forEach(function (track) {
+    var items = track.querySelectorAll('.announcement__item');
+    if (items.length < 2) return;
+    var i = 0;
+    setInterval(function () {
+      items[i].classList.remove('is-active');
+      i = (i + 1) % items.length;
+      items[i].classList.add('is-active');
+    }, 4000);
+  });
+
+  /* Product buy boxes */
+  document.querySelectorAll('[data-product]').forEach(function (root) {
+    var jsonEl = root.querySelector('.js-product-json');
+    var product = jsonEl ? JSON.parse(jsonEl.textContent) : null;
+    var form = root.querySelector('form.product-form');
+    var idInput = root.querySelector('.js-variant-id');
+    var selects = root.querySelectorAll('.js-option');
+    var mainImg = root.querySelector('.js-gallery-main');
+    var thumbs = root.querySelectorAll('.gallery__thumb');
+    var sticky = (root.parentElement && root.parentElement.querySelector('.js-sticky-atc')) || null;
+
+    function setMain(src, activeBtn) {
+      if (!mainImg || !src) return;
+      mainImg.removeAttribute('srcset');
+      mainImg.src = src;
+      thumbs.forEach(function (t) { t.classList.toggle('is-active', t === activeBtn); });
+    }
+    thumbs.forEach(function (btn) {
+      btn.addEventListener('click', function () { setMain(btn.getAttribute('data-full'), btn); });
+    });
+
+    /* Quantity */
+    var qty = root.querySelector('.js-qty');
+    var minus = root.querySelector('.js-qty-minus');
+    var plus = root.querySelector('.js-qty-plus');
+    if (qty && minus && plus) {
+      minus.addEventListener('click', function () { qty.value = Math.max(1, (parseInt(qty.value, 10) || 1) - 1); });
+      plus.addEventListener('click', function () { qty.value = (parseInt(qty.value, 10) || 1) + 1; });
+    }
+
+    /* Quantity bundles (1/2/3 packs of one product, no variants) */
+    var qtyCards = root.querySelectorAll('.js-qty-bundle');
+    var bundleQty = root.querySelector('.js-bundle-qty');
+    function applyBundle(radio) {
+      if (!radio) return;
+      var total = parseInt(radio.getAttribute('data-total'), 10) || 0;
+      var compare = parseInt(radio.getAttribute('data-compare'), 10) || 0;
+      if (bundleQty) bundleQty.value = radio.value;
+      var onSale = compare > total;
+      document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = formatMoney(total); });
+      root.querySelectorAll('[data-compare]').forEach(function (el) { el.hidden = !onSale; if (onSale) el.textContent = formatMoney(compare); });
+      root.querySelectorAll('[data-save]').forEach(function (el) { el.hidden = !onSale; });
+      root.querySelectorAll('[data-save-amount]').forEach(function (el) { if (onSale) el.textContent = formatMoney(compare - total); });
+      root.querySelectorAll('.bundle').forEach(function (card) { card.classList.toggle('is-active', card.contains(radio)); });
+    }
+    qtyCards.forEach(function (radio) { radio.addEventListener('change', function () { applyBundle(radio); }); });
+
+    if (!product || !product.variants) return;
+    var current = product.variants.find(function (v) { return String(v.id) === String(idInput && idInput.value); }) || product.variants[0];
+
+    function render(variant) {
+      if (!variant) return;
+      if (idInput) idInput.value = variant.id;
+      var onSale = variant.compare_at_price && variant.compare_at_price > variant.price;
+      document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = formatMoney(variant.price); });
+      root.querySelectorAll('[data-compare]').forEach(function (el) { el.hidden = !onSale; if (onSale) el.textContent = formatMoney(variant.compare_at_price); });
+      root.querySelectorAll('[data-save]').forEach(function (el) { el.hidden = !onSale; });
+      root.querySelectorAll('[data-save-amount]').forEach(function (el) { if (onSale) el.textContent = formatMoney(variant.compare_at_price - variant.price); });
+      document.querySelectorAll('.js-add').forEach(function (btn) {
+        btn.disabled = !variant.available;
+        var label = btn.querySelector('.js-add-label');
+        if (label) label.textContent = variant.available ? btn.getAttribute('data-label') : 'Sold out';
+      });
+      if (variant.featured_media && variant.featured_media.preview_image) {
+        var match = Array.prototype.find.call(thumbs, function (t) { return t.getAttribute('data-media-id') === String(variant.featured_media.id); });
+        setMain(match ? match.getAttribute('data-full') : variant.featured_media.preview_image.src, match);
+      }
+      if (window.history && window.history.replaceState && root.closest('.template-product, body.template-product')) {
+        var url = new URL(window.location.href);
+        url.searchParams.set('variant', variant.id);
+        window.history.replaceState({}, '', url.toString());
+      }
+    }
+
+    selects.forEach(function (sel) {
+      var idx = parseInt(sel.getAttribute('data-index'), 10);
+      if (current && current.options && current.options[idx] != null) sel.value = current.options[idx];
+      sel.addEventListener('change', function () {
+        var chosen = Array.prototype.map.call(selects, function (s) { return s.value; });
+        var v = product.variants.find(function (variant) {
+          return variant.options.every(function (opt, i) { return opt === chosen[i]; });
+        });
+        if (v) { current = v; render(v); }
+        else {
+          document.querySelectorAll('.js-add').forEach(function (btn) {
+            btn.disabled = true;
+            var label = btn.querySelector('.js-add-label');
+            if (label) label.textContent = 'Unavailable';
+          });
+        }
+      });
+    });
+
+    /* Bundle cards (one radio per variant) */
+    root.querySelectorAll('.js-variant-card').forEach(function (radio) {
+      radio.addEventListener('change', function () {
+        var v = product.variants.find(function (x) { return String(x.id) === radio.value; });
+        if (v) { current = v; render(v); }
+        root.querySelectorAll('.bundle').forEach(function (card) { card.classList.toggle('is-active', card.contains(radio)); });
+      });
+    });
+
+    /* Sticky add-to-cart: show once the main form scrolls out of view */
+    if (sticky && form && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var past = !e.isIntersecting && e.boundingClientRect.top < 0;
+          sticky.classList.toggle('is-visible', past);
+          sticky.setAttribute('aria-hidden', past ? 'false' : 'true');
+        });
+      }).observe(form);
+    }
+  });
+
+  /* Reveal sections on scroll */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    document.querySelectorAll('.benefit, .step, .review, .clip, .specs__table, .compare').forEach(function (el) {
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
+
+  /* Upsell add-ons: when a tick-box is checked, add main product + add-ons together, then go to the cart */
+  document.querySelectorAll('form.product-form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      var ticked = f.querySelectorAll('.js-addon:checked');
+      if (!ticked.length || !window.fetch) return;
+      e.preventDefault();
+      var idEl = f.querySelector('[name="id"]');
+      var qtyEl = f.querySelector('[name="quantity"]');
+      var items = [{ id: Number(idEl && idEl.value), quantity: Number(qtyEl && qtyEl.value) || 1 }];
+      ticked.forEach(function (c) { items.push({ id: Number(c.value), quantity: 1 }); });
+      var root = (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || '/';
+      fetch(root + 'cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ items: items }) })
+        .then(function (r) { if (!r.ok) throw new Error('add'); window.location.href = root + 'cart'; })
+        .catch(function () { f.submit(); });
+    });
+  });
+})();
+
+</script>
+<script>
+(function(){
+  var views={home:document.getElementById('view-home'),product:document.getElementById('view-product')};
+  var tabs=document.querySelectorAll('.pv-tab');
+  function show(){
+    var h=(location.hash||'').replace('#','');
+    var v=h==='product'?'product':'home';
+    Object.keys(views).forEach(function(k){views[k].hidden=(k!==v);});
+    tabs.forEach(function(t){t.classList.toggle('is-active',t.getAttribute('data-view')===v);});
+    if(h==='home'||h==='product'){window.scrollTo(0,0);}
+    else if(h){var el=views.home.querySelector('#'+h);if(el)el.scrollIntoView();}
+    document.querySelectorAll('.js-sticky-atc').forEach(function(s){s.classList.remove('is-visible');});
+  }
+  window.addEventListener('hashchange',show);show();
+  var toast=document.getElementById('pv-toast'),tm;
+  function note(){toast.hidden=false;clearTimeout(tm);tm=setTimeout(function(){toast.hidden=true;},2600);}
+  document.addEventListener('submit',function(e){e.preventDefault();note();},true);
+  document.querySelectorAll('.dynamic-checkout button').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();note();});});
+  document.querySelectorAll('a[href="/"],a[href="/cart"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();if(a.getAttribute('href')==='/'){location.hash='home';}else{note();}});});
+  document.querySelectorAll('video').forEach(function(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});
+})();
+</script>

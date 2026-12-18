@@ -18,8 +18,8 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-BASE = ROOT / "tools" / "shopify_theme"
+ROOT = Path.cwd()  # run from the repo root so image paths resolve
+BASE = Path(__file__).resolve().parent / "shopify_theme"
 
 STATIC_TEMPLATES = {
     "collection": [{"type": "main-collection"}],

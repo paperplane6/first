@@ -261,3 +261,12 @@ Specs: the supplier quote has no dimensions, so use 73 × 60 × 30 cm as a place
 `https://softheaven.shop/products/pillow`: 2,990 MXN (Mexico store, ~$150 USD at their rate), sells to US/EU/UK/AU too. "Special Holiday Sale 45% OFF", "GOING VIRAL | LOW STOCK", "4.8/5 (136 reviews)" (reviews look made up: nearly all dated Dec 4, generic lines; don't copy).
 Images (4): 3 transparent cutouts on white (3/4 front with phone + bottle in the side pocket, 3/4 back, side view showing the pocket), honeycomb-knit gray cover; 1 lifestyle (woman in a cream sweater on a laptop on the sofa, phone + notebook in the pocket) with the headline "Work in Total Comfort" and a green badge column: Support While You Work / Helps Reduce Arm Fatigue / Keep Your Essentials Within Reach.
 Page: 4 emoji benefit bullets under the title (Cloud-like comfort, Work in comfort, Cushioned arm support, 30-day guarantee), 3 mini quote cards, shipping info (2–4 days processing + 5–8 days delivery), "What's included" list, 30-day money-back, scrolling marquee (Free shipping / Your daily dose of comfort / 45% off), 2 feature blocks ("Comfort in every little detail", "Soft support, everyday comfort"), FAQ (soft or firm, bed or couch, pockets, laptop: "not a rigid desk, keep ventilation clear"). Some of their reviews already mention crochet ("Perfect for my evening crochet sessions").
+
+## Store build v1 (2026-12-18): theme zip + preview
+User: "Use what I sent for the website reference" → layout modeled on softheaven.shop.
+- `store/store-config.json` → `store/lapcraft-theme.zip` (Theme Check: 0 offenses). Preview: https://claude.ai/artifact/9umfHipRUwdWbVhe6qbQQ1 (files in `store/preview/`).
+- Sage #6f8f55 + cream, Nunito, logo/favicon cut from `brand/lapcraft-logo.png` (`store/images/logo_horizontal.png`, `favicon.png`).
+- Buy box: $99.99, bundle cards (1 / 2 at 10% off = $179.98), add-ons shipping protection + priority processing $4.99, delivery 6-12 business days, 30-day guarantee, accordions.
+- Draft images (to be replaced by the store photos): product_ref_LOCKED crop, D_wide_crochet, C1_pocket_yarn, M1_bed_lamp v2.
+- Must-edit checklist in `store/README.md`. Status: awaiting your review.
+- Builder fix: `build_store.py` now finds `shopify_theme/` next to the script and resolves image paths from the repo root.

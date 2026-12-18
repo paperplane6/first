@@ -1,0 +1,763 @@
+{
+  "theme_name": "Lapcraft",
+  "slug": "lapcraft",
+  "images": {
+    "hero.jpg": "products/lapcraft-lap-desk/store/images/draft_hero_crochet.png",
+    "product-main.jpg": "products/lapcraft-lap-desk/store/images/draft_product_main.png",
+    "pocket.jpg": "products/lapcraft-lap-desk/store/images/draft_pocket.png",
+    "bed.jpg": "products/lapcraft-lap-desk/store/images/draft_bed.png",
+    "lapcraft-logo.png": "products/lapcraft-lap-desk/store/images/logo_horizontal.png",
+    "lapcraft-favicon.png": "products/lapcraft-lap-desk/store/images/favicon.png"
+  },
+  "settings": {
+    "color_primary": "#2f3a28",
+    "color_accent": "#6f8f55",
+    "color_accent_text": "#ffffff",
+    "color_background": "#fbf8f3",
+    "color_background_alt": "#f3ece2",
+    "color_text": "#2b2f27",
+    "color_muted": "#6b6f63",
+    "color_border": "#e6dfd3",
+    "heading_font": "Nunito",
+    "body_font": "Nunito",
+    "button_radius": 999,
+    "card_radius": 18,
+    "page_width": 1200,
+    "logo_asset": "lapcraft-logo.png",
+    "logo_width": 170,
+    "favicon_asset": "lapcraft-favicon.png"
+  },
+  "static_sections": {
+    "announcement-bar": {
+      "settings": {
+        "show": true,
+        "bg": "#6f8f55",
+        "fg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "message",
+          "settings": {
+            "text": "🚚 FREE SHIPPING TO THE US"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "🧶 MADE FOR CROCHETERS & KNITTERS"
+          }
+        },
+        {
+          "type": "message",
+          "settings": {
+            "text": "30-DAY MONEY-BACK GUARANTEE"
+          }
+        }
+      ]
+    },
+    "header": {
+      "settings": {
+        "wordmark": "Lapcraft",
+        "cta_label": "Get yours",
+        "sticky": true
+      }
+    },
+    "footer": {
+      "settings": {
+        "wordmark": "Lapcraft",
+        "text": "<p>The cozy lap pillow made for crocheters, knitters and anyone who loves a long, comfy session.</p>",
+        "logo_asset": "lapcraft-logo.png",
+        "logo_width": 180
+      }
+    }
+  },
+  "home": [
+    {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "As seen on Instagram",
+        "heading": "Your cozy crochet corner, anywhere",
+        "text": "<p>Lapcraft wraps around your waist and holds up your arms, so you can crochet, knit and read for hours without the back and shoulder ache.</p>",
+        "button_label": "Get your Lapcraft",
+        "button2_label": "See the details",
+        "trust": "Free US shipping + 30-day money-back guarantee",
+        "fallback_asset": "hero.jpg",
+        "badge": "Your back will thank you",
+        "bg": "#f3ece2",
+        "fg": "#2b2f27"
+      }
+    },
+    {
+      "type": "featured-product",
+      "settings": {
+        "eyebrow": "🔥 Going viral",
+        "subheading": "The U-shaped lap pillow for crochet & knitting",
+        "atc_label": "Add to cart",
+        "save_label": "Save",
+        "sale_badge_text": "Sale",
+        "fallback_asset": "product-main.jpg",
+        "bg": "#fbf8f3",
+        "bundle_heading": "Bundle & save",
+        "card_title_1": "1 Lapcraft",
+        "bundle_qty_1": 1,
+        "bundle_discount_1": 0,
+        "card_note_1": "Perfect for you",
+        "card_title_2": "2 Lapcrafts",
+        "bundle_qty_2": 2,
+        "bundle_discount_2": 10,
+        "card_badge_2": "Most popular",
+        "card_note_2": "One for you, one to gift",
+        "variant_picker": "qty_bundles"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "☁️ Cloud-soft memory foam that holds its shape"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "🧶 Made for crochet, knitting and cozy hobbies"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "🙌 Rests your arms so your back and shoulders don't"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "👜 2 side pockets for yarn, hooks, phone and drinks"
+          }
+        },
+        {
+          "type": "delivery",
+          "settings": {
+            "headline": "Free shipping to the US",
+            "min_days": 6,
+            "max_days": 12,
+            "date_prefix": "Arrives between",
+            "date_join": "and",
+            "fallback": "Delivered in 6-12 business days"
+          }
+        },
+        {
+          "type": "addon",
+          "settings": {
+            "product": "shipping-protection",
+            "title": "Shipping protection",
+            "note": "Covered if it's lost, stolen or damaged"
+          }
+        },
+        {
+          "type": "addon",
+          "settings": {
+            "product": "priority-processing",
+            "title": "Priority processing",
+            "note": "Your order is packed first"
+          }
+        },
+        {
+          "type": "trust",
+          "settings": {
+            "t1": "Free US shipping",
+            "t2": "30-day guarantee",
+            "t3": "Secure checkout"
+          }
+        },
+        {
+          "type": "guarantee",
+          "settings": {
+            "title": "30-day money-back guarantee",
+            "text": "If it arrives damaged, defective or you just don't love it, we'll refund or replace it."
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "What's included",
+            "content": "<p>1 × Lapcraft U-shaped lap pillow<br>2 × built-in side pockets<br>Soft knit-texture cover<br>Memory foam filling</p>"
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Shipping",
+            "content": "<p>Orders are processed in 1-3 business days. Delivery takes 6-12 business days to the US. You'll get a tracking link by email as soon as it ships.</p>"
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Returns & guarantee",
+            "content": "<p>You have 30 days to request a return. If your order arrives damaged, defective or in poor condition, we'll send a full refund or a replacement at no cost.</p>"
+          }
+        },
+        {
+          "type": "payment_icons"
+        }
+      ]
+    },
+    {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Comfort in every little detail",
+        "heading": "Everything within reach",
+        "text": "<p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you. No more digging through the couch for your hook.</p>",
+        "fallback_asset": "pocket.jpg",
+        "button_label": "Get your Lapcraft",
+        "image_first": true,
+        "bg": "#f3ece2"
+      }
+    },
+    {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Soft support, everyday comfort",
+        "heading": "Stitch for hours, hunch for zero",
+        "text": "<p>Rest your elbows on soft memory foam and let your project sit right in front of you. Couch, bed or armchair: it goes wherever you get cozy.</p>",
+        "fallback_asset": "bed.jpg",
+        "button_label": "Get your Lapcraft",
+        "image_first": false,
+        "bg": "#fbf8f3"
+      }
+    },
+    {
+      "type": "benefits",
+      "settings": {
+        "eyebrow": "Why Lapcraft",
+        "heading": "Made for your cozy hobbies",
+        "subheading": "For crocheters, knitters and anyone who loves a long comfy session.",
+        "columns": "3",
+        "bg": "#f3ece2"
+      },
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "heart",
+            "title": "Cloud-like comfort",
+            "text": "Soft memory foam cushions your arms so you can stitch for hours."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "seat",
+            "title": "Sit back, not hunched",
+            "text": "The U wraps your waist and brings your project up to you."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "check",
+            "title": "Everything within reach",
+            "text": "2 side pockets hold yarn, hooks, your phone and your drink."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "feather",
+            "title": "Bed, couch or chair",
+            "text": "Light enough to take anywhere you get cozy."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "clock",
+            "title": "Made for long sessions",
+            "text": "Movie-night crochet, all-day knitting, binge-reading."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "star",
+            "title": "A gift they'll use daily",
+            "text": "Every crocheter on your list needs one."
+          }
+        }
+      ]
+    },
+    {
+      "type": "video-clips",
+      "settings": {
+        "eyebrow": "As seen on your feed",
+        "heading": "Crocheters can't put it down",
+        "bg": "#2f3a28",
+        "fg": "#ffffff"
+      },
+      "blocks": [
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "The unboxing"
+          }
+        },
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "Crochet night on the couch"
+          }
+        },
+        {
+          "type": "clip",
+          "settings": {
+            "caption": "Pockets for everything"
+          }
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "settings": {
+        "eyebrow": "The details",
+        "heading": "Size & specs",
+        "fallback_asset": "product-main.jpg",
+        "bg": "#fbf8f3"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "label": "Size",
+            "value": "Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Filling",
+            "value": "Memory foam"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Cover",
+            "value": "Soft knit-texture fabric"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Pockets",
+            "value": "2 side pockets"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Color",
+            "value": "Gray"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Use",
+            "value": "Crochet, knitting, reading, gaming, laptop"
+          }
+        }
+      ]
+    },
+    {
+      "type": "reviews",
+      "settings": {
+        "eyebrow": "Reviews",
+        "heading": "Loved by crocheters",
+        "bg": "#f3ece2"
+      }
+    },
+    {
+      "type": "faq",
+      "settings": {
+        "heading": "FAQs",
+        "open_first": true,
+        "bg": "#fbf8f3"
+      },
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "What is Lapcraft?",
+            "answer": "<p>A U-shaped memory foam lap pillow that wraps around your waist. It gives your arms a soft place to rest while you crochet, knit, read, game or work, so you're not hunched over your project.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Is it good for crochet and knitting?",
+            "answer": "<p>That's what we made it for. Your elbows rest on the pillow, your work sits right in front of you, and the side pockets keep your yarn and hooks within reach.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Is the pillow soft or firm?",
+            "answer": "<p>Both. The memory foam is soft enough to be comfy and firm enough to hold its shape and support your arms for hours.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I use it on my bed or couch?",
+            "answer": "<p>Yes. It works on the couch, in bed, or in your favorite armchair.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What fits in the side pockets?",
+            "answer": "<p>There are two side pockets: one deep enough for a water bottle or tumbler, one wide enough for yarn, a hook case, your phone or the remote.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I use it with a laptop?",
+            "answer": "<p>Yes, but it's a soft pillow, not a rigid desk. Keep your laptop's air vents clear.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "When will my order arrive?",
+            "answer": "<p>Orders are processed in 1-3 business days, then delivery takes 6-12 business days to the US. You'll get tracking by email.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What if I don't love it?",
+            "answer": "<p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta-banner",
+      "settings": {
+        "heading": "Get cozy. Stitch longer.",
+        "text": "Your arms rested, your yarn in reach, your back finally happy.",
+        "button_label": "Get your Lapcraft",
+        "small": "Free US shipping + 30-day money-back guarantee",
+        "bg": "#6f8f55",
+        "fg": "#ffffff"
+      }
+    }
+  ],
+  "product_page": [
+    {
+      "type": "main-product",
+      "settings": {
+        "eyebrow": "🔥 Going viral",
+        "subheading": "The U-shaped lap pillow for crochet & knitting",
+        "atc_label": "Add to cart",
+        "save_label": "Save",
+        "sale_badge_text": "Sale",
+        "fallback_asset": "product-main.jpg",
+        "bundle_heading": "Bundle & save",
+        "card_title_1": "1 Lapcraft",
+        "bundle_qty_1": 1,
+        "bundle_discount_1": 0,
+        "card_note_1": "Perfect for you",
+        "card_title_2": "2 Lapcrafts",
+        "bundle_qty_2": 2,
+        "bundle_discount_2": 10,
+        "card_badge_2": "Most popular",
+        "card_note_2": "One for you, one to gift",
+        "variant_picker": "qty_bundles"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "☁️ Cloud-soft memory foam that holds its shape"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "🧶 Made for crochet, knitting and cozy hobbies"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "🙌 Rests your arms so your back and shoulders don't"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "👜 2 side pockets for yarn, hooks, phone and drinks"
+          }
+        },
+        {
+          "type": "delivery",
+          "settings": {
+            "headline": "Free shipping to the US",
+            "min_days": 6,
+            "max_days": 12,
+            "date_prefix": "Arrives between",
+            "date_join": "and",
+            "fallback": "Delivered in 6-12 business days"
+          }
+        },
+        {
+          "type": "addon",
+          "settings": {
+            "product": "shipping-protection",
+            "title": "Shipping protection",
+            "note": "Covered if it's lost, stolen or damaged"
+          }
+        },
+        {
+          "type": "addon",
+          "settings": {
+            "product": "priority-processing",
+            "title": "Priority processing",
+            "note": "Your order is packed first"
+          }
+        },
+        {
+          "type": "trust",
+          "settings": {
+            "t1": "Free US shipping",
+            "t2": "30-day guarantee",
+            "t3": "Secure checkout"
+          }
+        },
+        {
+          "type": "guarantee",
+          "settings": {
+            "title": "30-day money-back guarantee",
+            "text": "If it arrives damaged, defective or you just don't love it, we'll refund or replace it."
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "What's included",
+            "content": "<p>1 × Lapcraft U-shaped lap pillow<br>2 × built-in side pockets<br>Soft knit-texture cover<br>Memory foam filling</p>"
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Shipping",
+            "content": "<p>Orders are processed in 1-3 business days. Delivery takes 6-12 business days to the US. You'll get a tracking link by email as soon as it ships.</p>"
+          }
+        },
+        {
+          "type": "accordion",
+          "settings": {
+            "title": "Returns & guarantee",
+            "content": "<p>You have 30 days to request a return. If your order arrives damaged, defective or in poor condition, we'll send a full refund or a replacement at no cost.</p>"
+          }
+        },
+        {
+          "type": "payment_icons"
+        }
+      ]
+    },
+    {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Comfort in every little detail",
+        "heading": "Everything within reach",
+        "text": "<p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you.</p>",
+        "fallback_asset": "pocket.jpg",
+        "image_first": true,
+        "bg": "#f3ece2"
+      }
+    },
+    {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Soft support, everyday comfort",
+        "heading": "Stitch for hours, hunch for zero",
+        "text": "<p>Rest your elbows on soft memory foam while your project sits right in front of you.</p>",
+        "fallback_asset": "bed.jpg",
+        "image_first": false,
+        "bg": "#fbf8f3"
+      }
+    },
+    {
+      "type": "benefits",
+      "settings": {
+        "eyebrow": "Why Lapcraft",
+        "heading": "Made for your cozy hobbies",
+        "columns": "3",
+        "bg": "#f3ece2"
+      },
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "heart",
+            "title": "Cloud-like comfort",
+            "text": "Soft memory foam cushions your arms so you can stitch for hours."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "seat",
+            "title": "Sit back, not hunched",
+            "text": "The U wraps your waist and brings your project up to you."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "icon": "check",
+            "title": "Everything within reach",
+            "text": "2 side pockets hold yarn, hooks, your phone and your drink."
+          }
+        }
+      ]
+    },
+    {
+      "type": "specs",
+      "settings": {
+        "heading": "Size & specs",
+        "bg": "#fbf8f3"
+      },
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "label": "Size",
+            "value": "Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Filling",
+            "value": "Memory foam"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Cover",
+            "value": "Soft knit-texture fabric"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Pockets",
+            "value": "2 side pockets"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Color",
+            "value": "Gray"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Use",
+            "value": "Crochet, knitting, reading, gaming, laptop"
+          }
+        }
+      ]
+    },
+    {
+      "type": "reviews",
+      "settings": {
+        "heading": "Loved by crocheters",
+        "bg": "#f3ece2"
+      }
+    },
+    {
+      "type": "faq",
+      "settings": {
+        "heading": "FAQs",
+        "bg": "#fbf8f3"
+      },
+      "blocks": [
+        {
+          "type": "question",
+          "settings": {
+            "question": "What is Lapcraft?",
+            "answer": "<p>A U-shaped memory foam lap pillow that wraps around your waist. It gives your arms a soft place to rest while you crochet, knit, read, game or work, so you're not hunched over your project.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Is it good for crochet and knitting?",
+            "answer": "<p>That's what we made it for. Your elbows rest on the pillow, your work sits right in front of you, and the side pockets keep your yarn and hooks within reach.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Is the pillow soft or firm?",
+            "answer": "<p>Both. The memory foam is soft enough to be comfy and firm enough to hold its shape and support your arms for hours.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I use it on my bed or couch?",
+            "answer": "<p>Yes. It works on the couch, in bed, or in your favorite armchair.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What fits in the side pockets?",
+            "answer": "<p>There are two side pockets: one deep enough for a water bottle or tumbler, one wide enough for yarn, a hook case, your phone or the remote.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "Can I use it with a laptop?",
+            "answer": "<p>Yes, but it's a soft pillow, not a rigid desk. Keep your laptop's air vents clear.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "When will my order arrive?",
+            "answer": "<p>Orders are processed in 1-3 business days, then delivery takes 6-12 business days to the US. You'll get tracking by email.</p>"
+          }
+        },
+        {
+          "type": "question",
+          "settings": {
+            "question": "What if I don't love it?",
+            "answer": "<p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it.</p>"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cta-banner",
+      "settings": {
+        "heading": "Get cozy. Stitch longer.",
+        "button_label": "Add to cart",
+        "small": "Free US shipping + 30-day money-back guarantee",
+        "bg": "#6f8f55",
+        "fg": "#ffffff"
+      }
+    }
+  ]
+}
