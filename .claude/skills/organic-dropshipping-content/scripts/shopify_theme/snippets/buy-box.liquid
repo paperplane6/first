@@ -21,7 +21,7 @@
     assign on_sale = true
   endif
 -%}
-<div class="product page-width" id="buy" data-product data-section="{{ section.id }}">
+<div class="product page-width{% if section.settings.media_first %} product--media-first{% endif %}{% if section.settings.price_accent %} product--price-accent{% endif %}" id="buy" data-product data-section="{{ section.id }}">
   {%- comment -%} Phones/tablets: title + price above the photo; desktop shows them beside it. {%- endcomment -%}
   <div class="product__head product__head--top">
     {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}

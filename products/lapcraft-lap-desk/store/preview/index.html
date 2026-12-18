@@ -1,4 +1,4 @@
-<title>Lapcraft store preview</title><meta name="claude:search" content="A clickable preview of the Lapcraft Shopify store, with a home page and a product page for a U-shaped memory foam lap pillow made for crochet and knitting. Toggle between pages, swipe the photo gallery, pick a bundle, tick add-ons and try the buy box. Sage green and cream storefront.">
+<title>Lapcraft store preview</title><meta name="claude:search" content="A clickable preview of the one-page Lapcraft Shopify store: the product page for a U-shaped memory foam lap pillow made for crochet and knitting. Swipe the photo gallery, pick a bundle, tick add-ons and try the buy box. Sage green and cream storefront.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -374,6 +374,11 @@ p{margin:0 0 1em}
 .gallery__img.is-swipe-r{animation:galInR .25s ease-out}
 @media (prefers-reduced-motion: reduce){.gallery__img.is-swipe-l,.gallery__img.is-swipe-r{animation:none}}
 
+/* Product: photos first on phones, big accent price */
+@media (max-width: 989px){.product--media-first .gallery__thumbs{display:none}.product--media-first{gap:14px}.product--media-first .product__media{order:-1}.product--media-first .product__head--top{order:0}.product--media-first .product__info{order:1}}
+.product--price-accent .price__now{color:var(--c-accent);font-size:2.4rem;line-height:1}
+@media (max-width: 989px){.product--price-accent .product__head--top .price__now{font-size:2.2rem}}
+
 </style>
 <style>
 html,body{background:#ffffff}
@@ -389,9 +394,7 @@ html,body{background:#ffffff}
 </style>
 <div class="pv-bar" role="navigation" aria-label="Preview pages">
   <span class="pv-bar__label">Store preview</span>
-  <a href="#home" class="pv-tab" data-view="home">Home page</a>
-  <a href="#product" class="pv-tab" data-view="product">Product page</a>
-  <span class="pv-bar__note">Sample price. Checkout runs on your live store.</span>
+  <span class="pv-bar__note">One-page store: your homepage opens this product page. Checkout runs on your live store.</span>
 </div>
 <div class="pv-toast" id="pv-toast" hidden>Preview only: on your Shopify store this adds the product to the cart.</div>
 
@@ -411,202 +414,9 @@ html,body{background:#ffffff}
 
 
     
-<div id="view-home" role="main" tabindex="-1">
-      <section class="hero" style="--hero-bg: #f3ece2; --hero-fg: #2b2f27;">
-  <div class="page-width hero__grid">
-    <div class="hero__copy"><p class="eyebrow eyebrow--accent">As seen on Instagram</p><h1 class="hero__title">Your cozy crochet corner, anywhere</h1><div class="hero__text rte"><p>Lapcraft wraps around your waist and holds up your arms, so you can crochet, knit and read for hours without the back and shoulder ache.</p></div><div class="hero__ctas"><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a><a class="btn btn--ghost btn--lg" href="#how">See the details</a></div><p class="hero__trust"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Free US shipping + 30-day money-back guarantee</span></p></div>
-    <div class="hero__media"><img class="hero__img" src="assets/hero.jpg" alt="Your cozy crochet corner, anywhere" width="1200" height="1200" fetchpriority="high"><span class="hero__badge">Your back will thank you</span></div>
-  </div>
-</section>
-
-
-<section class="section section--product" style="background: #fbf8f3"><div class="product page-width" id="buy" data-product data-section="featured_product"><div class="product__head product__head--top"><p class="eyebrow">🔥 Going viral</p><h2 class="product__title">Lapcraft Lap Pillow</h2><div class="price">
-      <span class="price__now" data-price>$99.99</span>
-      <s class="price__was" data-compare hidden>$0.00</s>
-      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
-    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div>
-  <div class="product__media">
-    <div class="gallery">
-      <div class="gallery__main"><img src="assets/gallery-1.jpg" class="gallery__img js-gallery-main" alt=""><button type="button" class="gallery__nav gallery__nav--prev js-gallery-prev" aria-label="Previous image">&#8249;</button>
-          <button type="button" class="gallery__nav gallery__nav--next js-gallery-next" aria-label="Next image">&#8250;</button>
-          <div class="gallery__dots" aria-hidden="true"><span class="gallery__dot is-active"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span></div></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/gallery-1.jpg" data-media-id="assets/gallery-1.jpg" aria-label="Show image 1">
-              <img src="assets/gallery-1.jpg" class="" alt="">
-            </button><button type="button" class="gallery__thumb" data-full="assets/gallery-2.jpg" data-media-id="assets/gallery-2.jpg" aria-label="Show image 2">
-              <img src="assets/gallery-2.jpg" class="" alt="">
-            </button><button type="button" class="gallery__thumb" data-full="assets/gallery-3.jpg" data-media-id="assets/gallery-3.jpg" aria-label="Show image 3">
-              <img src="assets/gallery-3.jpg" class="" alt="">
-            </button><button type="button" class="gallery__thumb" data-full="assets/gallery-4.jpg" data-media-id="assets/gallery-4.jpg" aria-label="Show image 4">
-              <img src="assets/gallery-4.jpg" class="" alt="">
-            </button><button type="button" class="gallery__thumb" data-full="assets/gallery-5.jpg" data-media-id="assets/gallery-5.jpg" aria-label="Show image 5">
-              <img src="assets/gallery-5.jpg" class="" alt="">
-            </button></div></div>
-  </div>
-
-  <div class="product__info">
-    <div class="product__head product__head--side"><p class="eyebrow">🔥 Going viral</p><p class="product__title">Lapcraft Lap Pillow</p><div class="price">
-      <span class="price__now" data-price>$99.99</span>
-      <s class="price__was" data-compare hidden>$0.00</s>
-      <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
-    </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div><ul class="bullets"><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>☁️ Cloud-soft memory foam that holds its shape</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🧶 Made for crochet, knitting and cozy hobbies</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>🙌 Rests your arms so your back and shoulders don't</span></li><li ><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>👜 2 side pockets for yarn, hooks, phone and drinks</span></li></ul><form class="product-form" id="product-form-featured_product">
-      <input type="hidden" name="id" value="1" class="js-variant-id"><fieldset class="bundles js-qty-bundles"><legend class="bundles__legend">Bundle & save</legend><label class="bundle is-active">
-                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-featured_product" value="1" data-total="9999" data-compare="9999" checked>
-                <span class="bundle__main">
-                  <span class="bundle__title">1 Lapcraft</span><span class="bundle__note">Perfect for you</span></span>
-                <span class="bundle__price">
-                  <strong>$99.99</strong></span></label><label class="bundle">
-                <input type="radio" class="bundle__radio js-qty-bundle" name="qty-bundle-featured_product" value="2" data-total="17998.2" data-compare="19998">
-                <span class="bundle__main">
-                  <span class="bundle__title">2 Lapcrafts</span><span class="bundle__note">One for you, one to gift</span></span>
-                <span class="bundle__price">
-                  <strong>$179.98</strong><s>$199.98</s></span><span class="bundle__badge">Most popular</span></label><input type="hidden" name="quantity" value="1" class="js-bundle-qty">
-        </fieldset><div class="addons addons--strip"><label class="addon" >
-          <input type="checkbox" class="addon__check js-addon" value="900">
-          <span class="addon__icon"></span>
-          <span class="addon__main">
-            <span class="addon__title">Shipping protection</span><span class="addon__note">Covered if it's lost, stolen or damaged</span></span><span class="addon__price">+ $4.99</span>
-        </label><label class="addon" >
-          <input type="checkbox" class="addon__check js-addon" value="901">
-          <span class="addon__icon"></span>
-          <span class="addon__main">
-            <span class="addon__title">Priority processing</span><span class="addon__note">Your order is packed first</span></span><span class="addon__price">+ $4.99</span>
-        </label></div><div class="buy-row"><button type="submit" name="add" class="btn btn--accent btn--lg btn--block js-add" data-label="Add to cart">
-          <span class="js-add-label">Add to cart</span>
-        </button>
-      </div><div class="dynamic-checkout"><button type="button" class="btn btn--block" style="background:#5a31f4;color:#fff">Buy with Shop Pay</button></div></form><p class="delivery js-delivery" data-min="6" data-max="12" data-prefix="Arrives between" data-join="and" >
-            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
-            <span><strong>Free shipping to the US</strong><br><span class="js-delivery-text">Delivered in 6-12 business days</span></span>
-          </p><ul class="trust" ><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 4v2h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Free US shipping</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>30-day guarantee</span></li><li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Secure checkout</span></li></ul><div class="guarantee" >
-            <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
-            <div><strong>30-day money-back guarantee</strong><p>If it arrives damaged, defective or you just don't love it, we'll refund or replace it.</p></div>
-          </div><details class="accordion" >
-            <summary>What's included</summary>
-            <div class="accordion__body rte"><p>1 × Lapcraft U-shaped lap pillow<br>2 × built-in side pockets<br>Soft knit-texture cover<br>Memory foam filling</p></div>
-          </details><details class="accordion" >
-            <summary>Shipping</summary>
-            <div class="accordion__body rte"><p>Orders are processed in 1-3 business days. Delivery takes 6-12 business days to the US. You'll get a tracking link by email as soon as it ships.</p></div>
-          </details><details class="accordion" >
-            <summary>Returns & guarantee</summary>
-            <div class="accordion__body rte"><p>You have 30 days to request a return. If your order arrives damaged, defective or in poor condition, we'll send a full refund or a replacement at no cost.</p></div>
-          </details><div class="payment-icons" ><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="900" font-style="italic" fill="#1a1f71">VISA</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><circle cx="15.5" cy="12" r="6.5" fill="#eb001b"/><circle cx="22.5" cy="12" r="6.5" fill="#f79e1b" fill-opacity=".9"/><path d="M19 6.6a6.5 6.5 0 0 1 0 10.8 6.5 6.5 0 0 1 0-10.8z" fill="#ff5f00"/></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#016fd0" stroke="#016fd0"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="900" fill="#fff">AMEX</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="900" font-style="italic"><tspan fill="#003087">Pay</tspan><tspan fill="#009cde">Pal</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#000" stroke="#000"/><text x="19" y="15.5" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="6.4" font-weight="600" fill="#fff">Apple Pay</text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#fff" stroke="#d9d9d9"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="700"><tspan fill="#4285f4">G</tspan><tspan fill="#5f6368"> Pay</tspan></text></svg><svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" role="img"><rect x=".5" y=".5" width="37" height="23" rx="3" fill="#5a31f4" stroke="#5a31f4"/><text x="19" y="15.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8" font-weight="800" fill="#fff">shop</text></svg></div><details class="accordion">
-        <summary>Description</summary>
-        <div class="accordion__body rte"><p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p></div>
-      </details></div>
-
-  <script type="application/json" class="js-product-json">{"title":"Lapcraft Lap Pillow","url":"#","price":9999,"compare_at_price":null,"has_only_default_variant":true,"options_with_values":[{"name":"Paket","values":["Gray"]}],"media":[{"src":"assets/gallery-1.jpg","id":"assets/gallery-1.jpg","preview_image":{"src":"assets/gallery-1.jpg"}},{"src":"assets/gallery-2.jpg","id":"assets/gallery-2.jpg","preview_image":{"src":"assets/gallery-2.jpg"}},{"src":"assets/gallery-3.jpg","id":"assets/gallery-3.jpg","preview_image":{"src":"assets/gallery-3.jpg"}},{"src":"assets/gallery-4.jpg","id":"assets/gallery-4.jpg","preview_image":{"src":"assets/gallery-4.jpg"}},{"src":"assets/gallery-5.jpg","id":"assets/gallery-5.jpg","preview_image":{"src":"assets/gallery-5.jpg"}}],"featured_media":{"src":"assets/gallery-1.jpg","id":"assets/gallery-1.jpg","preview_image":{"src":"assets/gallery-1.jpg"}},"description":"<p>The U-shaped memory foam lap pillow made for crochet, knitting and cozy hobbies.</p>","variants":[{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}],"options":["Paket"],"selected_or_first_available_variant":{"id":1,"title":"Gray","price":9999,"compare_at_price":null,"available":true,"options":["Gray"],"featured_media":null}}</script>
-</div><div class="sticky-atc js-sticky-atc" aria-hidden="true">
-    <div class="page-width sticky-atc__inner">
-      <div class="sticky-atc__info"><img src="assets/gallery-1.jpg" class="sticky-atc__img" alt=""><div>
-          <span class="sticky-atc__title">Lapcraft Lap Pillow</span>
-          <span class="sticky-atc__price" data-price>$99.99</span>
-        </div>
-      </div>
-      <button type="submit" form="product-form-featured_product" class="btn btn--accent js-add" data-label="Add to cart"><span class="js-add-label">Add to cart</span></button>
-    </div>
-  </div></section>
-
-
-<section class="section" style="background: #f3ece2">
-  <div class="page-width split split--flip">
-    <div class="split__media"><img src="assets/pocket.jpg" alt="Everything within reach" width="1200" height="1200" loading="lazy"></div>
-    <div class="split__body"><p class="eyebrow eyebrow--accent">Comfort in every little detail</p><h2 class="h2">Everything within reach</h2>
-      <div class="rte"><p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you. No more digging through the couch for your hook.</p></div><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a></div>
-  </div>
-</section>
-
-
-<section class="section" style="background: #fbf8f3">
-  <div class="page-width split">
-    <div class="split__media"><img src="assets/bed.jpg" alt="Stitch for hours, hunch for zero" width="1200" height="1200" loading="lazy"></div>
-    <div class="split__body"><p class="eyebrow eyebrow--accent">Soft support, everyday comfort</p><h2 class="h2">Stitch for hours, hunch for zero</h2>
-      <div class="rte"><p>Rest your elbows on soft memory foam and let your project sit right in front of you. Couch, bed or armchair: it goes wherever you get cozy.</p></div><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a></div>
-  </div>
-</section>
-
-
-<section class="section" style="background: #f3ece2">
-  <div class="page-width split split--flip">
-    <div class="split__media"><img src="assets/three-ways.jpg" alt="One pillow, three cozy ways" width="1200" height="1200" loading="lazy"></div>
-    <div class="split__body"><p class="eyebrow eyebrow--accent">Crochet, read or work</p><h2 class="h2">One pillow, three cozy ways</h2>
-      <div class="rte"><p>Crochet on the couch, knit in bed, read in your armchair or answer emails with your laptop on top. It goes wherever you get cozy.</p></div><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a></div>
-  </div>
-</section>
-
-
-<section class="section" style="background: #f3ece2" id="benefits">
-  <div class="page-width">
-    <div class="section-heading"><p class="eyebrow eyebrow--accent">Why Lapcraft</p><h2 class="h2">Made for your cozy hobbies</h2><p class="section-heading__sub">For crocheters, knitters and anyone who loves a long comfy session.</p></div>
-    <div class="benefits benefits--3"><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></span>
-          <h3 class="benefit__title">Cloud-like comfort</h3><p class="benefit__text">Soft memory foam cushions your arms so you can stitch for hours.</p></div><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v9h11"/><path d="M6 12l-1 9M17 12l1 9M6 12h11"/></svg></span>
-          <h3 class="benefit__title">Sit back, not hunched</h3><p class="benefit__text">The U wraps your waist and brings your project up to you.</p></div><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
-          <h3 class="benefit__title">Everything within reach</h3><p class="benefit__text">2 side pockets hold yarn, hooks, your phone and your drink.</p></div><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4c-8 0-14 6-14 14v2h2c8 0 12-6 12-16z"/><path d="M4 20 14 10"/></svg></span>
-          <h3 class="benefit__title">Bed, couch or chair</h3><p class="benefit__text">Light enough to take anywhere you get cozy.</p></div><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-          <h3 class="benefit__title">Made for long sessions</h3><p class="benefit__text">Movie-night crochet, all-day knitting, binge-reading.</p></div><div class="benefit" >
-          <span class="benefit__icon"><svg class="icon icon--star" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span>
-          <h3 class="benefit__title">A gift they'll use daily</h3><p class="benefit__text">Every crocheter on your list needs one.</p></div></div>
-  </div>
-</section>
-
-
-<section class="section" style="background: #fbf8f3" id="specs">
-  <div class="page-width specs">
-    <div class="specs__media"><img src="assets/size.jpg" alt="Size &amp; specs" width="1200" height="1200" loading="lazy"></div>
-    <div class="specs__body">
-      <div class="section-heading section-heading--left"><p class="eyebrow eyebrow--accent">The details</p><h2 class="h2">Size & specs</h2></div>
-      <table class="specs__table">
-        <tbody><tr ><th scope="row">Size</th><td>28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)</td></tr><tr ><th scope="row">Weight</th><td>Approx. 4.5 lb (2.05 kg)</td></tr><tr ><th scope="row">Filling</th><td>Memory foam</td></tr><tr ><th scope="row">Cover</th><td>Soft knit-texture fabric</td></tr><tr ><th scope="row">Pockets</th><td>2 side pockets</td></tr><tr ><th scope="row">Color</th><td>Gray</td></tr><tr ><th scope="row">Use</th><td>Crochet, knitting, reading, gaming, laptop</td></tr></tbody>
-      </table></div>
-  </div>
-</section>
-
-
-<section class="section" style="background: #fbf8f3" id="faq">
-  <div class="page-width page-width--narrow">
-    <div class="section-heading"><h2 class="h2">FAQs</h2></div>
-    <div class="faq"><details class="accordion"  open>
-          <summary>What is Lapcraft?</summary>
-          <div class="accordion__body rte"><p>A U-shaped memory foam lap pillow that wraps around your waist. It gives your arms a soft place to rest while you crochet, knit, read, game or work, so you're not hunched over your project.</p></div>
-        </details><details class="accordion" >
-          <summary>Is it good for crochet and knitting?</summary>
-          <div class="accordion__body rte"><p>That's what we made it for. Your elbows rest on the pillow, your work sits right in front of you, and the side pockets keep your yarn and hooks within reach.</p></div>
-        </details><details class="accordion" >
-          <summary>Is the pillow soft or firm?</summary>
-          <div class="accordion__body rte"><p>Both. The memory foam is soft enough to be comfy and firm enough to hold its shape and support your arms for hours.</p></div>
-        </details><details class="accordion" >
-          <summary>Can I use it on my bed or couch?</summary>
-          <div class="accordion__body rte"><p>Yes. It works on the couch, in bed, or in your favorite armchair.</p></div>
-        </details><details class="accordion" >
-          <summary>What fits in the side pockets?</summary>
-          <div class="accordion__body rte"><p>There are two side pockets: one deep enough for a water bottle or tumbler, one wide enough for yarn, a hook case, your phone or the remote.</p></div>
-        </details><details class="accordion" >
-          <summary>Can I use it with a laptop?</summary>
-          <div class="accordion__body rte"><p>Yes, but it's a soft pillow, not a rigid desk. Keep your laptop's air vents clear.</p></div>
-        </details><details class="accordion" >
-          <summary>When will my order arrive?</summary>
-          <div class="accordion__body rte"><p>Orders are processed in 1-3 business days, then delivery takes 6-12 business days to the US. You'll get tracking by email.</p></div>
-        </details><details class="accordion" >
-          <summary>What if I don't love it?</summary>
-          <div class="accordion__body rte"><p>You're covered by our 30-day money-back guarantee. Contact us and we'll help you return it.</p></div>
-        </details></div>
-  </div>
-</section>
-
-
-<section class="cta" style="--cta-bg: #6f8f55; --cta-fg: #ffffff;">
-  <div class="page-width cta__inner">
-    <h2 class="cta__title">Get cozy. Stitch longer.</h2><p class="cta__text">Your arms rested, your yarn in reach, your back finally happy.</p><a class="btn btn--accent btn--lg" href="#buy">Get your Lapcraft</a><p class="cta__small">Free US shipping + 30-day money-back guarantee</p></div>
-</section>
-
-
-
-    </div>
-<div id="view-product" hidden role="main" tabindex="-1">
+<main id="MainContent" role="main" tabindex="-1">
       <section class="section section--product" style="background: #ffffff">
-  <div class="product page-width" id="buy" data-product data-section="main_product"><div class="product__head product__head--top"><p class="eyebrow">🔥 Going viral</p><h1 class="product__title">Lapcraft Lap Pillow</h1><div class="price">
+  <div class="product page-width product--media-first product--price-accent" id="buy" data-product data-section="main_product"><div class="product__head product__head--top"><p class="eyebrow">🔥 Going viral</p><h1 class="product__title">Lapcraft Lap Pillow</h1><div class="price">
       <span class="price__now" data-price>$99.99</span>
       <s class="price__was" data-compare hidden>$0.00</s>
       <span class="badge badge--accent price__save" data-save hidden>Save <span data-save-amount>$-99.99</span></span>
@@ -784,7 +594,7 @@ html,body{background:#ffffff}
 
 
 
-    </div>
+    </main>
 
     <footer class="site-footer">
   <div class="page-width site-footer__grid">
@@ -1043,23 +853,12 @@ html,body{background:#ffffff}
 </script>
 <script>
 (function(){
-  var views={home:document.getElementById('view-home'),product:document.getElementById('view-product')};
-  var tabs=document.querySelectorAll('.pv-tab');
-  function show(){
-    var h=(location.hash||'').replace('#','');
-    var v=h==='product'?'product':'home';
-    Object.keys(views).forEach(function(k){views[k].hidden=(k!==v);});
-    tabs.forEach(function(t){t.classList.toggle('is-active',t.getAttribute('data-view')===v);});
-    if(h==='home'||h==='product'){window.scrollTo(0,0);}
-    else if(h){var el=views.home.querySelector('#'+h);if(el)el.scrollIntoView();}
-    document.querySelectorAll('.js-sticky-atc').forEach(function(s){s.classList.remove('is-visible');});
-  }
-  window.addEventListener('hashchange',show);show();
+  
   var toast=document.getElementById('pv-toast'),tm;
   function note(){toast.hidden=false;clearTimeout(tm);tm=setTimeout(function(){toast.hidden=true;},2600);}
   document.addEventListener('submit',function(e){e.preventDefault();note();},true);
   document.querySelectorAll('.dynamic-checkout button').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();note();});});
-  document.querySelectorAll('a[href="/"],a[href="/cart"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();if(a.getAttribute('href')==='/'){location.hash='home';}else{note();}});});
+  document.querySelectorAll('a[href="/"],a[href="/cart"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();if(a.getAttribute('href')==='/'){window.scrollTo(0,0);}else{note();}});});
   document.querySelectorAll('video').forEach(function(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});
 })();
 </script>

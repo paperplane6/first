@@ -353,3 +353,8 @@ p{margin:0 0 1em}
 .gallery__img.is-swipe-l{animation:galInL .25s ease-out}
 .gallery__img.is-swipe-r{animation:galInR .25s ease-out}
 @media (prefers-reduced-motion: reduce){.gallery__img.is-swipe-l,.gallery__img.is-swipe-r{animation:none}}
+
+/* Product: photos first on phones, big accent price */
+@media (max-width: 989px){.product--media-first .gallery__thumbs{display:none}.product--media-first{gap:14px}.product--media-first .product__media{order:-1}.product--media-first .product__head--top{order:0}.product--media-first .product__info{order:1}}
+.product--price-accent .price__now{color:var(--c-accent);font-size:2.4rem;line-height:1}
+@media (max-width: 989px){.product--price-accent .product__head--top .price__now{font-size:2.2rem}}
