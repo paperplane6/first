@@ -4,7 +4,6 @@
   "images": {
     "hero.jpg": "products/lapcraft-lap-desk/store/images/S2_couch_crochet_v2.png",
     "product-main.jpg": "products/lapcraft-lap-desk/store/images/S1_product_v1.png",
-    "pocket.jpg": "products/lapcraft-lap-desk/store/images/S3_pockets_v3.png",
     "bed.jpg": "products/lapcraft-lap-desk/store/images/S4_bed_knit_v2.png",
     "lapcraft-logo.png": "products/lapcraft-lap-desk/store/images/logo_horizontal.png",
     "lapcraft-favicon.png": "products/lapcraft-lap-desk/store/images/favicon.png",
@@ -195,17 +194,6 @@
           "type": "payment_icons"
         }
       ]
-    },
-    {
-      "type": "image-with-text",
-      "settings": {
-        "eyebrow": "Comfort in every little detail",
-        "heading": "Everything within reach",
-        "text": "<p>Two side pockets keep your yarn, hook case, phone and tumbler right next to you.</p>",
-        "fallback_asset": "pocket.jpg",
-        "image_first": true,
-        "bg": "#f3ece2"
-      }
     },
     {
       "type": "image-with-text",

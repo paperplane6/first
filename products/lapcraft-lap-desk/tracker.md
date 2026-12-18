@@ -305,3 +305,4 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 **Gallery swipe (user 2026-12-18):** product photos swipe left/right on phones, with arrows and dots (added to the base theme, so every future store gets it).
 **One-page store (user 2026-12-18):** home page removed (homepage redirects to the product page; old home sections in `store/home-sections-backup.json`). Product page: photos first on phones (thumbnails hidden there; swipe + dots), then title and a big green price. New theme options `media_first` and `price_accent` in the base theme.
 **Gallery update (user 2026-12-18):** removed the pocket close-up from the gallery → 4 photos: 01 product, 02 badge image, 03 three ways, 04 size chart. Photos zipped in `store/lapcraft-product-photos.zip`.
+**Product page (user 2026-12-18):** removed the "Everything within reach" section (pocket photo) too; the pocket photo is no longer used on the site.
