@@ -338,3 +338,5 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
   - the original viral: count not visible
 - Read: the realistic footage is the top performer (1,087 and 786). The pain hook is #2 (853), so H4 is already posted. Grandma/knitter is the weakest (430–495).
 - User: the 1,087 video is the split test of the original viral video (the realistic REAL_FULL rebuild).
+- Knitter hook test: about 400 views. The crochet-girl hook wins.
+- Made 2 re-cuts of REAL_FULL for hook split tests (0 credits): `final/splits/Lapcraft_REAL_split_A.mp4` (starts 0.35s in, 4% zoom) and `_B.mp4` (starts 0.6s in, 8% zoom, slightly brighter), so Instagram doesn't read them as duplicates. User adds the hook text in Instagram. Status: awaiting your review.
