@@ -299,3 +299,5 @@ Shopify upload set, in gallery order: `store/shopify-upload/01..09_*.jpg` (1600p
 Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pillow, three cozy ways" section, size chart in specs); Theme Check 0. Preview updated (same link).
 
 **Supplier specs confirmed 2026-12-18** (`supplier/specs_2026-12-18_dimensions.jpg`): 73 × 60 × 30 cm, 2.05 kg, dark gray, unit product $19.15. Size chart is correct; weight added to the site specs.
+
+**Product gallery (user 2026-12-18):** only 6 photos: 01 product alone, 02 badge image, 03 pocket close-up, 04 couch crochet, 05 three ways, 06 size chart. Bed, reading and laptop photos are off the gallery (`shopify-upload/not-in-gallery/`).
