@@ -245,8 +245,8 @@ Order: R1 v3 (0–5.0), R2 v3 (5.0–9.1), R3 v2 0–3s (9.1–12.1), R4 0–3s 
 Text: 0–5s "Don't let a crochet girl see this 🤫" · 5–15s second line · 15s–end "comment 'cozy' if you want this 🥰". Status: Awaiting your review.
 
 ## Store build (started 2026-12-18): competitor product-image teardown
-Sheets: `reference/store_competitors/{purloop,hugdesk,lapelle-us}_sheet.jpg` (reference only, never fed into generations).
-All 3 use the same 6–7 image set:
+Sheets: `reference/store_competitors/{hugdesk,lapelle-us,softheaven}_sheet.jpg` (reference only, never fed into generations). **User 2026-12-18: don't use purloop as a reference.**
+hugdesk + lapelle use the same 6–7 image set:
 1. Hero collage: brand name + "Your cozy home office", product on cream + woman using it, 3 icon benefits (memory foam / laptop desk / work from home).
 2. Product alone, 3/4 angle, warm cream/peach studio background, side pocket visible.
 3. Side view: pocket holding phone + bottle.
@@ -256,3 +256,8 @@ All 3 use the same 6–7 image set:
 7. Size: 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm) with dimension lines.
 Their gap: every image is WFH/laptop. Nobody shows crafters → Lapcraft's images are crochet/knit-first.
 Specs: the supplier quote has no dimensions, so use 73 × 60 × 30 cm as a placeholder (confirm with the supplier).
+
+### softheaven.shop (sent by user 2026-12-18)
+`https://softheaven.shop/products/pillow`: 2,990 MXN (Mexico store, ~$150 USD at their rate), sells to US/EU/UK/AU too. "Special Holiday Sale 45% OFF", "GOING VIRAL | LOW STOCK", "4.8/5 (136 reviews)" (reviews look made up: nearly all dated Dec 4, generic lines; don't copy).
+Images (4): 3 transparent cutouts on white (3/4 front with phone + bottle in the side pocket, 3/4 back, side view showing the pocket), honeycomb-knit gray cover; 1 lifestyle (woman in a cream sweater on a laptop on the sofa, phone + notebook in the pocket) with the headline "Work in Total Comfort" and a green badge column: Support While You Work / Helps Reduce Arm Fatigue / Keep Your Essentials Within Reach.
+Page: 4 emoji benefit bullets under the title (Cloud-like comfort, Work in comfort, Cushioned arm support, 30-day guarantee), 3 mini quote cards, shipping info (2–4 days processing + 5–8 days delivery), "What's included" list, 30-day money-back, scrolling marquee (Free shipping / Your daily dose of comfort / 45% off), 2 feature blocks ("Comfort in every little detail", "Soft support, everyday comfort"), FAQ (soft or firm, bed or couch, pockets, laptop: "not a rigid desk, keep ventilation clear"). Some of their reviews already mention crochet ("Perfect for my evening crochet sessions").
