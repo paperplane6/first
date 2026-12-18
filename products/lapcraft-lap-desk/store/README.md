@@ -13,10 +13,9 @@ Live preview: https://claude.ai/artifact/9umfHipRUwdWbVhe6qbQQ1
 6. Theme settings > Logo and favicon are built in already.
 
 ## Must edit / confirm before going live
-- [ ] **Size is a placeholder:** 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm), taken from competitor listings. Confirm with your supplier. Same for "memory foam" and "knit-texture cover".
+- [x] Size confirmed by supplier 2026-12-18: 73 × 60 × 30 cm, 2.05 kg. Still confirm "memory foam" and "knit-texture cover" wording with your supplier.
 - [ ] **Promises:** free US shipping, 30-day money-back guarantee, 1-3 days processing + 6-12 business days delivery. Keep only what's true and match your Shopify policies (Settings > Policies).
 - [ ] **Shipping protection:** only sell it if you'll really reship/refund lost or damaged orders.
-- [ ] **Size chart image** (`shopify-upload/09_C3_size.jpg`) uses the placeholder size: remake it if your supplier's size differs.
 - [ ] **Video clips section** stays hidden until you upload videos in the theme editor (e.g. the viral unboxing).
 - [ ] **Reviews** stay hidden until you have real reviews or a reviews app (Judge.me etc.). No fake reviews, counts or star ratings.
 - [ ] "🔥 Going viral" / "As seen on Instagram" are fine while the reels are live; change them if that stops being true.

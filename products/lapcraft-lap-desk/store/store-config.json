@@ -342,7 +342,14 @@
           "type": "row",
           "settings": {
             "label": "Size",
-            "value": "Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+            "value": "28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 4.5 lb (2.05 kg)"
           }
         },
         {
@@ -664,7 +671,14 @@
           "type": "row",
           "settings": {
             "label": "Size",
-            "value": "Approx. 28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+            "value": "28.7 × 23.6 × 11.8 in (73 × 60 × 30 cm)"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "Approx. 4.5 lb (2.05 kg)"
           }
         },
         {

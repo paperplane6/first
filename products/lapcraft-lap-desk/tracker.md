@@ -291,9 +291,11 @@ User: keep #1; redo 2-6 with the realistic everyday look; bed = legs straight; #
 | S4 v2 bed knit | b5400f6f-74c2-445e-af3a-85c17586b3e2 | `store/images/S4_bed_knit_v2.png` | **APPROVED by user 2026-12-18**: legs straight, tumbler in the side pocket |
 | S5 v2 reading | de932638-ed6a-4b45-873e-78ee51661932 | `store/images/S5_reading_v2.png` | **APPROVED by user 2026-12-18**: legs uncrossed, U wraps her, phone in the pocket |
 | S6 v2 laptop | ef72e0dc-0f67-424e-a108-d2e43d4eb2b6 | `store/images/S6_laptop_v2.png` | **APPROVED by user 2026-12-18**: phone in the pocket, lived-in room |
-| S3 v3 pockets (symmetrical U, bottle left pocket only, yarn + hook case right pocket only, no mug) | 62efb741-c0a3-4057-bce0-71813aa92ed7 | `store/images/S3_pockets_v3.png` | Awaiting your review |
+| S3 v3 pockets (symmetrical U, bottle left pocket only, yarn + hook case right pocket only, no mug) | 62efb741-c0a3-4057-bce0-71813aa92ed7 | `store/images/S3_pockets_v3.png` | **APPROVED by user 2026-12-18** |
 
 S1 kept by user ("redo all except the first one").
-Free composites (PIL, Nunito): `store/images/C1_badges.jpg` (SoftHeaven-style badge column on S2), `C2_three_ways.jpg` (S2/S5/S6), `C3_size.jpg` (S1 + dimension lines, placeholder size). Awaiting your review.
+Free composites (PIL, Nunito), **all APPROVED by user 2026-12-18**: `store/images/C1_badges.jpg` (SoftHeaven-style badge column on S2), `C2_three_ways.jpg` (S2/S5/S6), `C3_size.jpg` (S1 + dimension lines, placeholder size). Awaiting your review.
 Shopify upload set, in gallery order: `store/shopify-upload/01..09_*.jpg` (1600px).
 Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pillow, three cozy ways" section, size chart in specs); Theme Check 0. Preview updated (same link).
+
+**Supplier specs confirmed 2026-12-18** (`supplier/specs_2026-12-18_dimensions.jpg`): 73 × 60 × 30 cm, 2.05 kg, dark gray, unit product $19.15. Size chart is correct; weight added to the site specs.
