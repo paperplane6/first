@@ -324,3 +324,16 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 - User reports the split test is picking up; the latest video passed 1,000 views (which one: not yet confirmed). Couldn't read Instagram from here.
 - Sent 3 finished, unposted videos for today (0 credits): V2 green chair girl ("Don't let a knitter see this 🤫", viral opener), V4 mix b ("Don't show your crochet bestie this 😭", viral opener), H4 hunched (pain angle test: "My neck after 3 hours of crocheting…").
 - Captions use "link in bio" since the store is live; the on-screen CTA still says comment "cozy". Status: awaiting user posting + view counts.
+- Instagram grid views on 2026-12-18 (user screenshot, newest first):
+  - "Do NOT let a crochet girlie see this", realistic copper wrap (REAL_FULL): 1,087
+  - "DONT let a knitter see this", grandma: 495
+  - "Do NOT show your crochet bestie this", realistic couch (R2): 786
+  - "Comment cozy if you need this": 681
+  - "Don't let a crochet girl see this", green sweater: 431
+  - "The perfect gift for a crochet lover doesn't exi-", copper: 482
+  - "From grandma to granddaughter": 430
+  - "My neck after 3 hours of crocheting" (H4): 853
+  - "Crochet girlies dream gift" (mailer): 705
+  - "He finally gets my yarn obsession": count not visible
+  - the original viral: count not visible
+- Read: the realistic footage is the top performer (1,087 and 786). The pain hook is #2 (853), so H4 is already posted. Grandma/knitter is the weakest (430–495).
