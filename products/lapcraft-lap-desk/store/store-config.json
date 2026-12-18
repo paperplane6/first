@@ -75,7 +75,9 @@
   "home": [
     {
       "type": "redirect-to-product",
-      "settings": {}
+      "settings": {
+        "product": "lapcraft-lap-pillow"
+      }
     }
   ],
   "product_page": [

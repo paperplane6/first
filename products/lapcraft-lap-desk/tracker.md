@@ -313,3 +313,4 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 - Fix: button_radius set to 40 (still pill-shaped). build_store.py now checks every select and range value against the theme's limits and stops the build if one is off.
 - Rebuilt lapcraft-theme.zip: Theme Check 0 offenses. Status: awaiting re-upload by user.
 - Theme now loads in Shopify, but no product showed: products aren't part of a theme. Made `store/lapcraft-products-import.csv` (Lapcraft Lap Pillow $99.99, 2.05 kg; Shipping protection and Priority processing $4.99, tagged upsell, no shipping). README has import steps. Status: awaiting user import.
+- User's preview landed on /products/lap-craft-station (404). The home page had picked that old product automatically. Home redirect is now pinned to `lapcraft-lap-pillow`; theme rebuilt, Theme Check 0 offenses.
