@@ -270,3 +270,14 @@ User: "Use what I sent for the website reference" → layout modeled on softheav
 - Draft images (to be replaced by the store photos): product_ref_LOCKED crop, D_wide_crochet, C1_pocket_yarn, M1_bed_lamp v2.
 - Must-edit checklist in `store/README.md`. Status: awaiting your review.
 - Builder fix: `build_store.py` now finds `shopify_theme/` next to the script and resolves image paths from the repo root.
+
+### Store photos v1 (2026-12-18): GPT Image 2.6 high, 1:1, 1.25 cr each (7.5 cr)
+Sheet: `frames/_store_photos_v1_sheet.jpg`. Refs: product e085acd8 (+ avatar 0848d81e for people).
+| # | Shot | Job ID | File | Status / my notes |
+|---|---|---|---|---|
+| S1 | Product alone, cream bg | dbd95141-f608-4f49-bd30-447154d037f8 | `store/images/S1_product_v1.png` | Awaiting your review: matches the product, pocket visible |
+| S2 | Crochet on couch, yarn in pocket | f1afa969-ad10-47cb-8017-4b450780faf7 | `store/images/S2_couch_crochet_v1.png` | Awaiting your review: U around her waist, yarn in side pocket |
+| S3 | Both side pockets close-up | 66dcb201-ecce-4f6d-8209-5f7ea421d465 | `store/images/S3_pockets_v1.png` | Awaiting your review: my note: the pillow came out split into 2 separate pieces (broken shape) |
+| S4 | Knitting in bed, tumbler in pocket | 045cf149-7eb9-40a7-8e20-e392d0f4a505 | `store/images/S4_bed_knit_v1.png` | Awaiting your review |
+| S5 | Reading in armchair | d5000d22-7b15-4bc2-8661-41e286c50304 | `store/images/S5_reading_v1.png` | Awaiting your review: my note: the front looks like 2 lobes with a dip in the middle |
+| S6 | Laptop on couch | b4d082f3-8e52-4e65-93f1-4fc497aebf4b | `store/images/S6_laptop_v1.png` | Awaiting your review |
