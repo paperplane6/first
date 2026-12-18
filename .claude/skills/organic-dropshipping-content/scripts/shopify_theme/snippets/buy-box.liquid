@@ -52,6 +52,13 @@
         {%- if on_sale and section.settings.show_sale_badge -%}
           <span class="badge badge--accent gallery__badge" data-sale-badge>{{ section.settings.sale_badge_text }}</span>
         {%- endif -%}
+        {%- if product.media.size > 1 -%}
+          <button type="button" class="gallery__nav gallery__nav--prev js-gallery-prev" aria-label="Previous image">&#8249;</button>
+          <button type="button" class="gallery__nav gallery__nav--next js-gallery-next" aria-label="Next image">&#8250;</button>
+          <div class="gallery__dots" aria-hidden="true">
+            {%- for media in product.media -%}<span class="gallery__dot{% if media.id == featured.id %} is-active{% endif %}"></span>{%- endfor -%}
+          </div>
+        {%- endif -%}
       </div>
       {%- if product.media.size > 1 -%}
         <div class="gallery__thumbs">

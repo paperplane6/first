@@ -302,3 +302,4 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 
 **Product gallery (user 2026-12-18):** only 6 photos: 01 product alone, 02 badge image, 03 pocket close-up, 04 couch crochet, 05 three ways, 06 size chart. Bed, reading and laptop photos are off the gallery (`shopify-upload/not-in-gallery/`).
 **Gallery update (user 2026-12-18):** removed the plain couch crochet photo → 5 photos: 01 product, 02 badge image, 03 pockets, 04 three ways, 05 size chart.
+**Gallery swipe (user 2026-12-18):** product photos swipe left/right on phones, with arrows and dots (added to the base theme, so every future store gets it).

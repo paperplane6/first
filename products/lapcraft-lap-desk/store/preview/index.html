@@ -1,4 +1,4 @@
-<title>Lapcraft store preview</title><meta name="claude:search" content="A clickable preview of the Lapcraft Shopify store, with a home page and a product page for a U-shaped memory foam lap pillow made for crochet and knitting. Toggle between pages, browse the photo gallery, pick a bundle, tick add-ons and try the buy box. Sage green and cream storefront.">
+<title>Lapcraft store preview</title><meta name="claude:search" content="A clickable preview of the Lapcraft Shopify store, with a home page and a product page for a U-shaped memory foam lap pillow made for crochet and knitting. Toggle between pages, swipe the photo gallery, pick a bundle, tick add-ons and try the buy box. Sage green and cream storefront.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -360,6 +360,20 @@ p{margin:0 0 1em}
 .stars__bar::before{content:"\2605\2605\2605\2605\2605"}
 .stars__bar::after{content:"\2605\2605\2605\2605\2605";position:absolute;left:0;top:0;width:var(--pct);overflow:hidden;color:#f5b301;white-space:nowrap}
 
+/* Product gallery: swipe, arrows, dots */
+.gallery__main{touch-action:pan-y}
+.gallery__nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--c-text);font-size:30px;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.12);z-index:2;padding:0 0 4px}
+.gallery__nav--prev{left:12px}.gallery__nav--next{right:12px}
+.gallery__nav:focus-visible,.gallery__main:focus-visible{outline:2px solid var(--c-accent);outline-offset:2px}
+.gallery__dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:7px;z-index:2;pointer-events:none}
+.gallery__dot{width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.22);transition:background .2s,width .2s}
+.gallery__dot.is-active{background:var(--c-accent);width:20px;border-radius:4px}
+@keyframes galInL{from{transform:translateX(28px);opacity:.4}to{transform:none;opacity:1}}
+@keyframes galInR{from{transform:translateX(-28px);opacity:.4}to{transform:none;opacity:1}}
+.gallery__img.is-swipe-l{animation:galInL .25s ease-out}
+.gallery__img.is-swipe-r{animation:galInR .25s ease-out}
+@media (prefers-reduced-motion: reduce){.gallery__img.is-swipe-l,.gallery__img.is-swipe-r{animation:none}}
+
 </style>
 <style>
 html,body{background:#ffffff}
@@ -413,7 +427,9 @@ html,body{background:#ffffff}
     </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div>
   <div class="product__media">
     <div class="gallery">
-      <div class="gallery__main"><img src="assets/gallery-1.jpg" class="gallery__img js-gallery-main" alt=""></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/gallery-1.jpg" data-media-id="assets/gallery-1.jpg" aria-label="Show image 1">
+      <div class="gallery__main"><img src="assets/gallery-1.jpg" class="gallery__img js-gallery-main" alt=""><button type="button" class="gallery__nav gallery__nav--prev js-gallery-prev" aria-label="Previous image">&#8249;</button>
+          <button type="button" class="gallery__nav gallery__nav--next js-gallery-next" aria-label="Next image">&#8250;</button>
+          <div class="gallery__dots" aria-hidden="true"><span class="gallery__dot is-active"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span></div></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/gallery-1.jpg" data-media-id="assets/gallery-1.jpg" aria-label="Show image 1">
               <img src="assets/gallery-1.jpg" class="" alt="">
             </button><button type="button" class="gallery__thumb" data-full="assets/gallery-2.jpg" data-media-id="assets/gallery-2.jpg" aria-label="Show image 2">
               <img src="assets/gallery-2.jpg" class="" alt="">
@@ -597,7 +613,9 @@ html,body{background:#ffffff}
     </div><div class="product__sub rte">The U-shaped lap pillow for crochet & knitting</div></div>
   <div class="product__media">
     <div class="gallery">
-      <div class="gallery__main"><img src="assets/gallery-1.jpg" class="gallery__img js-gallery-main" alt=""></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/gallery-1.jpg" data-media-id="assets/gallery-1.jpg" aria-label="Show image 1">
+      <div class="gallery__main"><img src="assets/gallery-1.jpg" class="gallery__img js-gallery-main" alt=""><button type="button" class="gallery__nav gallery__nav--prev js-gallery-prev" aria-label="Previous image">&#8249;</button>
+          <button type="button" class="gallery__nav gallery__nav--next js-gallery-next" aria-label="Next image">&#8250;</button>
+          <div class="gallery__dots" aria-hidden="true"><span class="gallery__dot is-active"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span><span class="gallery__dot"></span></div></div><div class="gallery__thumbs"><button type="button" class="gallery__thumb is-active" data-full="assets/gallery-1.jpg" data-media-id="assets/gallery-1.jpg" aria-label="Show image 1">
               <img src="assets/gallery-1.jpg" class="" alt="">
             </button><button type="button" class="gallery__thumb" data-full="assets/gallery-2.jpg" data-media-id="assets/gallery-2.jpg" aria-label="Show image 2">
               <img src="assets/gallery-2.jpg" class="" alt="">
@@ -857,15 +875,48 @@ html,body{background:#ffffff}
     var thumbs = root.querySelectorAll('.gallery__thumb');
     var sticky = (root.parentElement && root.parentElement.querySelector('.js-sticky-atc')) || null;
 
+    var dots = root.querySelectorAll('.gallery__dot');
+    var galIdx = 0;
+    thumbs.forEach(function (t, i) { if (t.classList.contains('is-active')) galIdx = i; });
     function setMain(src, activeBtn) {
       if (!mainImg || !src) return;
       mainImg.removeAttribute('srcset');
       mainImg.src = src;
-      thumbs.forEach(function (t) { t.classList.toggle('is-active', t === activeBtn); });
+      thumbs.forEach(function (t, i) {
+        var on = t === activeBtn;
+        t.classList.toggle('is-active', on);
+        if (on) { galIdx = i; if (t.scrollIntoView && t.parentElement) t.parentElement.scrollTo({ left: t.offsetLeft - t.parentElement.clientWidth / 2 + t.clientWidth / 2, behavior: 'smooth' }); }
+      });
+      dots.forEach(function (d, i) { d.classList.toggle('is-active', i === galIdx); });
+    }
+    function galGo(step) {
+      if (!thumbs.length) return;
+      var n = (galIdx + step + thumbs.length) % thumbs.length;
+      var b = thumbs[n];
+      if (mainImg) { mainImg.classList.remove('is-swipe-l', 'is-swipe-r'); void mainImg.offsetWidth; mainImg.classList.add(step > 0 ? 'is-swipe-l' : 'is-swipe-r'); }
+      setMain(b.getAttribute('data-full'), b);
     }
     thumbs.forEach(function (btn) {
       btn.addEventListener('click', function () { setMain(btn.getAttribute('data-full'), btn); });
     });
+    var gMain = root.querySelector('.gallery__main');
+    var gPrev = root.querySelector('.js-gallery-prev'), gNext = root.querySelector('.js-gallery-next');
+    if (gPrev) gPrev.addEventListener('click', function () { galGo(-1); });
+    if (gNext) gNext.addEventListener('click', function () { galGo(1); });
+    if (gMain && thumbs.length > 1) {
+      var sx = 0, sy = 0, tracking = false;
+      gMain.addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; tracking = true; }, { passive: true });
+      gMain.addEventListener('touchend', function (e) {
+        if (!tracking) return; tracking = false;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) galGo(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      gMain.setAttribute('tabindex', '0');
+      gMain.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); galGo(1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); galGo(-1); }
+      });
+    }
 
     /* Quantity */
     var qty = root.querySelector('.js-qty');

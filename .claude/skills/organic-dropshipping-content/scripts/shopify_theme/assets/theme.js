@@ -73,15 +73,48 @@
     var thumbs = root.querySelectorAll('.gallery__thumb');
     var sticky = (root.parentElement && root.parentElement.querySelector('.js-sticky-atc')) || null;
 
+    var dots = root.querySelectorAll('.gallery__dot');
+    var galIdx = 0;
+    thumbs.forEach(function (t, i) { if (t.classList.contains('is-active')) galIdx = i; });
     function setMain(src, activeBtn) {
       if (!mainImg || !src) return;
       mainImg.removeAttribute('srcset');
       mainImg.src = src;
-      thumbs.forEach(function (t) { t.classList.toggle('is-active', t === activeBtn); });
+      thumbs.forEach(function (t, i) {
+        var on = t === activeBtn;
+        t.classList.toggle('is-active', on);
+        if (on) { galIdx = i; if (t.scrollIntoView && t.parentElement) t.parentElement.scrollTo({ left: t.offsetLeft - t.parentElement.clientWidth / 2 + t.clientWidth / 2, behavior: 'smooth' }); }
+      });
+      dots.forEach(function (d, i) { d.classList.toggle('is-active', i === galIdx); });
+    }
+    function galGo(step) {
+      if (!thumbs.length) return;
+      var n = (galIdx + step + thumbs.length) % thumbs.length;
+      var b = thumbs[n];
+      if (mainImg) { mainImg.classList.remove('is-swipe-l', 'is-swipe-r'); void mainImg.offsetWidth; mainImg.classList.add(step > 0 ? 'is-swipe-l' : 'is-swipe-r'); }
+      setMain(b.getAttribute('data-full'), b);
     }
     thumbs.forEach(function (btn) {
       btn.addEventListener('click', function () { setMain(btn.getAttribute('data-full'), btn); });
     });
+    var gMain = root.querySelector('.gallery__main');
+    var gPrev = root.querySelector('.js-gallery-prev'), gNext = root.querySelector('.js-gallery-next');
+    if (gPrev) gPrev.addEventListener('click', function () { galGo(-1); });
+    if (gNext) gNext.addEventListener('click', function () { galGo(1); });
+    if (gMain && thumbs.length > 1) {
+      var sx = 0, sy = 0, tracking = false;
+      gMain.addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; tracking = true; }, { passive: true });
+      gMain.addEventListener('touchend', function (e) {
+        if (!tracking) return; tracking = false;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) galGo(dx < 0 ? 1 : -1);
+      }, { passive: true });
+      gMain.setAttribute('tabindex', '0');
+      gMain.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); galGo(1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); galGo(-1); }
+      });
+    }
 
     /* Quantity */
     var qty = root.querySelector('.js-qty');
