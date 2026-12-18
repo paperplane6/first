@@ -8,7 +8,7 @@ Live preview: https://claude.ai/artifact/9umfHipRUwdWbVhe6qbQQ1
 One-page store: the homepage (and collection/search pages) send visitors straight to the product page. The old home page sections are saved in `home-sections-backup.json` if you ever want them back.
 
 1. Shopify admin > Online Store > Themes > Add theme > Upload zip file > `lapcraft-theme.zip` > Publish.
-2. Products > Add product: "Lapcraft Lap Pillow", price **$99.99** (no fake compare-at price). Upload the 5 photos from `shopify-upload/` in order (01 = clean product shot). The photos in `shopify-upload/not-in-gallery/` stay off the product gallery (user 2026-12-18).
+2. Products > Add product: "Lapcraft Lap Pillow", price **$99.99** (no fake compare-at price). Upload the 4 photos from `shopify-upload/` (also in `lapcraft-product-photos.zip`) in order (01 = clean product shot). The photos in `shopify-upload/not-in-gallery/` stay off the product gallery (user 2026-12-18).
 3. Bundles: the "2 Lapcrafts" card shows 10% off ($179.98). Create the matching automatic discount: Discounts > Create > Amount off products > Lapcraft, 10%, minimum quantity 2. (Want exactly $179.99? Use a $19.99 fixed amount off instead and set the card's discount to match.)
 4. Add-ons: create 2 products, $4.99 each, tag them `upsell`, handles **shipping-protection** and **priority-processing**. They show as tick-boxes in the buy box.
 5. Navigation: menu `main-menu` (header) and `footer` (Shipping, Refund, Contact, Privacy).
