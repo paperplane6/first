@@ -43,12 +43,24 @@ def section_schema(path):
 
 
 def check_value(where, setting, value):
-    """Shopify drops a whole settings file over one bad value, so check selects and ranges here."""
+    """Shopify drops a whole template or settings file over one bad value (Theme Check misses these), so check here."""
     kind = setting.get("type")
     if kind in ("select", "radio"):
         opts = [o["value"] for o in setting.get("options", [])]
         if value not in opts:
             sys.exit(f"{where}: '{setting['id']}' = {value!r} is not one of {opts}")
+    elif kind == "richtext":
+        if not re.match(r"\s*<(p|ul|ol|h[1-6])[\s>]", str(value)):
+            sys.exit(f"{where}: '{setting['id']}' is rich text and must start with <p>, <ul>, <ol> or <h1>-<h6>: {value!r}")
+    elif kind == "inline_richtext":
+        if re.search(r"<(p|div|ul|ol|h[1-6]|br)[\s>/]", str(value)):
+            sys.exit(f"{where}: '{setting['id']}' is inline rich text and can't hold block tags: {value!r}")
+    elif kind == "url":
+        if not re.match(r"(/|https?://|shopify://|mailto:|tel:)", str(value)):
+            sys.exit(f"{where}: '{setting['id']}' must be a link starting with /, https:// or shopify://: {value!r}")
+    elif kind == "checkbox":
+        if not isinstance(value, bool):
+            sys.exit(f"{where}: '{setting['id']}' must be true or false: {value!r}")
     elif kind == "range":
         lo, hi = setting["min"], setting["max"]
         if not isinstance(value, (int, float)) or not lo <= value <= hi:
