@@ -281,3 +281,13 @@ Sheet: `frames/_store_photos_v1_sheet.jpg`. Refs: product e085acd8 (+ avatar 084
 | S4 | Knitting in bed, tumbler in pocket | 045cf149-7eb9-40a7-8e20-e392d0f4a505 | `store/images/S4_bed_knit_v1.png` | Awaiting your review |
 | S5 | Reading in armchair | d5000d22-7b15-4bc2-8661-41e286c50304 | `store/images/S5_reading_v1.png` | Awaiting your review: my note: the front looks like 2 lobes with a dip in the middle |
 | S6 | Laptop on couch | b4d082f3-8e52-4e65-93f1-4fc497aebf4b | `store/images/S6_laptop_v1.png` | Awaiting your review |
+
+### Store photos v2 redo (2026-12-18): photos 2-6, 1.25 cr each (6.25 cr)
+User: keep #1; redo 2-6 with the realistic everyday look; bed = legs straight; #3 keep the U shape with items in the pockets; chair = legs not crossed, U wrapped around her; #2 and #6 looked artificial. Refs: avatar 0848d81e + S1 dbd95141 (shape) + product e085acd8. Sheet: `frames/_store_photos_v2_sheet.jpg`.
+| # | Job ID | File | Status / my notes |
+|---|---|---|---|
+| S2 v2 crochet couch | 80b0665b-c07f-4c79-b473-50ad42e04c62 | `store/images/S2_couch_crochet_v2.png` | Awaiting your review: U wraps her waist, yarn in the side pocket, mug + yarn basket |
+| S3 v2 pockets | 80e97afd-bcd4-4573-818e-65ca46e22a30 | `store/images/S3_pockets_v2.png` | Awaiting your review: one solid U now; note: bottle, yarn and hook case all ended up in ONE side pocket |
+| S4 v2 bed knit | b5400f6f-74c2-445e-af3a-85c17586b3e2 | `store/images/S4_bed_knit_v2.png` | Awaiting your review: legs straight, tumbler in the side pocket |
+| S5 v2 reading | de932638-ed6a-4b45-873e-78ee51661932 | `store/images/S5_reading_v2.png` | Awaiting your review: legs uncrossed, U wraps her, phone in the pocket |
+| S6 v2 laptop | ef72e0dc-0f67-424e-a108-d2e43d4eb2b6 | `store/images/S6_laptop_v2.png` | Awaiting your review: phone in the pocket, lived-in room |
