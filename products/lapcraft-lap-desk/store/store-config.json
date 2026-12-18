@@ -2,12 +2,14 @@
   "theme_name": "Lapcraft",
   "slug": "lapcraft",
   "images": {
-    "hero.jpg": "products/lapcraft-lap-desk/store/images/draft_hero_crochet.png",
-    "product-main.jpg": "products/lapcraft-lap-desk/store/images/draft_product_main.png",
-    "pocket.jpg": "products/lapcraft-lap-desk/store/images/draft_pocket.png",
-    "bed.jpg": "products/lapcraft-lap-desk/store/images/draft_bed.png",
+    "hero.jpg": "products/lapcraft-lap-desk/store/images/S2_couch_crochet_v2.png",
+    "product-main.jpg": "products/lapcraft-lap-desk/store/images/S1_product_v1.png",
+    "pocket.jpg": "products/lapcraft-lap-desk/store/images/S3_pockets_v3.png",
+    "bed.jpg": "products/lapcraft-lap-desk/store/images/S4_bed_knit_v2.png",
     "lapcraft-logo.png": "products/lapcraft-lap-desk/store/images/logo_horizontal.png",
-    "lapcraft-favicon.png": "products/lapcraft-lap-desk/store/images/favicon.png"
+    "lapcraft-favicon.png": "products/lapcraft-lap-desk/store/images/favicon.png",
+    "three-ways.jpg": "products/lapcraft-lap-desk/store/images/C2_three_ways.jpg",
+    "size.jpg": "products/lapcraft-lap-desk/store/images/C3_size.jpg"
   },
   "settings": {
     "color_primary": "#2f3a28",
@@ -227,6 +229,18 @@
       }
     },
     {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Crochet, read or work",
+        "heading": "One pillow, three cozy ways",
+        "text": "<p>Crochet on the couch, knit in bed, read in your armchair or answer emails with your laptop on top. It goes wherever you get cozy.</p>",
+        "fallback_asset": "three-ways.jpg",
+        "button_label": "Get your Lapcraft",
+        "image_first": true,
+        "bg": "#f3ece2"
+      }
+    },
+    {
       "type": "benefits",
       "settings": {
         "eyebrow": "Why Lapcraft",
@@ -320,7 +334,7 @@
       "settings": {
         "eyebrow": "The details",
         "heading": "Size & specs",
-        "fallback_asset": "product-main.jpg",
+        "fallback_asset": "size.jpg",
         "bg": "#fbf8f3"
       },
       "blocks": [
@@ -592,6 +606,18 @@
       }
     },
     {
+      "type": "image-with-text",
+      "settings": {
+        "eyebrow": "Crochet, read or work",
+        "heading": "One pillow, three cozy ways",
+        "text": "<p>Crochet on the couch, knit in bed, read in your armchair or answer emails with your laptop on top. It goes wherever you get cozy.</p>",
+        "fallback_asset": "three-ways.jpg",
+        "button_label": "Get your Lapcraft",
+        "image_first": true,
+        "bg": "#f3ece2"
+      }
+    },
+    {
       "type": "benefits",
       "settings": {
         "eyebrow": "Why Lapcraft",
@@ -630,7 +656,8 @@
       "type": "specs",
       "settings": {
         "heading": "Size & specs",
-        "bg": "#fbf8f3"
+        "bg": "#fbf8f3",
+        "fallback_asset": "size.jpg"
       },
       "blocks": [
         {

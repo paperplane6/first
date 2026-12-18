@@ -286,8 +286,14 @@ Sheet: `frames/_store_photos_v1_sheet.jpg`. Refs: product e085acd8 (+ avatar 084
 User: keep #1; redo 2-6 with the realistic everyday look; bed = legs straight; #3 keep the U shape with items in the pockets; chair = legs not crossed, U wrapped around her; #2 and #6 looked artificial. Refs: avatar 0848d81e + S1 dbd95141 (shape) + product e085acd8. Sheet: `frames/_store_photos_v2_sheet.jpg`.
 | # | Job ID | File | Status / my notes |
 |---|---|---|---|
-| S2 v2 crochet couch | 80b0665b-c07f-4c79-b473-50ad42e04c62 | `store/images/S2_couch_crochet_v2.png` | Awaiting your review: U wraps her waist, yarn in the side pocket, mug + yarn basket |
-| S3 v2 pockets | 80e97afd-bcd4-4573-818e-65ca46e22a30 | `store/images/S3_pockets_v2.png` | Awaiting your review: one solid U now; note: bottle, yarn and hook case all ended up in ONE side pocket |
-| S4 v2 bed knit | b5400f6f-74c2-445e-af3a-85c17586b3e2 | `store/images/S4_bed_knit_v2.png` | Awaiting your review: legs straight, tumbler in the side pocket |
-| S5 v2 reading | de932638-ed6a-4b45-873e-78ee51661932 | `store/images/S5_reading_v2.png` | Awaiting your review: legs uncrossed, U wraps her, phone in the pocket |
-| S6 v2 laptop | ef72e0dc-0f67-424e-a108-d2e43d4eb2b6 | `store/images/S6_laptop_v2.png` | Awaiting your review: phone in the pocket, lived-in room |
+| S2 v2 crochet couch | 80b0665b-c07f-4c79-b473-50ad42e04c62 | `store/images/S2_couch_crochet_v2.png` | **APPROVED by user 2026-12-18**: U wraps her waist, yarn in the side pocket, mug + yarn basket |
+| S3 v2 pockets | 80e97afd-bcd4-4573-818e-65ca46e22a30 | `store/images/S3_pockets_v2.png` | REJECTED by user (back end with the bottle not symmetrical, mug on the couch): one solid U now; note: bottle, yarn and hook case all ended up in ONE side pocket |
+| S4 v2 bed knit | b5400f6f-74c2-445e-af3a-85c17586b3e2 | `store/images/S4_bed_knit_v2.png` | **APPROVED by user 2026-12-18**: legs straight, tumbler in the side pocket |
+| S5 v2 reading | de932638-ed6a-4b45-873e-78ee51661932 | `store/images/S5_reading_v2.png` | **APPROVED by user 2026-12-18**: legs uncrossed, U wraps her, phone in the pocket |
+| S6 v2 laptop | ef72e0dc-0f67-424e-a108-d2e43d4eb2b6 | `store/images/S6_laptop_v2.png` | **APPROVED by user 2026-12-18**: phone in the pocket, lived-in room |
+| S3 v3 pockets (symmetrical U, bottle left pocket only, yarn + hook case right pocket only, no mug) | 62efb741-c0a3-4057-bce0-71813aa92ed7 | `store/images/S3_pockets_v3.png` | Awaiting your review |
+
+S1 kept by user ("redo all except the first one").
+Free composites (PIL, Nunito): `store/images/C1_badges.jpg` (SoftHeaven-style badge column on S2), `C2_three_ways.jpg` (S2/S5/S6), `C3_size.jpg` (S1 + dimension lines, placeholder size). Awaiting your review.
+Shopify upload set, in gallery order: `store/shopify-upload/01..09_*.jpg` (1600px).
+Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pillow, three cozy ways" section, size chart in specs); Theme Check 0. Preview updated (same link).
