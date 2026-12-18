@@ -319,3 +319,8 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 - User confirmed on live store: 2-pack card shows $179.98, matching checkout. Price fix CONFIRMED.
 - Wrote store/policies/refund-policy.txt and shipping-policy.txt to match the page (30-day guarantee, free US shipping, 6–12 business days, add-ons). No home address; contact by email only. Assumptions to confirm: customer pays return shipping on change-of-mind returns; damaged items are not sent back. Status: awaiting your review.
 - Made add-on icons (store/addon-icons/: shipping-protection.png shield, priority-processing.png stopwatch, brand green on cream, drawn with PIL, 0 credits) so they show in order emails, checkout and the add-on tick boxes. Status: awaiting your review. Note: the test order email showed Shopify's estimate Dec 31–Jan 11 (about 9–15 business days), longer than the page's 6–12.
+
+## Content 2026-12-18 (store live; user at work all day)
+- User reports the split test is picking up; the latest video passed 1,000 views (which one: not yet confirmed). Couldn't read Instagram from here.
+- Sent 3 finished, unposted videos for today (0 credits): V2 green chair girl ("Don't let a knitter see this 🤫", viral opener), V4 mix b ("Don't show your crochet bestie this 😭", viral opener), H4 hunched (pain angle test: "My neck after 3 hours of crocheting…").
+- Captions use "link in bio" since the store is live; the on-screen CTA still says comment "cozy". Status: awaiting user posting + view counts.
