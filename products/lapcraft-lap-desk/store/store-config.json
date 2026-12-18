@@ -21,7 +21,7 @@
     "color_border": "#e6dfd3",
     "heading_font": "Nunito",
     "body_font": "Nunito",
-    "button_radius": 999,
+    "button_radius": 40,
     "card_radius": 18,
     "page_width": 1200,
     "logo_asset": "lapcraft-logo.png",

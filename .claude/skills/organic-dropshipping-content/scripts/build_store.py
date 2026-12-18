@@ -42,6 +42,19 @@ def section_schema(path):
     return json.loads(m.group(1))
 
 
+def check_value(where, setting, value):
+    """Shopify drops a whole settings file over one bad value, so check selects and ranges here."""
+    kind = setting.get("type")
+    if kind in ("select", "radio"):
+        opts = [o["value"] for o in setting.get("options", [])]
+        if value not in opts:
+            sys.exit(f"{where}: '{setting['id']}' = {value!r} is not one of {opts}")
+    elif kind == "range":
+        lo, hi = setting["min"], setting["max"]
+        if not isinstance(value, (int, float)) or not lo <= value <= hi:
+            sys.exit(f"{where}: '{setting['id']}' = {value!r} is outside {lo}..{hi}")
+
+
 def build_template(entries, schemas, name):
     """entries: [{type, settings?, blocks?: [{type, settings?}]}] -> Shopify JSON template."""
     sections, order, counts = {}, [], {}
@@ -54,6 +67,7 @@ def build_template(entries, schemas, name):
         for key in entry.get("settings", {}):
             if key not in valid_settings:
                 sys.exit(f"[{name}] section '{stype}' has no setting '{key}'")
+            check_value(f"[{name}] {stype}", valid_settings[key], entry["settings"][key])
         counts[stype] = counts.get(stype, 0) + 1
         sid = stype.replace("-", "_") + (f"_{counts[stype]}" if counts[stype] > 1 else "")
         sec = {"type": stype, "settings": {k: v for k, v in entry.get("settings", {}).items() if v != ""}}
@@ -65,10 +79,11 @@ def build_template(entries, schemas, name):
                 btype = blk["type"]
                 if btype not in block_defs:
                     sys.exit(f"[{name}] section '{stype}' has no block type '{btype}'")
-                bvalid = {s["id"] for s in block_defs[btype].get("settings", []) if "id" in s}
+                bvalid = {s["id"]: s for s in block_defs[btype].get("settings", []) if "id" in s}
                 for key in blk.get("settings", {}):
                     if key not in bvalid:
                         sys.exit(f"[{name}] block '{stype}/{btype}' has no setting '{key}'")
+                    check_value(f"[{name}] {stype}/{btype}", bvalid[key], blk["settings"][key])
                 bid = f"{btype}_{i}"
                 sec["blocks"][bid] = {"type": btype, "settings": {k: v for k, v in blk.get("settings", {}).items() if v != ""}}
                 sec["block_order"].append(bid)
@@ -126,7 +141,7 @@ def main():
         settings_schema = json.loads(schema_path.read_text())
         settings_schema[0]["theme_name"] = cfg["theme_name"]
         schema_path.write_text(json.dumps(settings_schema, indent=2))
-        valid_global = {s["id"] for grp in settings_schema[1:] for s in grp.get("settings", []) if "id" in s}
+        valid_global = {s["id"]: s for grp in settings_schema[1:] for s in grp.get("settings", []) if "id" in s}
 
         # Translations of built-in UI text + locale strings
         apply_text_overrides(theme, cfg.get("text_overrides", {}))
@@ -164,6 +179,7 @@ def main():
         for key in current:
             if key not in valid_global:
                 sys.exit(f"Unknown theme setting '{key}'")
+            check_value("theme settings", valid_global[key], current[key])
         static = {}
         for stype, entry in cfg.get("static_sections", {}).items():
             static[stype] = build_template([dict(entry, type=stype)], schemas, stype)["sections"][stype.replace("-", "_")]

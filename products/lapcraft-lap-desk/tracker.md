@@ -306,3 +306,9 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 **One-page store (user 2026-12-18):** home page removed (homepage redirects to the product page; old home sections in `store/home-sections-backup.json`). Product page: photos first on phones (thumbnails hidden there; swipe + dots), then title and a big green price. New theme options `media_first` and `price_accent` in the base theme.
 **Gallery update (user 2026-12-18):** removed the pocket close-up from the gallery → 4 photos: 01 product, 02 badge image, 03 three ways, 04 size chart. Photos zipped in `store/lapcraft-product-photos.zip`.
 **Product page (user 2026-12-18):** removed the "Everything within reach" section (pocket photo) too; the pocket photo is no longer used on the site.
+
+### 2026-12-18: Theme upload showed default look (red/black "STORE")
+- User's Shopify editor showed the theme's built-in defaults instead of Lapcraft's colors, logo and footer.
+- Cause: `button_radius` was 999 in store-config.json, but the theme only allows 0–40. Shopify throws out the whole settings file over one bad value, so everything fell back to defaults. My preview didn't check this, so it looked right.
+- Fix: button_radius set to 40 (still pill-shaped). build_store.py now checks every select and range value against the theme's limits and stops the build if one is off.
+- Rebuilt lapcraft-theme.zip: Theme Check 0 offenses. Status: awaiting re-upload by user.
