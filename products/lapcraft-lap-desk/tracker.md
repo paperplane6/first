@@ -345,3 +345,14 @@ Theme rebuilt with the new images (hero S2, pockets S3 v3, bed S4, new "One pill
 - **2 sales on launch day**, both earlier in the day (user report). 2 posts made; the 3rd post was skipped (too late).
 - User's goal: 5 a day, then 10 a day.
 - Next: place both orders with GO and send customers tracking. Check Shopify analytics for which post or link drove the sales.
+
+## New concepts round (planned 2026-12-19, waiting on user's go): 5 realistic test videos
+All prompt-to-video, Wan 3.0 720p 9:16 with thinking + audio, product and avatar as image refs, raw phone look. Each video reuses the approved realistic clips (R2 v3, R3 v2, R4, R5, R6) after its new clip(s).
+| # | Concept | New clip(s) | Cost |
+|---|---|---|---|
+| 1 | 3-2-1 countdown transition: hunched and sore on the couch → "3… 2… 1…" → jump cut to cozy in the Lapcraft | C1 hunched couch, 4s | 6 cr |
+| 2 | Pull off a store shelf (user's choice; generic shelf, no store name or logo): hand pulls a Lapcraft off a stocked shelf | C2 shelf pull, 5s | 7.5 cr |
+| 3 | Problem vs solution split screen: crocheting at a kitchen table, hunched with project sliding / vs Lapcraft | C3 problem, 4s | 6 cr |
+| 4 | Deflated package (user says GO ships it vacuum-compressed): puffy mailer → cut → flat vacuum-sealed pillow → slit the plastic, foam puffs into the U | C4a mailer + vacuum pack cut, 5s; C4b foam expands, 5s | 15 cr |
+| 5 | "Crochet girlies, RUN don't walk" (read from voice-to-text, to confirm): excited selfie showing the Lapcraft to the camera | C5 selfie hype, 5s | 7.5 cr |
+Total 42 cr (balance 2,779.62). Redos priced separately, only on your go.
