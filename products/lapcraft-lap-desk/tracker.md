@@ -454,3 +454,7 @@ Results v3 (Awaiting your review):
 | C4_mailer_xcut | N4a v3 0–5, N4b v2 0–5, R2 v3 0–4, R3 v2 0–3, R6 0–3 | 20s | Awaiting your review |
 | C5_run_dont_walk | N5a 0–4, N2a v2 0–5, N2b v2 0–5, R2 v3 0–4, R6 0–3 | 21s | Awaiting your review |
 Contact sheet: frames/_concepts_full4_sheet.jpg. Hook text added by the user in Instagram.
+
+## Hooks 2026-12-19
+- User: one video passed 1K on TikTok and another hit 5.8K on IG/FB (share links; I couldn't open Instagram from here, so which videos isn't confirmed).
+- Wrote text hooks for C1–C5 plus repeat-what-works picks in `final/hooks_2026-12-19.md` (0 credits). Status: awaiting your review.
