@@ -380,3 +380,17 @@ Total 90 cr (balance 2,779.62).
 | Item | Model / cost | Job ID | File | Status |
 |---|---|---|---|---|
 | Box v1 (white, sage-green trim, logo on lid + front, lid lifted off and leaning, pillow inside on tissue) | GPT Image 2.6 high 1:1, 1.25 cr | a54353cb-0e6f-464e-8e49-810cf4c79720 | `frames/BOX_white_green_v1.png` | Awaiting your review: my notes: correct size, the pillow fits with room to spare, logo clean. The U opening points to the back-left, not toward the camera; one side pocket shows |
+- User approved box v1 2026-12-19 → **APPROVED**. GO to start the clips: 11 clips submitted (76.5 cr), Wan 3.0 720p 9:16, thinking + audio.
+| Clip | Job ID | Planned file |
+|---|---|---|
+| N1a 3-2-1 blanket pull (5s) | c1c02cfe-d6c5-406d-9db9-6d338563a7ce | clips/N1a_countdown_blanket_v1.mp4 |
+| N1b walk around + sit with it (5s) | 7f1d7f34-e0b3-4f4c-957b-088581f1599f | clips/N1b_sit_down_v1.mp4 |
+| N2a aisle walk + spot + grab, camera pans (5s) | 306014d4-c9f3-4d14-b7e6-01c01a8d669a | clips/N2a_aisle_grab_v1.mp4 |
+| N2b show-off close-up + walk off (5s) | 4f36530c-772e-451f-87b3-49a1c79ffcca | clips/N2b_aisle_showoff_v1.mp4 |
+| N5a storefront walk-in (4s) | 5df7732e-1849-47ea-8336-851a272994b5 | clips/N5a_store_entrance_v1.mp4 |
+| N3a clutter + lost hook (4s) | 4791402f-e030-44eb-ab6d-4937dfd52513 | clips/N3a_clutter_v1.mp4 |
+| N3b neck + wrist pain (4s) | d933e35c-ce18-46fc-81b7-8285291550bf | clips/N3b_pain_v1.mp4 |
+| N3c yarn rolls away (4s) | 91ed55f7-0da6-4803-80b3-288428c77702 | clips/N3c_yarn_roll_v1.mp4 |
+| N3d out of box onto lap (5s) | 8c134938-d3d0-44ac-8f9b-fd1f6c6da908 | clips/N3d_box_to_lap_v1.mp4 |
+| N4a puffy mailer X cut + deflate (5s) | 1260f99e-a229-4729-a1d0-07f0e77d5fe7 | clips/N4a_mailer_xcut_v1.mp4 |
+| N4b pull out of mailer (5s) | ddb04b66-2a6a-48bc-9382-9096653a4c54 | clips/N4b_mailer_pullout_v1.mp4 |
