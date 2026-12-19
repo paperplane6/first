@@ -356,3 +356,14 @@ All prompt-to-video, Wan 3.0 720p 9:16 with thinking + audio, product and avatar
 | 4 | Deflated package (user says GO ships it vacuum-compressed): puffy mailer → cut → flat vacuum-sealed pillow → slit the plastic, foam puffs into the U | C4a mailer + vacuum pack cut, 5s; C4b foam expands, 5s | 15 cr |
 | 5 | "Crochet girlies, RUN don't walk" (read from voice-to-text, to confirm): excited selfie showing the Lapcraft to the camera | C5 selfie hype, 5s | 7.5 cr |
 Total 42 cr (balance 2,779.62). Redos priced separately, only on your go.
+
+### Concepts round v2 (user details 2026-12-19; replaces the 42 cr plan): 12 new clips, 90 cr. Waiting on user's go.
+Same approved avatar (0848d81e) in new outfits; product + logo as image refs; Wan 3.0 720p 9:16, thinking + audio; raw phone look. Approved realistic clips reused after.
+| # | Concept | New clips | Cost |
+|---|---|---|---|
+| 1 | 3-2-1 countdown, new living-room angle; new outfit (sweater, sweatpants, socks). Lapcraft sits on the couch under a small crochet blanket; "3…2…1" → she pulls the blanket off → walks around, picks it up, sits down and settles it around her waist (no clipping through it) | 1a blanket pull 5s, 1b walk around + sit down with it 5s | 15 cr |
+| 2 | Store aisle, generic craft store (yarn/crochet aisle, no store name or logo; user's pick, since Lapcraft isn't sold in stores); the crochet girl | 2a walks the yarn aisle 5s, 2b spots it, points, shocked, reaches and pulls it off the shelf 5s, 2c slow show-off close-up 5s, 2d walks off with it 4s | 28.5 cr |
+| 3 | Problem vs solution: clutter + lost hook, neck/wrist/arm pain, yarn rolls across the floor → she pulls the Lapcraft out of a box and settles it on her lap; then the pocket clips (R4, R5) and R6 | 3a clutter/hook in cushions 4s, 3b neck + wrist pain 4s, 3c yarn rolls away 4s, 3d out of box onto lap 5s | 25.5 cr |
+| 4 | Puffy poly mailer with the logo, X cut, it deflates, pull the pillow out (viral split test); then R2, R3, R4, R6 | 4a puffy mailer X cut + deflate 5s, 4b pull it out 5s | 15 cr |
+| 5 | "Crochet girlies, RUN don't walk": she walks into the front of the same generic craft store, half a second in the aisle, then #2's clips | 5a store entrance 4s | 6 cr |
+Total 90 cr (balance 2,779.62).
