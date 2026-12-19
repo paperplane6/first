@@ -375,3 +375,8 @@ Total 90 cr (balance 2,779.62).
 - #4: X cut done one cut at a time, each top corner to the opposite bottom corner; the air goes out fast and natural. 2 clips, 15 cr.
 - #5: storefront walk-in, then #2's clips. 1 clip, 6 cr.
 - "CPIs" in the user's messages read as props.
+- User GO 2026-12-19: start with the box. Notes added: #2, the camera pans as she grabs it; #3, the box is pre-opened (lid lifted off).
+
+| Item | Model / cost | Job ID | File | Status |
+|---|---|---|---|---|
+| Box v1 (white, sage-green trim, logo on lid + front, lid lifted off and leaning, pillow inside on tissue) | GPT Image 2.6 high 1:1, 1.25 cr | a54353cb-0e6f-464e-8e49-810cf4c79720 | `frames/BOX_white_green_v1.png` | Awaiting your review: my notes: correct size, the pillow fits with room to spare, logo clean. The U opening points to the back-left, not toward the camera; one side pocket shows |
