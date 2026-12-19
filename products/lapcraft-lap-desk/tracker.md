@@ -423,3 +423,13 @@ Contact sheet: frames/_concepts_v1_sheet.jpg
 | N3d v2 burgundy cardigan, charcoal leggings | 355eccf5-0032-4fe8-9147-a75525492fb5 | clips/N3d_box_to_lap_v2.mp4 |
 | N4a v2 box-cutter X cut, deflates open, pillow peeks | 4c9125e6-9b65-42e1-ba44-4b5073c87716 | clips/N4a_mailer_xcut_v2.mp4 |
 | N4b v2 pull out, keeps the horseshoe U | f9ca9297-5b23-4d1a-b017-88b12343e848 | clips/N4b_mailer_pullout_v2.mp4 |
+
+### Redo round v2 results (2026-12-19) — 43.5 cr
+Status for all: **Awaiting your review**. My notes:
+- N2a_aisle_grab_v2: Lapcraft now boxed (white/sage box) on the shelf; she points, looks surprised, pulls a box down with the camera following. Matches note.
+- N2b_aisle_showoff_v2: holds the box logo-forward, smiles, walks off down the aisle. Logo reads clean. Aisle looks a little different from N2a (pink yarn wall), but the cut between should hide it.
+- N3c_yarn_roll_v2: forest-green turtleneck, oatmeal joggers, dusty-rose yarn, SAME room as N3a (sage couch, wreaths, tree). She looks like she's holding knitting needles, not a hook.
+- N3d_box_to_lap_v2: burgundy cardigan, pre-opened box, U-pillow lifted out and set around her waist (keeps U). Room is a similar cozy Christmas living room but not identical to N3a (gray couch, tree on right).
+- N4a_mailer_xcut_v2: two pairs of hands, box-cutter X cut one line at a time, mailer deflates and falls open. Issue: in the last frame the pillow inside reads as a closed ring (donut-like).
+- N4b_mailer_pullout_v2: starts on the X-cut mailer (good continuity), pulls out a clear horseshoe U. Fixed.
+Contact sheet: frames/_redos_v2_sheet.jpg
