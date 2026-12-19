@@ -414,3 +414,12 @@ Contact sheet: frames/_concepts_v1_sheet.jpg
   - #8 (N3d box to lap): new outfit → redo. Variety across clips is wanted.
   - #10 (N4b): the pillow becomes a closed donut, with no U opening → redo.
   - Redo price: 7.5 + 7.5 + 6 + 7.5 + 7.5 = 36 cr. Waiting on go.
+- User GO 2026-12-19 on the 5 redos + 1 added (N4a: viral-style X cut with a box cutter, two pairs of hands, deflates open with the pillow peeking through). 43.5 cr.
+| Redo | Job ID | Planned file |
+|---|---|---|
+| N2a v2 closed boxes on shelf, grab + pan | c2ba94fb-23c9-4e2a-9607-409a0d2c7e29 | clips/N2a_aisle_grab_v2.mp4 |
+| N2b v2 show off box + walk off | f047e6fb-03a4-4c27-b694-4b6f36ad11d3 | clips/N2b_aisle_showoff_v2.mp4 |
+| N3c v2 forest-green sweater, oatmeal joggers, dusty-rose yarn, same room | 78c60225-54ca-4c23-9051-70785511d6fc | clips/N3c_yarn_roll_v2.mp4 |
+| N3d v2 burgundy cardigan, charcoal leggings | 355eccf5-0032-4fe8-9147-a75525492fb5 | clips/N3d_box_to_lap_v2.mp4 |
+| N4a v2 box-cutter X cut, deflates open, pillow peeks | 4c9125e6-9b65-42e1-ba44-4b5073c87716 | clips/N4a_mailer_xcut_v2.mp4 |
+| N4b v2 pull out, keeps the horseshoe U | f9ca9297-5b23-4d1a-b017-88b12343e848 | clips/N4b_mailer_pullout_v2.mp4 |
