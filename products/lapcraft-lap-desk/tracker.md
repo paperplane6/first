@@ -433,3 +433,13 @@ Status for all: **Awaiting your review**. My notes:
 - N4a_mailer_xcut_v2: two pairs of hands, box-cutter X cut one line at a time, mailer deflates and falls open. Issue: in the last frame the pillow inside reads as a closed ring (donut-like).
 - N4b_mailer_pullout_v2: starts on the X-cut mailer (good continuity), pulls out a clear horseshoe U. Fixed.
 Contact sheet: frames/_redos_v2_sheet.jpg
+
+### Redo round v3 (2026-12-19) — user GO, 13.5 cr
+| Clip | Job | File |
+|---|---|---|
+| N3c v3 yarn roll (emerald-green yarn, rolls out and stays out, teeth-suck "no") 4s | 2b0fad9c-eabf-4b21-ab0e-bf46adaf1f69 | clips/N3c_yarn_roll_v3.mp4 |
+| N4a v3 X cut only, viral movement, box cutter, mailer stays closed 5s | c78b4245-6916-4dd4-8f75-c9c104a2cb7e | clips/N4a_mailer_xcut_v3.mp4 |
+User approved all other v2 clips (N2a, N2b, N3d, N4b).
+Results v3 (Awaiting your review):
+- N3c v3: same room and outfit, emerald-green yarn; the ball drops, rolls out across the rug and stays out. Check the audio for the teeth-suck "no".
+- N4a v3: top person (bare arms, bangle) cuts the first diagonal, bottom person (burgundy sleeves) cuts the second; clean X, mailer stays closed. Ends on the X, ready to cut into N4b.
