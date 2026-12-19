@@ -408,3 +408,9 @@ Total 90 cr (balance 2,779.62).
 | N4a | clips/N4a_mailer_xcut_v1.mp4 | Awaiting your review: puffy logo mailer, diagonal cut top-left → bottom-right, then the X, quick deflate |
 | N4b | clips/N4b_mailer_pullout_v1.mp4 | Awaiting your review: PROBLEM: the pillow comes out as a closed O ring (wrong shape), then turns U-ish. The mailer also looks re-puffed at the start |
 Contact sheet: frames/_concepts_v1_sheet.jpg
+- User notes 2026-12-19, numbered by file name (alphabetical: N1a … N4b, N5a last):
+  - #3 + #4 (N2a, N2b): the Lapcraft sits on the store shelf in its box, not loose → redo both. She pulls a closed Lapcraft box off a shelf of boxes, then shows off the box and walks off with it.
+  - #7 (N3c yarn roll): new outfit + new yarn color → redo.
+  - #8 (N3d box to lap): new outfit → redo. Variety across clips is wanted.
+  - #10 (N4b): the pillow becomes a closed donut, with no U opening → redo.
+  - Redo price: 7.5 + 7.5 + 6 + 7.5 + 7.5 = 36 cr. Waiting on go.
