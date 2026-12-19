@@ -367,3 +367,11 @@ Same approved avatar (0848d81e) in new outfits; product + logo as image refs; Wa
 | 4 | Puffy poly mailer with the logo, X cut, it deflates, pull the pillow out (viral split test); then R2, R3, R4, R6 | 4a puffy mailer X cut + deflate 5s, 4b pull it out 5s | 15 cr |
 | 5 | "Crochet girlies, RUN don't walk": she walks into the front of the same generic craft store, half a second in the aisle, then #2's clips | 5a store entrance 4s | 6 cr |
 Total 90 cr (balance 2,779.62).
+
+### Concepts round v3 (user details 2026-12-19; replaces v2): 77.75 cr. Waiting on user's go.
+- #1: she SAYS "3, 2, 1" (spoken audio, no on-screen countdown), pulls the blanket off, walks around, picks it up and sits down with it. The U is long enough to cover her lap and thighs; legs naturally bent, like sitting on a couch or chair; no clipping. 2 clips, 15 cr.
+- #2: cut to 2 clips (walk + spot + point + shocked + grab / slow show-off + walk off). Generic craft store, yarn aisle, crochet props. 15 cr.
+- #3: box first: white box, green trim, Lapcraft logo, sized for the real pillow (about 30 × 25 × 13 in for a 28.7 × 23.6 × 11.8 in pillow), styled like an electronics-machine retail box (user mentioned a Cameo 4 box). 1 design, 1.25 cr, user approves before the clips. Background: a new living-room angle, consistent across all 4 clips; a normal big tree with ornaments; stockings; crisp crochet props. 4 clips, 25.5 cr.
+- #4: X cut done one cut at a time, each top corner to the opposite bottom corner; the air goes out fast and natural. 2 clips, 15 cr.
+- #5: storefront walk-in, then #2's clips. 1 clip, 6 cr.
+- "CPIs" in the user's messages read as props.
