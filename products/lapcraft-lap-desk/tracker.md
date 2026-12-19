@@ -443,3 +443,14 @@ User approved all other v2 clips (N2a, N2b, N3d, N4b).
 Results v3 (Awaiting your review):
 - N3c v3: same room and outfit, emerald-green yarn; the ball drops, rolls out across the rug and stays out. Check the audio for the teeth-suck "no".
 - N4a v3: top person (bare arms, bangle) cuts the first diagonal, bottom person (burgundy sleeves) cuts the second; clean X, mailer stays closed. Ends on the X, ready to cut into N4b.
+- User approved N3c v3 + N4a v3 (2026-12-19). All concept clips approved.
+
+### Stitched concept videos (2026-12-19, 0 cr) — `final/full4/` (+ `_phone` copies in `final/phone/`), natural sound, no text burned in
+| Video | Cut | Length | Status |
+|---|---|---|---|
+| C1_321_reveal | N1a 0–5, N1b 0–5, R4 0–3, R5 0–3, R6 0–4 | 20s | Awaiting your review |
+| C2_store_aisle | N2a v2 0–5, N2b v2 0–5, R2 v3 0–4, R4 0–3, R6 0–3 | 20s | Awaiting your review |
+| C3_problem_solution | N3a 0–2.5, N3b 0–2.5, N3c v3 0–4, N3d v2 0–5, R4 0–2.5, R5 0–2.5, R6 0–3 | 22s | Awaiting your review |
+| C4_mailer_xcut | N4a v3 0–5, N4b v2 0–5, R2 v3 0–4, R3 v2 0–3, R6 0–3 | 20s | Awaiting your review |
+| C5_run_dont_walk | N5a 0–4, N2a v2 0–5, N2b v2 0–5, R2 v3 0–4, R6 0–3 | 21s | Awaiting your review |
+Contact sheet: frames/_concepts_full4_sheet.jpg. Hook text added by the user in Instagram.
