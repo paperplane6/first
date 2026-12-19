@@ -394,3 +394,17 @@ Total 90 cr (balance 2,779.62).
 | N3d out of box onto lap (5s) | 8c134938-d3d0-44ac-8f9b-fd1f6c6da908 | clips/N3d_box_to_lap_v1.mp4 |
 | N4a puffy mailer X cut + deflate (5s) | 1260f99e-a229-4729-a1d0-07f0e77d5fe7 | clips/N4a_mailer_xcut_v1.mp4 |
 | N4b pull out of mailer (5s) | ddb04b66-2a6a-48bc-9382-9096653a4c54 | clips/N4b_mailer_pullout_v1.mp4 |
+| Clip | File | Status |
+|---|---|---|
+| N1a | clips/N1a_countdown_blanket_v1.mp4 | Awaiting your review: new outfit (blue sweater, gray sweatpants, socks), counts on her fingers, whips the granny-square blanket off. Still to check: whether she clearly says "3, 2, 1" |
+| N1b | clips/N1b_sit_down_v1.mp4 | Awaiting your review: walks around, picks it up, sits; U wraps her waist and covers her thighs, knees bent naturally, no clipping. The room angle differs a bit from N1a (windows vs ladder shelf) |
+| N2a | clips/N2a_aisle_grab_v1.mp4 | Awaiting your review: aisle walk, points, shocked, reaches; camera follows the grab. The pillows on the shelf look a bit boxy at the grab |
+| N2b | clips/N2b_aisle_showoff_v1.mp4 | Awaiting your review: clean U show-off, tucks it under her arm, walks off |
+| N5a | clips/N5a_store_entrance_v1.mp4 | Awaiting your review: parking lot → automatic doors → yarn aisles; a cut-off red sign edge at the top, no readable name |
+| N3a | clips/N3a_clutter_v1.mp4 | Awaiting your review: cluttered couch (yarn, patterns, needles); the cushion search is subtle. Cream sweatshirt + black leggings |
+| N3b | clips/N3b_pain_v1.mp4 | Awaiting your review: rubs her neck, shakes her wrist. Same room and outfit as N3a |
+| N3c | clips/N3c_yarn_roll_v1.mp4 | Awaiting your review: the yarn rolls to the camera nicely, but DIFFERENT outfit (cable-knit + brown leggings) and DIFFERENT room (no mantel/stockings) from N3a/N3b |
+| N3d | clips/N3d_box_to_lap_v1.mp4 | Awaiting your review: approved box, lid off, pulls it out, sits, U on her lap. Room matches N3a/N3b, but outfit = cable-knit + brown leggings (matches N3c, not N3a/N3b) |
+| N4a | clips/N4a_mailer_xcut_v1.mp4 | Awaiting your review: puffy logo mailer, diagonal cut top-left → bottom-right, then the X, quick deflate |
+| N4b | clips/N4b_mailer_pullout_v1.mp4 | Awaiting your review: PROBLEM: the pillow comes out as a closed O ring (wrong shape), then turns U-ish. The mailer also looks re-puffed at the start |
+Contact sheet: frames/_concepts_v1_sheet.jpg
