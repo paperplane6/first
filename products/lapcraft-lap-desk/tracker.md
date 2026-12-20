@@ -476,3 +476,4 @@ Natural sound, no text burned in. Phone copies in `final/phone/`. All end-text: 
 | `final/full5/Lapcraft_X5_mailer_short.mp4` | N4a v3 0–5, N4b v2 0–5, R6 0–4 | 14s | "crochet girlies dream gift 📦" | Awaiting your review |
 | `final/full5/Lapcraft_X6_loop.mp4` | R2 v3 0–4, R6 0–4 | 8s | "crochet girlies, this is your sign 👀" (short loop for replays) | Awaiting your review |
 Dropped a draft that went R1 copper wrap → N4b green mailer (packaging didn't match).
+- Sale 2026-12-20: 1 order, the 2-pack ($179.98 before any add-ons). Needs a GO order for 2 units.
