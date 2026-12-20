@@ -464,3 +464,15 @@ Contact sheet: frames/_concepts_full4_sheet.jpg. Hook text added by the user in 
 - Final hook plan for C1–C5 with post order, CTA "grey" and captions: `final/hooks_final_2026-12-20.md` (0 credits). Status: awaiting your review.
 - User 2026-12-20: drop the "comment grey" CTA; every video ends on "link in bio" now that the website is live. Updated the hook plan.
 - User picked the end text "get yours 🧶 link in bio" for all videos (2026-12-20).
+
+## Remix round 2026-12-20 (0 credits, approved clips only) — user posted only 1 video on 12-19
+Natural sound, no text burned in. Phone copies in `final/phone/`. All end-text: "get yours 🧶 link in bio".
+| Video | Cut | Length | Hook | Status |
+|---|---|---|---|---|
+| `final/full5/Lapcraft_X1_wrap_short.mp4` | R1 0–5, R4 0–3, R5 0–3, R6 0–4 | 15s | "Do NOT let a crochet girlie see this.... 👀👀👀👀" (short cut of the winner) | Awaiting your review |
+| `final/full5/Lapcraft_X2_pain_fast.mp4` | N3b 0–3, N3c v3 0–3, N3d v2 0–5, R6 0–4 | 15s | "my neck after 3 hours of crocheting…" → "…not anymore 🩶" | Awaiting your review |
+| `final/full5/Lapcraft_X3_pockets_first.mp4` | R4 0–3, R5 0–3, R2 v3 0–4, R6 0–4 | 14s | "the pockets on this 😭 crochet girlies…" | Awaiting your review |
+| `final/full5/Lapcraft_X4_aisle_to_couch.mp4` | N2b v2 0–4, N3d v2 0–5, R4 0–3, R6 0–4 | 16s | "POV: you only went in for more yarn 😭" | Awaiting your review |
+| `final/full5/Lapcraft_X5_mailer_short.mp4` | N4a v3 0–5, N4b v2 0–5, R6 0–4 | 14s | "crochet girlies dream gift 📦" | Awaiting your review |
+| `final/full5/Lapcraft_X6_loop.mp4` | R2 v3 0–4, R6 0–4 | 8s | "crochet girlies, this is your sign 👀" (short loop for replays) | Awaiting your review |
+Dropped a draft that went R1 copper wrap → N4b green mailer (packaging didn't match).
