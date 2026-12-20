@@ -462,3 +462,4 @@ Contact sheet: frames/_concepts_full4_sheet.jpg. Hook text added by the user in 
 
 ## Final hooks 2026-12-20
 - Final hook plan for C1–C5 with post order, CTA "grey" and captions: `final/hooks_final_2026-12-20.md` (0 credits). Status: awaiting your review.
+- User 2026-12-20: drop the "comment grey" CTA; every video ends on "link in bio" now that the website is live. Updated the hook plan.
