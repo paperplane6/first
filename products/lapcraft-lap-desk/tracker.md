@@ -459,3 +459,6 @@ Contact sheet: frames/_concepts_full4_sheet.jpg. Hook text added by the user in 
 - User: one video passed 1K on TikTok and another hit 5.8K on IG/FB (share links; I couldn't open Instagram from here, so which videos isn't confirmed).
 - Wrote text hooks for C1–C5 plus repeat-what-works picks in `final/hooks_2026-12-19.md` (0 credits). Status: awaiting your review.
 - User uploaded one of the two performing videos (2026-12-19): it's the realistic copper-wrap rebuild (REAL_FULL structure). Hook text on screen the whole time: "Do NOT let a crochet girlie see this.... 👀👀👀👀"; CTA in the last ~4s: "Comment "grey" if you'd like to have this". Flow: X-cut copper wrap → unbox → holds it up on couch → yarn and tumbler in pockets → crocheting by the fireplace. Which platform/view count it is: not yet confirmed.
+
+## Final hooks 2026-12-20
+- Final hook plan for C1–C5 with post order, CTA "grey" and captions: `final/hooks_final_2026-12-20.md` (0 credits). Status: awaiting your review.
