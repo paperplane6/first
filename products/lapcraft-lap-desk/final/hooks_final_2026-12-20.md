@@ -1,6 +1,6 @@
 # Final text hooks for C1–C5 (2026-12-20)
-Based on the winner the user uploaded (realistic copper wrap): hook on screen the WHOLE video, eyes emoji, CTA "link in bio" in the last ~3s.
-CTA on all (last ~3s): "link in bio 🩶" (user 2026-12-20: replaces the comment ask; store is live)
+Based on the winner the user uploaded (realistic copper wrap): hook on screen the WHOLE video, eyes emoji, CTA "get yours 🧶 link in bio" in the last ~3s.
+CTA on all (last ~3s): "get yours 🧶 link in bio" (user pick 2026-12-20; replaces the comment ask)
 Caption on all: "[hook line] 🧶 shop Lapcraft at the link in bio"
 
 | Post order | Video | Main hook (0s → CTA) | Backup hook |
