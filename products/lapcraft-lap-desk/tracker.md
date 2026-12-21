@@ -499,3 +499,4 @@ Wan 3.0 720p 9:16, thinking + audio. Refs: blue = uploaded N1b still ff9f6e30; m
 Note: clip 3 (Q2a mom lap) still has the gray PJs, so it won't match these back to back.
 - User: Q2c v2 legs still bent and PJs slightly off from Q2b v2. Redo (6 cr) with Q2b v2's last frame as start_image (media 6720e90c; start_image can't be combined with image_references on Wan 3.0):
 | Q2c v3 mom crochets, continues from Q2b v2 (4s) | d789972d-1ee0-4094-a19f-8a758061f732 | clips/Q2c_mom_crochet_v3.mp4 | Same PJs, legs straight the whole clip, phone in pocket, steady hook | Awaiting your review |
+- **APPROVED by user 2026-12-21: Q2c v3** (mom crochet). Q2b v2 (phone) was not flagged in the user's review; Q1a, Q1b, Q2a, Q3b, Q3c not flagged earlier either.
