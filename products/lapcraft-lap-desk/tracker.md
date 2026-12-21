@@ -480,3 +480,16 @@ Dropped a draft that went R1 copper wrap → N4b green mailer (packaging didn't 
 - 2026-12-21 (user report): 2 sales so far today. Another video hit 10K views. All 3 videos posted 2026-12-20 did well; the first two are heading to 10K. Which videos/hooks: not yet confirmed. User goals: a 100K+ video in the next batch, $1K days, then $2K/week minimum.
 - Posted 2026-12-20 (user's own CapCut edits from the concept clips): 3-2-1 reveal and the X cut both passed 6K views (best); pull-off-shelf (aisle) was posted last. Read: anticipation/reveal openers win (countdown, cut-open), same as the copper-wrap viral.
 - 2026-12-21: sent avatar pick sheet (frames/_avatar_pick_sheet.jpg) for the blue-outfit couch clips + avatar lap/pocket/crochet round (~103.5 cr quoted, awaiting go).
+
+## Q round 2026-12-21 (user go: blue outfit girl + middle-aged lady + one of grandma/curly → curly picked; mid-frame, top 20% clear, crochet hook only) — 51 cr
+Wan 3.0 720p 9:16, thinking + audio. Refs: blue = uploaded N1b still ff9f6e30; mom = M1 v2 5be6571f; curly = M3 v2 6854ab61; product S1 dbd95141. Sheet: `frames/_Q_round_sheet.jpg`.
+| Clip | Job | File | Notes | Status |
+|---|---|---|---|---|
+| Q1a blue wraps it around her (5s) | e5d52d06-f87a-4713-aded-a73a13049e5b | clips/Q1a_blue_wrap_v1.mp4 | Mid-frame, tree behind, U settles around her waist, keeps shape | Awaiting your review |
+| Q1b blue bottle in pocket (4s) | ed357ab4-3970-4d02-85a5-4620b10df52b | clips/Q1b_blue_bottle_v1.mp4 | Bottle goes in clean; camera pushes in close at ~2s and crops her face | Awaiting your review |
+| Q2a mom sets it on her lap in bed (4s) | 49e0f6c4-e5e7-4e1e-b2b0-06b667c0e302 | clips/Q2a_mom_lap_v1.mp4 | Clean, wraps her waist | Awaiting your review |
+| Q2b mom phone in pocket (4s) | f1f86531-fded-4218-b0cb-cc0802579a3c | clips/Q2b_mom_phone_v1.mp4 | Phone in pocket, then picks up hook; camera drifts closer then back | Awaiting your review |
+| Q2c mom crochets (4s) | 2ff56977-527a-4f0b-8fbf-abfccf561232 | clips/Q2c_mom_crochet_v1.mp4 | Single hook (checked); a bottle shows in the pocket instead of the phone | Awaiting your review |
+| Q3a curly walks in, sits, lap (5s) | 92c6139f-8d88-4eb0-945d-f15fb6056431 | clips/Q3a_curly_sit_v1.mp4 | Sits first, then places it; clean | Awaiting your review |
+| Q3b curly bottle + yarn (4s) | 014282f4-2c27-447b-abae-5e0be75502c9 | clips/Q3b_curly_bottle_v1.mp4 | Chest-to-knee framing as prompted; bottle in pocket, yarn on top | Awaiting your review |
+| Q3c curly crochets (4s) | 5dd935d5-6666-40ab-8c51-c0a478276cff | clips/Q3c_curly_crochet_v1.mp4 | Single hook (checked), mustard yarn | Awaiting your review |
