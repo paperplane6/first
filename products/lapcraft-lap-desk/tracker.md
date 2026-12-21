@@ -493,3 +493,7 @@ Wan 3.0 720p 9:16, thinking + audio. Refs: blue = uploaded N1b still ff9f6e30; m
 | Q3a curly walks in, sits, lap (5s) | 92c6139f-8d88-4eb0-945d-f15fb6056431 | clips/Q3a_curly_sit_v1.mp4 | Sits first, then places it; clean | Awaiting your review |
 | Q3b curly bottle + yarn (4s) | 014282f4-2c27-447b-abae-5e0be75502c9 | clips/Q3b_curly_bottle_v1.mp4 | Chest-to-knee framing as prompted; bottle in pocket, yarn on top | Awaiting your review |
 | Q3c curly crochets (4s) | 5dd935d5-6666-40ab-8c51-c0a478276cff | clips/Q3c_curly_crochet_v1.mp4 | Single hook (checked), mustard yarn | Awaiting your review |
+- User review 2026-12-21 (numbered by sheet order): clips 1–3, 7, 8 not flagged; 4–6 bad. Mom in bed: legs must lie straight and flat on top of the bed (not sinking in), new PJ color. Clip 6 (Q3a curly sit) not needed. Redo 4 and 5 only (12 cr):
+| Q2b v2 mom phone in pocket, sage green PJs, legs flat (4s) | 00f7977e-ec3f-469e-94ae-8747637e3b3c | clips/Q2b_mom_phone_v2.mp4 | Phone into the pocket, then hook; legs straight on the comforter | Awaiting your review |
+| Q2c v2 mom crochets, sage PJs, phone stays in pocket (4s) | 6bc5e01f-2db3-4dd9-b5fa-ebda89f4e8d6 | clips/Q2c_mom_crochet_v2.mp4 | Single hook, legs straight toward camera, matches v2 phone clip | Awaiting your review |
+Note: clip 3 (Q2a mom lap) still has the gray PJs, so it won't match these back to back.
