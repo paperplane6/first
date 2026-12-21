@@ -479,3 +479,4 @@ Dropped a draft that went R1 copper wrap → N4b green mailer (packaging didn't 
 - Sale 2026-12-20: 1 order, the 2-pack ($179.98 before any add-ons). Needs a GO order for 2 units.
 - 2026-12-21 (user report): 2 sales so far today. Another video hit 10K views. All 3 videos posted 2026-12-20 did well; the first two are heading to 10K. Which videos/hooks: not yet confirmed. User goals: a 100K+ video in the next batch, $1K days, then $2K/week minimum.
 - Posted 2026-12-20 (user's own CapCut edits from the concept clips): 3-2-1 reveal and the X cut both passed 6K views (best); pull-off-shelf (aisle) was posted last. Read: anticipation/reveal openers win (countdown, cut-open), same as the copper-wrap viral.
+- 2026-12-21: sent avatar pick sheet (frames/_avatar_pick_sheet.jpg) for the blue-outfit couch clips + avatar lap/pocket/crochet round (~103.5 cr quoted, awaiting go).
