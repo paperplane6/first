@@ -497,3 +497,5 @@ Wan 3.0 720p 9:16, thinking + audio. Refs: blue = uploaded N1b still ff9f6e30; m
 | Q2b v2 mom phone in pocket, sage green PJs, legs flat (4s) | 00f7977e-ec3f-469e-94ae-8747637e3b3c | clips/Q2b_mom_phone_v2.mp4 | Phone into the pocket, then hook; legs straight on the comforter | Awaiting your review |
 | Q2c v2 mom crochets, sage PJs, phone stays in pocket (4s) | 6bc5e01f-2db3-4dd9-b5fa-ebda89f4e8d6 | clips/Q2c_mom_crochet_v2.mp4 | Single hook, legs straight toward camera, matches v2 phone clip | Awaiting your review |
 Note: clip 3 (Q2a mom lap) still has the gray PJs, so it won't match these back to back.
+- User: Q2c v2 legs still bent and PJs slightly off from Q2b v2. Redo (6 cr) with Q2b v2's last frame as start_image (media 6720e90c; start_image can't be combined with image_references on Wan 3.0):
+| Q2c v3 mom crochets, continues from Q2b v2 (4s) | d789972d-1ee0-4094-a19f-8a758061f732 | clips/Q2c_mom_crochet_v3.mp4 | Same PJs, legs straight the whole clip, phone in pocket, steady hook | Awaiting your review |
