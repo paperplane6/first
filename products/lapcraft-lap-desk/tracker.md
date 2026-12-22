@@ -501,3 +501,4 @@ Note: clip 3 (Q2a mom lap) still has the gray PJs, so it won't match these back 
 | Q2c v3 mom crochets, continues from Q2b v2 (4s) | d789972d-1ee0-4094-a19f-8a758061f732 | clips/Q2c_mom_crochet_v3.mp4 | Same PJs, legs straight the whole clip, phone in pocket, steady hook | Awaiting your review |
 - **APPROVED by user 2026-12-21: Q2c v3** (mom crochet). Q2b v2 (phone) was not flagged in the user's review; Q1a, Q1b, Q2a, Q3b, Q3c not flagged earlier either.
 - **APPROVED by user 2026-12-21: Q1a, Q1b, Q2a, Q2b v2, Q3b, Q3c** (all remaining Q-round clips). Q3a not needed. Replaced/rejected: Q2b v1, Q2c v1, Q2c v2.
+- 2026-12-22: user's own analysis of IG/FB winners → 5 videos to make (mailer X cut, copper open, 3..2..1, viral remake, 'crocheters are so hard to gift'). Clip-by-clip edit plan in final/edit_plan_2026-12-22.md (0 cr). Status: awaiting your review.
