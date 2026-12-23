@@ -84,3 +84,4 @@ W5d superman normal (forearms already in notches, normal-pace rocking; 6 cr): 96
 W5d result (awaiting your review): forearms across the notches from the start, easy steady rocking, rocker stays in place; black leggings; treadmill room ✓.
 User 2026-12-23: face-down (W4g) needs redo, feet already in the notches, rock side to side. W5g job b560d080-855b-4bc2-bf80-b64932bc2cda (6 cr).
 W5g result (awaiting your review): face-down from frame 1, feet on the rocker's notches, rocking side to side; camera ended up in front of her (head toward camera) rather than behind; knees bent.
+User 2026-12-23: face-down should be a FOREARM PLANK (up on forearms, body straight), feet in the notches, rocking. W6g job 2449b77b-6e25-473f-b14e-b20a9535b645 (6 cr).
