@@ -32,3 +32,14 @@ Draft: final/Arcwell_W1_home_workout_draft.mp4 (all 5 full length).
 User notes on W1: socks not shoes; mat must unroll fully; separate setup clips for placing arms and placing ankles; one consistent home gym (dumbbells, walking pad, stationary bike); missing the face-down ankles-on-bar clip.
 Same room text block in every prompt. Refs: avatar 6720e90c, product job e0ef4d99.
 W2a walk in 87b5875b-59a7-4120-a33c-10be22428668 · W2b bag out eedb6244-4247-437c-874d-425a58e5ae01 · W2c arms setup 4f5c4bda-5536-435c-a740-bf2712c7ded1 · W2d superman slow ca04721c-7bad-4205-b268-d8538b1a060b · W2e legs setup f8cb3a28-c70f-4d52-a91f-b4722aa03492 · W2f back fast dd8e6f9a-7dc6-45ff-b372-e2b64e0743b1 · W2g face-down slow 63385763-2d15-4119-b1a5-badc2972277f
+### W2 results (awaiting your review) — my notes
+| Clip | My notes |
+|---|---|
+| W2a walk in | Socks ✓, walks in with duffel + mat, mat unrolls fully flat ✓. Room: dumbbells, walking pad, bike ✓ |
+| W2b bag out | Kneels, pulls Arcwell from the bag, sets it down ✓ |
+| W2c arms setup | Lies down, reaches forward and grips the bar (hands on the bar more than forearms in the notches) |
+| W2d superman slow | Rocks side to side with hands on the bar; room has a full treadmill + plant shelf instead of the walking pad (small drift) |
+| W2e legs setup | Lies on her back and lifts legs, but they hover above the bar mid-clip rather than settling on it; full treadmill in back |
+| W2f back fast | On her back, ankles on the bar, rocking ✓ |
+| W2g face-down slow | Face-down on folded arms ✓, ankles resting on the rocker ✓, knees slightly bent |
+Draft: final/Arcwell_W2_home_gym_draft.mp4
