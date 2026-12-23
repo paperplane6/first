@@ -79,3 +79,5 @@ W4e legs setup 6f3e50a9-6505-4118-9e47-a151b133e4a7 · W4f back fast f041f482-3a
 | W4f back fast | Ankles on the rocker, fast rocking, half-ring shape holds ✓ |
 | W4g face-down pro | Half-ring shape holds (no full circle) ✓; ankles at the notches; knees bent more than straight; moderate rocking |
 Draft: final/Arcwell_W4_home_gym_draft.mp4 = W2a + W3b + W3c + W4d + W4e + W4f + W4g
+**User 2026-12-23: W4d, W4e, W4f, W4g APPROVED** (all 4).
+W5d superman normal (forearms already in notches, normal-pace rocking; 6 cr): 963b608a-046d-48e4-9d04-a18e1ada9e8b
