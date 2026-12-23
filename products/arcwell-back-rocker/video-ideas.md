@@ -47,3 +47,13 @@ Draft: final/Arcwell_W2_home_gym_draft.mp4
 ## W3 tighten-up (user 2026-12-23; 33 cr) — redo clips 3–7
 User notes: treadmill (not walking pad) in every clip; arms and legs must go INTO the two notches when placed; in the rocking clips arms/legs must stay in the notches so the rocking reads right. Clips 1–2 (W2a, W2b) kept.
 W3c arms setup c66cac4b-ecdc-4a65-a203-bc9a4b5e09b3 · W3d superman slow d45d945c-b392-4adb-a163-46bfbae47b2e · W3e legs setup 9ca0461b-b1fe-4dfe-8f49-e749c84c182f · W3f back fast 859a1b2c-08f5-4451-9978-2b813d2b0e50 · W3g face-down slow 6b74c209-b1fd-40f9-a367-f39d90556b2c
+
+## W3 tighten-up (user 2026-12-23; 33 cr) — redo clips 3–7 (submitted before the user's next notes)
+Treadmill only; arms/ankles into the two notches and kept there while rocking.
+W3c arms setup c66cac4b-ecdc-4a65-a203-bc9a4b5e09b3 · W3d superman slow d45d945c-b392-4adb-a163-46bfbae47b2e · W3e legs setup 9ca0461b-b1fe-4dfe-8f49-e749c84c182f · W3f back fast 859a1b2c-08f5-4451-9978-2b813d2b0e50 · W3g face-down slow 6b74c209-b1fd-40f9-a367-f39d90556b2c
+
+### User notes on W2 (2026-12-23, check W3 against these)
+- Clip 2: redo, only the pulling-out-of-the-bag part; product lost its shape / looked flat. → W3b submitted (7.5 cr): cdff7406-77de-46e5-9c78-c85557e334b0
+- Clip 3: FOREARMS in the notches (superman), not hands. Rocker must stay in place and only rock side to side, never slide left/right.
+- Legs setup: legs start beside/outside the rocker (not inside the ring), go straight up, then down into the notches.
+- Clip 7 (face-down): good except feet placement: ankles must sit IN the notches, not under them.
