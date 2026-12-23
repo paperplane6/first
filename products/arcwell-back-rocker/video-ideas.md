@@ -43,3 +43,7 @@ W2a walk in 87b5875b-59a7-4120-a33c-10be22428668 · W2b bag out eedb6244-4247-43
 | W2f back fast | On her back, ankles on the bar, rocking ✓ |
 | W2g face-down slow | Face-down on folded arms ✓, ankles resting on the rocker ✓, knees slightly bent |
 Draft: final/Arcwell_W2_home_gym_draft.mp4
+
+## W3 tighten-up (user 2026-12-23; 33 cr) — redo clips 3–7
+User notes: treadmill (not walking pad) in every clip; arms and legs must go INTO the two notches when placed; in the rocking clips arms/legs must stay in the notches so the rocking reads right. Clips 1–2 (W2a, W2b) kept.
+W3c arms setup c66cac4b-ecdc-4a65-a203-bc9a4b5e09b3 · W3d superman slow d45d945c-b392-4adb-a163-46bfbae47b2e · W3e legs setup 9ca0461b-b1fe-4dfe-8f49-e749c84c182f · W3f back fast 859a1b2c-08f5-4451-9978-2b813d2b0e50 · W3g face-down slow 6b74c209-b1fd-40f9-a367-f39d90556b2c
