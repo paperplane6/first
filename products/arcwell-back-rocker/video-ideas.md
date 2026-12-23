@@ -85,3 +85,4 @@ W5d result (awaiting your review): forearms across the notches from the start, e
 User 2026-12-23: face-down (W4g) needs redo, feet already in the notches, rock side to side. W5g job b560d080-855b-4bc2-bf80-b64932bc2cda (6 cr).
 W5g result (awaiting your review): face-down from frame 1, feet on the rocker's notches, rocking side to side; camera ended up in front of her (head toward camera) rather than behind; knees bent.
 User 2026-12-23: face-down should be a FOREARM PLANK (up on forearms, body straight), feet in the notches, rocking. W6g job 2449b77b-6e25-473f-b14e-b20a9535b645 (6 cr).
+W6g result (awaiting your review): forearm plank from frame 1, body straight, feet up on the rocker's bar/notches, half-ring shape holds; rocking is small.
