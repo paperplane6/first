@@ -67,3 +67,7 @@ W3c arms setup c66cac4b-ecdc-4a65-a203-bc9a4b5e09b3 · W3d superman slow d45d945
 | W3f back fast | On her back, ankles on the bar, rocking ✓ |
 | W3g face-down slow | Face-down on folded arms, ankles up on the rocker; hard to confirm "in the notches" at this distance |
 Draft: final/Arcwell_W3_home_gym_draft.mp4 = W2a + W3b–W3g. Also hook variations for Lapcraft "The gift every crochet girlie wants this year" given in chat.
+
+## W4 fixes (user 2026-12-23, confirmed numbering = order files were sent; 25.5 cr)
+User: legs-setup outfit changed (must be black leggings); back-fast legs not in notches + product breaking apart; face-down product became a full circle, feet must be in notches, bigger pro rocking; NEW superman with bigger smooth pro rocking.
+W4e legs setup 6f3e50a9-6505-4118-9e47-a151b133e4a7 · W4f back fast f041f482-3afb-4b72-a6e1-909e541ad66c · W4g face-down pro 90296fd1-4f0f-4f07-a94e-c2bcd01ed19a · W4d superman pro 1738ceda-ad7f-46c6-bfe3-1ff164521eeb
