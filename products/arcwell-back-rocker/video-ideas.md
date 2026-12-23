@@ -18,3 +18,12 @@ Total 33 cr.
 
 ### W1 jobs (go 2026-12-23, 33 cr) — refs: avatar 6720e90c, product job e0ef4d99
 W1a 00a740da-e487-4232-9b84-bb055183f375 · W1b 60d55032-6d0a-459d-b16c-98dc09dbdb86 · W1c 66914b30-4c08-4b84-9d8a-df9f1be582b3 · W1d 21fbe2b6-1ed6-4892-9286-504cdc4d7430 · W1e 3b7a82bc-005b-48ac-a4ba-fbcb6f511850
+### W1 results (awaiting your review) — my notes
+| Clip | File | My notes |
+|---|---|---|
+| W1a | clips/W1a_walk_in_v1.mp4 | Walks in with duffel + mat, unrolls it. Home gym room. Looks real. |
+| W1b | clips/W1b_bag_out_v1.mp4 | Pulls the Arcwell out of the bag, sets it on the mat. Shape matches. |
+| W1c | clips/W1c_superman_slow_v1.mp4 | Superman with hands on the bar (palms, not forearms in the notches); slow rock. Room drifted to bedroom-ish (lamp, dresser). |
+| W1d | clips/W1d_back_fast_v1.mp4 | On her back, heels on the bar, fast rock. Room drifted (lamp). |
+| W1e | clips/W1e_facedown_slow_v1.mp4 | Head down on folded arms, feet on the bar, but soles face the camera so it reads more like on her back/side; rocking is minimal. Room is a bedroom (nightstand). |
+Draft: final/Arcwell_W1_home_workout_draft.mp4 (all 5 full length).
