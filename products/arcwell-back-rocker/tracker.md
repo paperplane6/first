@@ -6,7 +6,7 @@
 - Exactly how it's used: a big half-ring rocker with a straight grip bar across the open side. (1) Lie on your stomach, hold the bar with both hands, rock side to side. (2) Lie on your back, feet/ankles on the bar, legs up, rock side to side. (3) Sitting/kneeling, hands on the bar. (From competitor reel; confirm with supplier photos.)
 - Supplier photos (uploaded → media IDs below):
 - Price point / margin: GO quote 2026-12-23: unit $10.03 + shipping/VAT $27.20 = **$37.23 final cost**, US, OMGO normal shipping 6–12 working days, tracking, tax incl. (`supplier/quote_2026-12-23.png`). Retail price not set yet (suggested $79.99 → ~$40 profit after fees).
-- Brand: **Arcwell** (user pick 2026-12-23). Store: **new store** (user pick). Logo v1 job 0d593048-c1cf-435f-b09b-e67fa2989e4c → `brand/` — awaiting your review. Bios in `brand/brand.md`.
+- Brand: **Arcwell** (user pick 2026-12-23). Store: **new store** (user pick). Logo v1 job 0d593048-c1cf-435f-b09b-e67fa2989e4c → `brand/` — **logo APPROVED by user 2026-12-23** (white version `logo_v1_white.png`; transparent + profile variants are the same art). Bios in `brand/brand.md`.
 - Wording rule: no medical claims (no "fixes posture/cures pain/doctor recommended"); describe what it does.
 
 ## ICPs & avatars
@@ -25,7 +25,7 @@
 | File | Media ID | Description |
 |---|---|---|
 | reference/product_crop_from_comp.png | 888bbfdc-e638-4ff5-a1fb-5b29ae86aac7 | Product-only crop from competitor reel (no logo/text), used as shape reference (user's call) |
-| supplier/product_only_v1.png | job e0ef4d99-2c95-41f1-bf97-87bf1b51b303 | Clean product-only image, white bg (GPT Image 2.6 medium) — awaiting your review |
+| supplier/product_only_v1.png | job e0ef4d99-2c95-41f1-bf97-87bf1b51b303 | Clean product-only image, white bg (GPT Image 2.6 medium) — **APPROVED by user 2026-12-23** (base truth for all frames) |
 
 ## Approved frames / clips
 | Concept | Shot | Job ID | Notes |
