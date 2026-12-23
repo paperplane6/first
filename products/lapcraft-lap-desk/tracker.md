@@ -530,3 +530,5 @@ Recreate #1 results (sheet `frames/_K_round_sheet.jpg`; draft cut `final/full7/L
 | K3 v2 | clips/K3_tools_out_v2.mp4 | Reaches into the pocket while crocheting, but grabs the phone and it morphs into scissors (~2.8s): glitch | Awaiting your review |
 | K4 v2 | clips/K4_hands_crochet_v2.mp4 | Exactly two hands, single hook, steady | Awaiting your review |
 | K1 v2 | (still rendering, 46bead59) | | |
+| K1 v2 | clips/K1_carry_v2.mp4 | Empty top, yarn + hook in the side pocket ✓; camera follows her in (handheld walk-along, no spin); she kneels onto the bed | Awaiting your review |
+Draft v2 cut: `final/full7/Lapcraft_K_sorry_i_have_plans_v2.mp4` = K1 v2 + K2 v2 from 1.0s + K3 v2 0–2.6s (cut before the phone→scissors glitch) + K4 v2. Note: K2 v2 shows her project on top while K1 v2 has an empty top.
