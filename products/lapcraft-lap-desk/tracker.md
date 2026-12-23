@@ -517,3 +517,10 @@ Our version (older bed lady, sage PJs; structure only, none of their branding): 
 ## Competitor recreate #2: "Don't show THIS to a Book Lover… 😍📖" (reading-pillow brand, 18.4s incl. ~4s IG outro) — user upload 2026-12-23
 Ref: `reference/comp_book_lover/`. Their shots: before — reading in bed propped on a stack of flat pillows (0–3.5s) → after — same spot with the support pillow, she settles in (3.5–4.5s) → close-up: phone into the side pocket, hand pats the arm (4.5–7s) → relaxed reading (7–9s) → wide bedroom shot reading (9–10s) → second person, wide, in bed (10–12s). Hook on screen the whole time.
 Our version (older lady, sage PJs, same bedroom; hook "Don't show THIS to a crochet lover… 😍🧶"): B1 before: hunched crocheting against a stack of flat pillows, rubs her neck (4s, 6 cr) → B2 after: same spot, Lapcraft around her waist, she sinks back relieved (4s, 6 cr) → Q2b v2 phone into pocket (reuse, 0 cr) → Q2c v3 crocheting (reuse, 0 cr) → B3 wide from the foot of the bed, crocheting (4s, 6 cr). ~18 cr. Status: plan proposed, awaiting go.
+Recreate #1 results (sheet `frames/_K_round_sheet.jpg`; draft cut `final/full7/Lapcraft_K_sorry_i_have_plans_draft.mp4` = K1 + K2 from 1.5s + K3 + K4, 0 cr):
+| Clip | File | Notes | Status |
+|---|---|---|---|
+| K1 carry | clips/K1_carry_v1.mp4 | Walks in from the doorway, real look. MISSED: project + yarn ride on top; tools not visibly in the side pocket | Awaiting your review |
+| K2 into bed + sigh | clips/K2_bed_sigh_v1.mp4 | Knees bent for the first ~1.5s (trimmed in the draft), then legs straight, happy sigh | Awaiting your review |
+| K3 tools out | clips/K3_tools_out_v1.mp4 | MISSED: never pulls tools from the pocket; project already on top, she starts crocheting | Awaiting your review |
+| K4 hands crochet | clips/K4_hands_crochet_v1.mp4 | Over-the-shoulder close-up, steady, single hook | Awaiting your review |
