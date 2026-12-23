@@ -23,3 +23,18 @@ Audience (user): older people who stay home and have time on their hands. Stretc
 13. You just lie down and rock. That's it. 😳
 14. The easiest 5-minute stretch I've ever done 💜
 15. I didn't think I could still stretch like this 😭
+
+## Round 2 (2026-12-23) — 55–68, at-home, Facebook; home-gym clips
+1. Don't show this to anyone over 55 😳💜
+2. DON'T let your mom see this 😭
+3. Don't show this to a retiree with a home gym 😂
+4. I'm 61 and this is my favorite 5 minutes of the day 💜
+5. Who knew stretching at my age could look like this 😳
+6. Nobody told me stretching could be this easy after 55 😭
+7. If you sit in your recliner all day… you need this 👀
+8. My back after a day of TV and crosswords 📺😅
+9. When the grandkids leave and you finally get 5 minutes to yourself 💜
+10. You just lie down and rock. That's it. 😳
+11. The stretch I do every single morning now ☕💜
+12. 3 ways I use this every day 👇
+Top 3: #1, #4, #12. CTA: "get yours 💜 link in bio". Caption: "Tag someone who needs a stretch break 👇".
