@@ -525,3 +525,8 @@ Recreate #1 results (sheet `frames/_K_round_sheet.jpg`; draft cut `final/full7/L
 | K3 tools out | clips/K3_tools_out_v1.mp4 | MISSED: never pulls tools from the pocket; project already on top, she starts crocheting | Awaiting your review |
 | K4 hands crochet | clips/K4_hands_crochet_v1.mp4 | Over-the-shoulder close-up, steady, single hook | Awaiting your review |
 - User 2026-12-23: K4 wrong (too many hands); into bed she must scoot back first; while crocheting she takes something out of the pocket. Redo all 4 (25.5 cr; K1 also redone for the missed tools-in-pocket note): K1 v2 46bead59-e747-4f32-9d3f-70e0acdf8199, K2 v2 2086b137-40fa-4565-b298-aebfa7c53707, K3 v2 (scissors out of pocket, snips yarn) 25f551d3-b2dd-43ca-a093-76ef7b5761b8, K4 v2 (exactly two hands) 42030e50-92f5-4ded-8926-cb4bb0047881.
+- User mid-turn 2026-12-23: "1 n 3" (likely meant only clips 1 and 3); all 4 redos were already submitted and can't be cancelled (K2/K4 redos ≈13.5 cr extra). Results so far:
+| K2 v2 | clips/K2_bed_sigh_v2.mp4 | Sits on the edge, scoots back, legs up straight, leans back. Project sits on top (not empty) | Awaiting your review |
+| K3 v2 | clips/K3_tools_out_v2.mp4 | Reaches into the pocket while crocheting, but grabs the phone and it morphs into scissors (~2.8s): glitch | Awaiting your review |
+| K4 v2 | clips/K4_hands_crochet_v2.mp4 | Exactly two hands, single hook, steady | Awaiting your review |
+| K1 v2 | (still rendering, 46bead59) | | |
