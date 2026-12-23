@@ -57,3 +57,13 @@ W3c arms setup c66cac4b-ecdc-4a65-a203-bc9a4b5e09b3 · W3d superman slow d45d945
 - Clip 3: FOREARMS in the notches (superman), not hands. Rocker must stay in place and only rock side to side, never slide left/right.
 - Legs setup: legs start beside/outside the rocker (not inside the ring), go straight up, then down into the notches.
 - Clip 7 (face-down): good except feet placement: ankles must sit IN the notches, not under them.
+### W3 results (awaiting your review) — my notes
+| Clip | My notes |
+|---|---|
+| W3b bag out | Pulls it out and holds it up; solid 3D shape kept, no warping ✓; treadmill ✓ |
+| W3c arms setup | Lies down and lays forearms across the bar, rocker stays put; then drops her head forward |
+| W3d superman slow | Arms long over the bar, rocker tilts side to side in place |
+| W3e legs setup | Legs start beside the rocker, go straight up, then lower onto it ✓ |
+| W3f back fast | On her back, ankles on the bar, rocking ✓ |
+| W3g face-down slow | Face-down on folded arms, ankles up on the rocker; hard to confirm "in the notches" at this distance |
+Draft: final/Arcwell_W3_home_gym_draft.mp4 = W2a + W3b–W3g. Also hook variations for Lapcraft "The gift every crochet girlie wants this year" given in chat.
