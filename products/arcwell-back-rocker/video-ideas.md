@@ -13,5 +13,5 @@ Avatar: older blonde lady (main avatar), now in gym attire. Room: home workout r
 | W1b | Kneels, unzips bag, pulls Arcwell out, sets it at the front of the mat | 5s | 7.5 |
 | W1c | Superman: on stomach, arms straight out, forearms in the two notches, rocks side to side SLOW | 4s | 6 |
 | W1d | On her back, legs up, calves resting in the notches, rocks side to side FAST | 4s | 6 |
-| W1e | On her stomach, knees bent, feet up in the notches, rocks side to side SLOW | 4s | 6 |
+| W1e | (user fix 2026-12-23, ref: green-outfit clip at ~95s, `reference/comp_scroll_2/clip5_ref_facedown.jpg`) Face-down on her stomach, legs straight out behind her, the fronts of both ankles resting ON TOP of the grip bar of the upright rocker, feet draped over the far side (feet NOT in the notches); she sways her legs and the rocker rolls side to side on its curve, SLOW | 4s | 6 |
 Total 33 cr.
