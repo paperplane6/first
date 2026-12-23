@@ -2,8 +2,8 @@
 
 | # | Audience | Who | Why they buy | Hook angle | Avatar / setting | Watch out |
 |---|---|---|---|---|---|---|
-| 1 | **Older adults (50–70)** — START HERE | Mostly women, stiff mornings, sit a lot, buy for themselves + get it as a gift from adult kids | Easy, no gym, done in bed in 5 min | "POV: your mom's back gets a Christmas gift 🎁", "the 5-min back stretch I do every morning at 58" | Older blonde bed lady, bedroom or living-room floor, comfy clothes | Keep it gentle and easy-looking; no pain claims |
-| 3 | **Fitness people (20–40)** | Gym-goers, yoga/pilates girls, runners | Recovery / mobility routine add-on | "my post-leg-day recovery routine", "mobility tool I use every night" | Fit girl in athleisure, home gym or bedroom | Competes with foam rollers/massage guns → show it as easier + cozier |
+| 1 | **Older adults (50–70)** — START HERE | Mostly women, stiff mornings, sit a lot, buy for themselves | Easy, no gym, a 5-min stretch at home, any time | "the 5-min back stretch I do every morning at 58" | Older blonde bed lady, bedroom or living-room floor, comfy clothes | Keep it gentle and easy-looking; no pain claims |
+| 3 | **Fitness people (20–40)** | Gym-goers, yoga/pilates girls, runners | Recovery / mobility routine add-on | "my post-leg-day recovery routine", "the stretch I do after every workout" | Fit girl in athleisure, home gym or bedroom | Competes with foam rollers/massage guns → show it as easier + cozier |
 | 4 | **Old injuries / desk workers** | People with old sports/back injuries, 9–5 desk sitters | Want gentle daily movement | "if you sit at a desk all day…", "stretching after 8 hrs at a desk" | Office worker after work | **Highest risk**: no "heals/fixes injury" claims; add "check with your doctor if you have an injury" on the page |
 
 ## Recommendation
