@@ -27,3 +27,8 @@ W1a 00a740da-e487-4232-9b84-bb055183f375 · W1b 60d55032-6d0a-459d-b16c-98dc09db
 | W1d | clips/W1d_back_fast_v1.mp4 | On her back, heels on the bar, fast rock. Room drifted (lamp). |
 | W1e | clips/W1e_facedown_slow_v1.mp4 | Head down on folded arms, feet on the bar, but soles face the camera so it reads more like on her back/side; rocking is minimal. Room is a bedroom (nightstand). |
 Draft: final/Arcwell_W1_home_workout_draft.mp4 (all 5 full length).
+
+## W2 round (user notes 2026-12-23; go 48 cr; NO start frames per user, straight to clips)
+User notes on W1: socks not shoes; mat must unroll fully; separate setup clips for placing arms and placing ankles; one consistent home gym (dumbbells, walking pad, stationary bike); missing the face-down ankles-on-bar clip.
+Same room text block in every prompt. Refs: avatar 6720e90c, product job e0ef4d99.
+W2a walk in 87b5875b-59a7-4120-a33c-10be22428668 · W2b bag out eedb6244-4247-437c-874d-425a58e5ae01 · W2c arms setup 4f5c4bda-5536-435c-a740-bf2712c7ded1 · W2d superman slow ca04721c-7bad-4205-b268-d8538b1a060b · W2e legs setup f8cb3a28-c70f-4d52-a91f-b4722aa03492 · W2f back fast dd8e6f9a-7dc6-45ff-b372-e2b64e0743b1 · W2g face-down slow 63385763-2d15-4119-b1a5-badc2972277f
