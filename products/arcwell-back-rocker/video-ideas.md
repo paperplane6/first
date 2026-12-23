@@ -82,3 +82,4 @@ Draft: final/Arcwell_W4_home_gym_draft.mp4 = W2a + W3b + W3c + W4d + W4e + W4f +
 **User 2026-12-23: W4d, W4e, W4f, W4g APPROVED** (all 4).
 W5d superman normal (forearms already in notches, normal-pace rocking; 6 cr): 963b608a-046d-48e4-9d04-a18e1ada9e8b
 W5d result (awaiting your review): forearms across the notches from the start, easy steady rocking, rocker stays in place; black leggings; treadmill room ✓.
+User 2026-12-23: face-down (W4g) needs redo, feet already in the notches, rock side to side. W5g job b560d080-855b-4bc2-bf80-b64932bc2cda (6 cr).
