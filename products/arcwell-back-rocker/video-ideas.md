@@ -12,6 +12,9 @@ Avatar: older blonde lady (main avatar), now in gym attire. Room: home workout r
 | W1a | Walks in, gym bag on shoulder + rolled yoga mat under arm, drops mat and unrolls it | 5s | 7.5 |
 | W1b | Kneels, unzips bag, pulls Arcwell out, sets it at the front of the mat | 5s | 7.5 |
 | W1c | Superman: on stomach, arms straight out, forearms in the two notches, rocks side to side SLOW | 4s | 6 |
-| W1d | On her back, legs up, calves resting in the notches, rocks side to side FAST | 4s | 6 |
+| W1d | (user fix: like top-left frame of clip5 ref) On her back, legs straight, backs of heels/ankles resting on top of the grip bar, feet over the far side, rocks side to side FAST | 4s | 6 |
 | W1e | (user fix 2026-12-23, ref: green-outfit clip at ~95s, `reference/comp_scroll_2/clip5_ref_facedown.jpg`) Face-down on her stomach, legs straight out behind her, the fronts of both ankles resting ON TOP of the grip bar of the upright rocker, feet draped over the far side (feet NOT in the notches); she sways her legs and the rocker rolls side to side on its curve, SLOW | 4s | 6 |
 Total 33 cr.
+
+### W1 jobs (go 2026-12-23, 33 cr) — refs: avatar 6720e90c, product job e0ef4d99
+W1a 00a740da-e487-4232-9b84-bb055183f375 · W1b 60d55032-6d0a-459d-b16c-98dc09dbdb86 · W1c 66914b30-4c08-4b84-9d8a-df9f1be582b3 · W1d 21fbe2b6-1ed6-4892-9286-504cdc4d7430 · W1e 3b7a82bc-005b-48ac-a4ba-fbcb6f511850
