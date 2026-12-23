@@ -71,3 +71,11 @@ Draft: final/Arcwell_W3_home_gym_draft.mp4 = W2a + W3b–W3g. Also hook variatio
 ## W4 fixes (user 2026-12-23, confirmed numbering = order files were sent; 25.5 cr)
 User: legs-setup outfit changed (must be black leggings); back-fast legs not in notches + product breaking apart; face-down product became a full circle, feet must be in notches, bigger pro rocking; NEW superman with bigger smooth pro rocking.
 W4e legs setup 6f3e50a9-6505-4118-9e47-a151b133e4a7 · W4f back fast f041f482-3afb-4b72-a6e1-909e541ad66c · W4g face-down pro 90296fd1-4f0f-4f07-a94e-c2bcd01ed19a · W4d superman pro 1738ceda-ad7f-46c6-bfe3-1ff164521eeb
+### W4 results (awaiting your review) — my notes
+| Clip | My notes |
+|---|---|
+| W4d superman pro | Forearms on the bar, bigger rocking with her upper body; black leggings ✓; rocker a bit small |
+| W4e legs setup | Black leggings ✓; legs up then down onto the rocker; rocker shape solid |
+| W4f back fast | Ankles on the rocker, fast rocking, half-ring shape holds ✓ |
+| W4g face-down pro | Half-ring shape holds (no full circle) ✓; ankles at the notches; knees bent more than straight; moderate rocking |
+Draft: final/Arcwell_W4_home_gym_draft.mp4 = W2a + W3b + W3c + W4d + W4e + W4f + W4g
