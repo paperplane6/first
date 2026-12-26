@@ -532,3 +532,12 @@ Recreate #1 results (sheet `frames/_K_round_sheet.jpg`; draft cut `final/full7/L
 | K1 v2 | (still rendering, 46bead59) | | |
 | K1 v2 | clips/K1_carry_v2.mp4 | Empty top, yarn + hook in the side pocket ✓; camera follows her in (handheld walk-along, no spin); she kneels onto the bed | Awaiting your review |
 Draft v2 cut: `final/full7/Lapcraft_K_sorry_i_have_plans_v2.mp4` = K1 v2 + K2 v2 from 1.0s + K3 v2 0–2.6s (cut before the phone→scissors glitch) + K4 v2. Note: K2 v2 shows her project on top while K1 v2 has an empty top.
+
+## Post-today round F (user 2026-12-26, 0 credits, approved clips only, new combos)
+Winning concepts: X-cut poly mailer, 3..2..1, copper wrap. Status: awaiting your review.
+| Video | Clips | Length |
+|---|---|---|
+| `final/full8/Lapcraft_F1_mailer_xcut.mp4` | N4a v3 X-cut → H3 POV pull from mailer → W2 green chair lap slide → P4 skein into pocket → R3 v2 wide crochet | 21.2s |
+| `final/full8/Lapcraft_F2_321.mp4` | N1a 3..2..1 (blue sweater) → W3 tree lap slide → P1 v2 tumbler → P2 hook case → D wide crochet | 21.2s |
+| `final/full8/Lapcraft_F3_copper_wrap.mp4` | R1 v3 copper cut → B1 lap slide → C1 0–1.9s yarn → C2 tumbler → B2 v3 crochet | 19.1s |
+Phone copies in `final/full8/phone/`. Hooks for 55–68 Facebook audience, post-Christmas (no "gift this year").
